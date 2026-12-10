@@ -7,6 +7,12 @@ description: Sản xuất video dọc ~3 phút về tài chính, chứng khoán,
 
 Skill nằm ở `~/.claude/skills/social-video` (gọi là `$SKILL`). Workspace là `~/goc-nhin` (gọi là `$WS`).
 
+## 0-cloud. Chạy trên Antigravity Cloud / Linux (điều khiển từ điện thoại, không cần macOS / Google Flow)
+- Workspace có thể dùng ngay trong repo (`social-video/assets/template`, `social-video/scripts`) hoặc `~/goc-nhin` sau khi chạy `bash install-linux.sh`.
+- **Tạo ảnh:** Dùng trực tiếp subagent **`image-generator`** tích hợp sẵn của Antigravity thay cho `flow_generate.mjs` (giữ nguyên quy tắc prompt cutout trên nền `#00FF00` ở `reference/images.md`, rồi chạy `python3 scripts/chroma_key.py` để tách nền trong suốt — không cần đăng nhập Google Flow).
+- **Giọng đọc:** Chạy `python3 scripts/tts_batch.py runs/.../script.json runs/.../voice/` — script tự động fallback sang `edge-tts` (`vi-VN-NamMinhNeural`) khi máy cloud chưa cài `VieNeu-TTS`.
+- **Render Remotion trên Linux headless:** `render_safe.py` mặc định dùng `swangle` trên Linux (hoặc chạy trực tiếp `npx remotion render src/index.ts <Comp> out/final.mp4 --gl=swangle`).
+
 ## 0-mac. Chạy trên macOS
 Xem `README.md` của repo cài đặt. Khác VPS: không cần Xvfb; `render_safe.py` tự dùng `angle` (Metal) trên Mac; `word_times.py` tự chuyển Whisper sang CPU (model medium) khi không có CUDA; `config/env` đặt `CHROME_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"`. VieNeu chạy trên máy (CPU/MPS), chậm hơn VPS GPU — chờ lâu hơn là bình thường.
 

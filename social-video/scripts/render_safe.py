@@ -7,7 +7,7 @@ Falls back to a full swangle render if too many frames differ."""
 import os, sys, subprocess, tempfile, re
 comp, out = sys.argv[1], os.path.abspath(sys.argv[2])
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-GPU_GL = "angle" if sys.platform == "darwin" else "angle-egl"  # macOS: Metal qua ANGLE
+GPU_GL = os.environ.get("RENDER_GL") or ("angle" if sys.platform == "darwin" else "swangle")  # macOS: Metal qua ANGLE; Linux headless/cloud: swangle
 FPS = 30; THRESH = 40.0; PAD = 2; MAX_BAD = 600
 tmp = os.environ.get("RSAFE_DIR") or tempfile.mkdtemp(prefix="rsafe-")
 
