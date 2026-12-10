@@ -1,0 +1,69 @@
+name: Daily Autopilot (Goc Nhin Da Chieu + VieNeu-TTS)
+
+on:
+  schedule:
+    # 07:00 sÃ¡ng má»—i ngÃ y theo giá» Viá»‡t Nam (00:00 UTC)
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Cháº¿ Ä‘á»™ cháº¡y: daily (cháº¡y tá»± Ä‘á»™ng Ä‘áº§y Ä‘á»§) hoáº·c test-tts (test nhanh VieNeu-TTS)"
+        required: true
+        default: "daily"
+        type: choice
+        options:
+          - daily
+          - test-tts
+      topic:
+        description: "Chá»§ Ä‘á» cá»‘ Ä‘á»‹nh (Ä‘á»ƒ trá»‘ng = tá»± chá»n tá»« tin 24h)"
+        required: false
+        default: ""
+
+jobs:
+  autopilot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install system deps (ffmpeg + espeak-ng)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+
+      - name: Cache VieNeu / HuggingFace models
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/vieneu
+          key: vieneu-models-v1
+
+      - name: Install VieNeu-TTS (CPU ONNX) and deps
+        run: pip install -q vieneu numpy pyyaml edge-tts
+
+      - name: Run Daily Autopilot / VieNeu-TTS
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          INPUT_TOPIC: ${{ github.event.inputs.topic }}
+        run: |
+          if [ "${{ github.event.inputs.mode }}" = "test-tts" ]; then
+            python3 social-video/scripts/daily_autopilot.py --test-tts --out-dir out_daily
+          elif [ -n "$INPUT_TOPIC" ]; then
+            python3 social-video/scripts/daily_autopilot.py --out-dir out_daily --topic "$INPUT_TOPIC"
+          else
+            python3 social-video/scripts/daily_autopilot.py --out-dir out_daily
+          fi
+
+      - name: Upload daily outputs (script, voice WAV, post.json)
+        uses: actions/upload-artifact@v4
+        with:
+          name: gndc-daily-${{ github.run_id }}
+          path: out_daily
+          retention-days: 7
