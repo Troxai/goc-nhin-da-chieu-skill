@@ -1,4 +1,4 @@
-name: Daily Autopilot (Goc Nhin Da Chieu + VieNeu-TTS)
+name: Daily Autopilot (Goc Nhin Da Chieu + VieNeu-TTS API)
 
 on:
   schedule:
@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "Run mode: daily (full autopilot) or test-tts (quick VieNeu-TTS test)"
+        description: "Run mode: daily (full autopilot) or test-tts (quick VieNeu-TTS API test)"
         required: true
         default: "daily"
         type: choice
@@ -31,23 +31,16 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install system deps (ffmpeg + espeak-ng)
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+      - name: Install ffmpeg and Python deps
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy pyyaml edge-tts
 
-      - name: Cache pip and VieNeu models
-        uses: actions/cache@v4
-        with:
-          path: |
-            ~/.cache/pip
-            ~/.cache/huggingface
-            ~/.cache/vieneu
-          key: vieneu-models-v1
-
-      - name: Install VieNeu-TTS (CPU ONNX) and deps
-        run: pip install -q vieneu numpy pyyaml edge-tts
-
-      - name: Run Daily Autopilot / VieNeu-TTS
+      - name: Run Daily Autopilot / VieNeu-TTS API
         env:
+          VNTTS_API_KEY: ${{ secrets.VNTTS_API_KEY }}
+          VNTTS_BASE_URL: ${{ secrets.VNTTS_BASE_URL }}
+          VNTTS_MODEL: "vieneu-tts"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
