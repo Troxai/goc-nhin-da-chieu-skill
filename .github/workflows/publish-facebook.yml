@@ -1,0 +1,41 @@
+name: Publish GNDC Video to Facebook Page
+
+on:
+  workflow_dispatch:
+    inputs:
+      video_path:
+        description: "Đường dẫn file video .mp4 trong repo"
+        required: true
+      post_json:
+        description: "Đường dẫn file post.json trong repo"
+        required: true
+      scheduled_unix:
+        description: "Hẹn giờ đăng dạng Unix timestamp (để trống = đăng công khai ngay)"
+        required: false
+        default: ""
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install requests
+        run: pip install -q requests
+
+      - name: Publish Reel to Facebook Page (Goc Nhin Da Chieu)
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_API: "v21.0"
+          VIDEO_PATH: ${{ github.event.inputs.video_path }}
+          POST_JSON: ${{ github.event.inputs.post_json }}
+          SCHED_TS: ${{ github.event.inputs.scheduled_unix }}
+        run: |
+          python3 social-video/scripts/publish_facebook.py "$VIDEO_PATH" "$POST_JSON" "$SCHED_TS"

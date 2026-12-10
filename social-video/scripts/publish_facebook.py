@@ -1,23 +1,55 @@
 #!/usr/bin/env python3
-"""Facebook Page Reels via Graph API. usage: publish_facebook.py video.mp4 post.json
-secrets/facebook.env: FB_PAGE_ID=..., FB_PAGE_TOKEN=... (long-lived Page token), FB_API=v21.0 (optional)"""
+"""Facebook Page Reels via Graph API (Góc Nhìn Đa Chiều).
+Usage: publish_facebook.py video.mp4 post.json [scheduled_unix_ts]
+Reads FB_PAGE_ID / FB_PAGE_TOKEN / FB_API from env vars first, or ~/goc-nhin/secrets/facebook.env."""
 import json, os, sys, time, requests
-env = dict(l.strip().split('=', 1) for l in open(os.path.expanduser('~/goc-nhin/secrets/facebook.env')) if '=' in l and not l.startswith('#'))
-PAGE, TOKEN, V = env['FB_PAGE_ID'], env['FB_PAGE_TOKEN'], env.get('FB_API', 'v21.0')
-video, post = sys.argv[1], json.load(open(sys.argv[2]))
+
+env_file = os.path.expanduser('~/goc-nhin/secrets/facebook.env')
+file_env = dict(l.strip().split('=', 1) for l in open(env_file, encoding='utf-8') if '=' in l and not l.startswith('#')) if os.path.exists(env_file) else {}
+PAGE = os.environ.get('FB_PAGE_ID') or file_env['FB_PAGE_ID']
+TOKEN = os.environ.get('FB_PAGE_TOKEN') or file_env['FB_PAGE_TOKEN']
+V = os.environ.get('FB_API') or file_env.get('FB_API', 'v21.0')
+
+video = sys.argv[1]
+post = json.load(open(sys.argv[2], encoding='utf-8'))
+sched = sys.argv[3] if len(sys.argv) > 3 and sys.argv[3] else os.environ.get('FB_SCHEDULE_TIME', '').strip()
+
 G = f'https://graph.facebook.com/{V}/{PAGE}/video_reels'
-r = requests.post(G, data={'upload_phase': 'start', 'access_token': TOKEN}, timeout=60); r.raise_for_status(); vid = r.json()['video_id']
+r = requests.post(G, data={'upload_phase': 'start', 'access_token': TOKEN}, timeout=60)
+r.raise_for_status()
+vid = r.json()['video_id']
+
 size = os.path.getsize(video)
 with open(video, 'rb') as f:
-    u = requests.post(f'https://rupload.facebook.com/video-upload/{V}/{vid}', data=f,
-                      headers={'Authorization': f'OAuth {TOKEN}', 'offset': '0', 'file_size': str(size)}, timeout=600)
+    u = requests.post(
+        f'https://rupload.facebook.com/video-upload/{V}/{vid}',
+        data=f,
+        headers={'Authorization': f'OAuth {TOKEN}', 'offset': '0', 'file_size': str(size)},
+        timeout=600,
+    )
 u.raise_for_status()
+
 fb = post.get('facebook', {})
-desc = fb.get('description', post['description'] + '\n' + ' '.join(post['hashtags']))
-r = requests.post(G, data={'upload_phase': 'finish', 'video_id': vid, 'video_state': 'PUBLISHED', 'description': desc, 'title': fb.get('title', post['title']), 'access_token': TOKEN}, timeout=60)
+desc = fb.get('description', post.get('description', '') + '\n' + ' '.join(post.get('hashtags', [])))
+finish_data = {
+    'upload_phase': 'finish',
+    'video_id': vid,
+    'video_state': 'SCHEDULED' if sched else 'PUBLISHED',
+    'description': desc,
+    'title': fb.get('title', post.get('title', '')),
+    'access_token': TOKEN,
+}
+if sched:
+    finish_data['scheduled_publish_time'] = str(sched)
+
+r = requests.post(G, data=finish_data, timeout=60)
 r.raise_for_status()
+
+s = {}
 for _ in range(40):
     s = requests.get(f'https://graph.facebook.com/{V}/{vid}', params={'fields': 'status,permalink_url', 'access_token': TOKEN}, timeout=30).json()
-    if s.get('status', {}).get('video_status') in ('ready', 'published') or s.get('permalink_url'): break
+    if s.get('status', {}).get('video_status') in ('ready', 'published', 'scheduled') or s.get('permalink_url'):
+        break
     time.sleep(15)
-print(json.dumps({'platform': 'facebook', 'id': vid, 'url': 'https://facebook.com' + s.get('permalink_url', '') if s.get('permalink_url', '').startswith('/') else s.get('permalink_url', '')}))
+p = s.get('permalink_url', '')
+print(json.dumps({'platform': 'facebook', 'id': vid, 'scheduled': sched, 'url': ('https://facebook.com' + p) if p.startswith('/') else p}))
