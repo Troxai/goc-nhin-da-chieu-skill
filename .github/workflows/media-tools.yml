@@ -1,0 +1,112 @@
+name: GNDC Media Tools (Cutout, Whisper & Music on GitHub Actions)
+
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "Task: chroma (tách nền xanh), rembg (tách nền u2net), tts (tạo giọng Thanh Bình), or whisper (khớp từng chữ)"
+        required: true
+        default: "chroma"
+        type: choice
+        options:
+          - chroma
+          - rembg
+          - tts
+          - whisper
+      target_path:
+        description: "Thư mục ảnh (chroma/rembg), file script.json (tts), hoặc thư mục voice/ (whisper)"
+        required: true
+      out_dir:
+        description: "Thư mục đầu ra (cho tts)"
+        required: false
+        default: "out_media"
+      commit_back:
+        description: "Tự commit kết quả ngược lại repo? (true/false)"
+        required: true
+        default: "true"
+
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Run chroma_key cutout
+        if: ${{ github.event.inputs.task == 'chroma' }}
+        env:
+          IN_DIR: ${{ github.event.inputs.target_path }}
+        run: |
+          pip install -q pillow numpy
+          mkdir -p "$IN_DIR/_cutout"
+          for img in "$IN_DIR"/*.png "$IN_DIR"/*.jpg "$IN_DIR"/*.jpeg; do
+            [ -f "$img" ] || continue
+            base="$(basename "${img%.*}")"
+            python3 social-video/scripts/chroma_key.py "$img" "$IN_DIR/_cutout/${base}.png"
+          done
+
+      - name: Cache rembg models
+        if: ${{ github.event.inputs.task == 'rembg' }}
+        uses: actions/cache@v4
+        with:
+          path: ~/.u2net
+          key: rembg-u2net-v1
+
+      - name: Run rembg cutout
+        if: ${{ github.event.inputs.task == 'rembg' }}
+        env:
+          IN_DIR: ${{ github.event.inputs.target_path }}
+        run: |
+          pip install -q "rembg[cli]" pillow numpy
+          mkdir -p "$IN_DIR/_cutout"
+          for img in "$IN_DIR"/*.png "$IN_DIR"/*.jpg "$IN_DIR"/*.jpeg; do
+            [ -f "$img" ] || continue
+            base="$(basename "${img%.*}")"
+            rembg i -m u2net "$img" "$IN_DIR/_cutout/${base}.png"
+          done
+
+      - name: Run VieNeu-TTS API
+        if: ${{ github.event.inputs.task == 'tts' }}
+        env:
+          VNTTS_API_KEY: ${{ secrets.VNTTS_API_KEY }}
+          VNTTS_BASE_URL: ${{ secrets.VNTTS_BASE_URL }}
+          VNTTS_MODEL: "vieneu-tts"
+          SCRIPT_JSON: ${{ github.event.inputs.target_path }}
+          OUT_DIR: ${{ github.event.inputs.out_dir }}
+        run: |
+          pip install -q numpy edge-tts
+          python3 social-video/scripts/tts_batch.py "$SCRIPT_JSON" "$OUT_DIR" --voice "Thanh Bình"
+
+      - name: Run faster-whisper word timestamps
+        if: ${{ github.event.inputs.task == 'whisper' }}
+        env:
+          VOICE_DIR: ${{ github.event.inputs.target_path }}
+        run: |
+          pip install -q faster-whisper numpy
+          python3 social-video/scripts/word_times.py "$VOICE_DIR"
+
+      - name: Commit outputs back to repo
+        if: ${{ github.event.inputs.commit_back == 'true' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Auto media-tools (${{ github.event.inputs.task }})" && git push)
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: gndc-media-${{ github.run_id }}
+          path: ${{ github.event.inputs.out_dir }}
+          retention-days: 7
+          if-no-files-found: ignore

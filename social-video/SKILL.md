@@ -7,11 +7,16 @@ description: Sản xuất video dọc ~3 phút về tài chính, chứng khoán,
 
 Skill nằm ở `~/.claude/skills/social-video` (gọi là `$SKILL`). Workspace là `~/goc-nhin` (gọi là `$WS`).
 
-## 0-cloud. Chạy trên Antigravity Cloud / Linux (điều khiển từ điện thoại, không cần macOS / Google Flow)
-- Workspace có thể dùng ngay trong repo (`social-video/assets/template`, `social-video/scripts`) hoặc `~/goc-nhin` sau khi chạy `bash install-linux.sh`.
-- **Tạo ảnh:** Dùng trực tiếp subagent **`image-generator`** tích hợp sẵn của Antigravity thay cho `flow_generate.mjs` (giữ nguyên quy tắc prompt cutout trên nền `#00FF00` ở `reference/images.md`, rồi chạy `python3 scripts/chroma_key.py` để tách nền trong suốt — không cần đăng nhập Google Flow).
-- **Giọng đọc:** Chạy `python3 scripts/tts_batch.py runs/.../script.json runs/.../voice/` — dùng **VieNeu-TTS** (bản CPU ONNX `pip install vieneu` + `espeak-ng`, giọng "Thanh Bình") và tự động fallback sang `edge-tts` (`vi-VN-NamMinhNeural`) khi máy chưa cài `vieneu`.
-- **Render Remotion trên Linux headless:** `render_safe.py` mặc định dùng `swangle` trên Linux (hoặc chạy trực tiếp `npx remotion render src/index.ts <Comp> out/final.mp4 --gl=swangle`).
+## 0-cloud. QUY TẮC BẮT BUỘC khi chạy trên Antigravity Cloud (Remote Conversations / Sandbox)
+- **KHÔNG** chạy `install-linux.sh`, `apt-get`, `pip install`, `npm install`, `ffmpeg`, `tts_batch.py`, `faster-whisper`, hay `npx remotion render` trực tiếp trong VM sandbox (VM không có mạng ngoài để tải gói).
+- **Luôn chạy theo luồng Cloud + GitHub Actions:**
+  1. Nghiên cứu tin 24h bằng tool search tích hợp sẵn → viết `brief.json`, `script.json`, `post.json` và file Remotion `social-video/assets/template/src/episodes/<date>-<slug>.tsx` (đăng ký trong `src/Root.tsx`).
+  2. Tạo ảnh cutout nền xanh `#00FF00` trực tiếp bằng tool tạo ảnh tích hợp sẵn (`generate_image` / `image-generator`) thay cho `flow_generate.mjs`.
+  3. Push lên GitHub rồi chạy các bước nặng trên **GitHub Actions** qua `gh workflow run`:
+     - **Tạo giọng Thanh Bình (VieNeu-TTS API):** `gh workflow run media-tools.yml -f task=tts -f target_path=<script.json> -f out_dir=<voice_dir>` (tự commit kết quả về repo).
+     - **Tách nền xanh / rembg / khớp chữ Whisper:** `gh workflow run media-tools.yml -f task=chroma|rembg|whisper -f target_path=<path>`.
+     - **Render Remotion:** `gh workflow run render.yml -f composition=<Comp> -f scale=0.5` (hoặc `1`) → tải `.mp4` bằng `gh run download` rồi đẩy thẳng lên thư mục Google Drive của Project cho anh duyệt.
+  4. Chế độ tự động 7:00 sáng mỗi ngày chạy qua `.github/workflows/daily-auto.yml`.
 
 ## 0-mac. Chạy trên macOS
 Xem `README.md` của repo cài đặt. Khác VPS: không cần Xvfb; `render_safe.py` tự dùng `angle` (Metal) trên Mac; `word_times.py` tự chuyển Whisper sang CPU (model medium) khi không có CUDA; `config/env` đặt `CHROME_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"`. VieNeu chạy trên máy (CPU/MPS), chậm hơn VPS GPU — chờ lâu hơn là bình thường.
