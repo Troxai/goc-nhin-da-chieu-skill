@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-11",
+  "title": "Fed tăng lãi suất: vàng thế giới rơi hơn 3%, vàng SJC chỉ giảm chưa tới 1%",
+  "topic": "vàng",
+  "angle": "Vàng trong nước rơi chậm hơn thế giới — phần chênh lệch ~20 triệu/lượng là rủi ro riêng của người mua trong nước",
+  "thesis": "Khi vàng thế giới rơi, vàng trong nước không rơi theo cùng nhịp — và người mua ở Việt Nam đang trả thêm khoảng 20 triệu mỗi lượng cho sự chậm trễ đó.",
+  "checked_at": "2026-12-11 11:30 +07",
+  "facts": [
+    {"id": "f1", "value": "131,3 - 135,3", "unit": "triệu đồng/lượng (mua - bán)", "period": "sáng 11/12/2026", "basis": "vàng miếng SJC tại SJC, DOJI, BTMC", "source_urls": ["https://nhandan.vn/gia-vang-ngay-1112-trong-nuoc-the-gioi-dong-loat-giam-manh-sau-khi-fed-tang-lai-suat-post1009416.html", "https://cafef.vn/gia-vang-bac-11-12-sjc-doji-phu-quy-btmc-dong-loat-lao-doc-188261211101242239.chn", "https://laodong.vn/tien-te-dau-tu/gia-vang-hom-nay-1112-giam-manh-roi-xa-nguong-3800-usdounce-1815181.ldo"]},
+    {"id": "f2", "value": "1,2", "unit": "triệu đồng/lượng (giảm mỗi chiều)", "period": "11/12 so với 10/12/2026", "source_urls": ["https://baotintuc.vn/gia-vang-sjc-sang-1112-giam-12-trieu-dong-vang-nhan-dat-hon-vang-mieng-post1410147.html", "https://www.24h.com.vn/kinh-doanh/gia-vang-trong-nuoc-boc-hoi-12-trieu-dong-luong-c161a1818266.html"]},
+    {"id": "f3", "value": "136,5", "unit": "triệu đồng/lượng (giá bán trước đó)", "period": "10/12/2026", "source_urls": ["https://vietnamnet.vn/gia-vang-hom-nay-11-12-lao-doc-hon-108-usd-ounce-2584025.html", "https://thoibaotaichinhvietnam.vn/gia-vang-hom-nay-ngay-11-12-vang-the-gioi-giam-hon-150-usd-doji-tang-500-000-dong-luong-208355.html"]},
+    {"id": "f4", "value": "0,9", "unit": "% (mức giảm giá bán SJC)", "period": "11/12/2026", "derived": true, "note": "1,2 / 136,5 — tính từ mức giảm công bố"},
+    {"id": "f5", "value": "khoảng 3.650 - 3.670", "unit": "USD/ounce", "period": "sáng 11/12/2026 giờ VN", "source_urls": ["https://nhandan.vn/gia-vang-ngay-1112-trong-nuoc-the-gioi-dong-loat-giam-manh-sau-khi-fed-tang-lai-suat-post1009416.html", "https://baotintuc.vn/gia-vang-sjc-sang-1112-giam-12-trieu-dong-vang-nhan-dat-hon-vang-mieng-post1410147.html", "https://dantocphattrien.vietnamnet.vn/gia-vang/gia-vang-the-gioi"]},
+    {"id": "f6", "value": "hơn 100 (≈3,4%)", "unit": "USD/ounce", "period": "trong 1 phiên, 10-11/12/2026", "note": "các nguồn lệch 108-153 USD → chỉ nói 'hơn 100 USD'; 3,42% theo Dân tộc & Phát triển", "source_urls": ["https://vietnamnet.vn/gia-vang-hom-nay-11-12-lao-doc-hon-108-usd-ounce-2584025.html", "https://dantocphattrien.vietnamnet.vn/gia-vang/gia-vang-the-gioi"]},
+    {"id": "f7", "value": "khoảng 115,4", "unit": "triệu đồng/lượng (giá thế giới quy đổi, chưa thuế phí)", "period": "11/12/2026", "source_urls": ["https://baocaovien.vn/tin-tuc/gia-vang-dong-loat-giam-thuong-hieu-sjc-xuong-nguong-135-3-trieu-dong/436942.html", "https://doanhnghiepvadautu.info.vn/gia-vang-ngay-11-12-giam-manh-sjc-mat-12-trieu-dong-luong-d56787.html"]},
+    {"id": "f8", "value": "gần 20", "unit": "triệu đồng/lượng (chênh trong nước - thế giới)", "period": "11/12/2026", "source_urls": ["https://baomoi.com/tien-ich-gia-vang-doji.epi", "https://dantocphattrien.vietnamnet.vn/gia-vang/gia-vang-the-gioi"]},
+    {"id": "f9", "value": "4", "unit": "triệu đồng/lượng (chênh mua - bán SJC)", "period": "11/12/2026", "derived": true, "note": "135,3 - 131,3"},
+    {"id": "f10", "value": "1", "unit": "triệu đồng/lượng (vàng nhẫn cao hơn vàng miếng)", "period": "sáng 11/12/2026", "source_urls": ["https://baotintuc.vn/gia-vang-sjc-sang-1112-giam-12-trieu-dong-vang-nhan-dat-hon-vang-mieng-post1410147.html", "https://baocantho.com.vn/gia-vang-sjc-sang-11-12-giam-1-2-trieu-dong-vang-nhan-dat-hon-vang-mieng-a223870.html"]},
+    {"id": "f11", "value": "4 - 4,25", "unit": "% (lãi suất Fed sau khi tăng 0,25 điểm)", "period": "9/12/2026", "source_urls": ["https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm", "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"]},
+    {"id": "f12", "value": "4,6", "unit": "% (trung vị dự báo lãi suất Fed cuối 2027)", "period": "dot plot 12/2026", "source_urls": ["https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026", "https://www.lordabbett.com/en-us/financial-advisor/insights/articles/december-fed-meeting-higher-rates-and-the-outlook-for-2027.html"]}
+  ],
+  "counterpoints": [
+    {"text": "Chênh lệch có lý do: thuế, phí gia công, nguồn cung vàng miếng do Nhà nước quản lý.", "source_urls": ["https://dantocphattrien.vietnamnet.vn/gia-vang/gia-vang-the-gioi"]},
+    {"text": "Theo WGC, ngân hàng trung ương có thể mua khoảng 700 tấn vàng năm 2027 — lực đỡ dài hạn.", "source_urls": ["https://thoibaotaichinhvietnam.vn/gia-vang-hom-nay-ngay-11-12-vang-the-gioi-giam-hon-150-usd-doji-tang-500-000-dong-luong-208355.html"], "single_source": true},
+    {"text": "Giá rơi chậm cũng có nghĩa là khi thế giới hồi, trong nước có thể tăng chậm — chênh lệch thu hẹp thay vì giá tăng.", "derived": true}
+  ],
+  "open_question": "Chênh lệch 20 triệu sẽ thu hẹp bằng cách nào: giá trong nước giảm thêm, hay giá thế giới hồi lên?"
+}
