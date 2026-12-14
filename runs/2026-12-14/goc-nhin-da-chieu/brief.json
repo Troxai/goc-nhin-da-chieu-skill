@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-14",
+  "channel": "goc-nhin-da-chieu",
+  "topic": "bitcoin",
+  "title": "Bitcoin dứt chuỗi 9 tuần giảm liên tiếp: Đáy thật hay cái bẫy giống năm 2022?",
+  "angle": "Phân tích nghịch lý tuần xanh +3% sau 9 tuần mất 46%, đối chiếu với cú bẫy tăng giả tháng 5/2022 và 3 áp lực mới của cuối 2026 (Fed, dòng vốn AI, điện toán lượng tử).",
+  "thesis": "Một tuần xanh tăng gần 3% sau 9 tuần lao dốc mất 46% chưa đủ để khẳng định đáy — bởi lịch sử năm 2022 cho thấy chính sau tuần xanh đầu tiên ấy, Bitcoin mới có cú rơi tiếp 40%.",
+  "structure": "so",
+  "verified_numbers": [
+    {
+      "label": "Chuỗi giảm liên tiếp",
+      "value": "9 tuần",
+      "unit": "tuần",
+      "period": "05/10/2026 – 06/12/2026",
+      "comparison": "san bằng kỷ lục dài nhất lịch sử Bitcoin (tháng 5/2022)",
+      "source_urls": [
+        "https://vietnamfinance.vn/bitcoin-thoat-ky-luc-buon-sau-9-tuan-lao-doc-bong-ma-nam-2022-tro-lai-d155118.html",
+        "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain"
+      ]
+    },
+    {
+      "label": "Mức giảm trong 9 tuần",
+      "value": "46%",
+      "unit": "%",
+      "period": "05/10/2026 – 06/12/2026",
+      "comparison": "từ ~86.480 USD xuống 46.409 USD; sâu hơn mức giảm 37% của chuỗi 9 tuần năm 2022",
+      "source_urls": [
+        "https://24hmoney.vn/news/9-tuan-mat-46-bitcoin-doi-mat-cu-soc-lich-su-c80a2869676.html",
+        "https://www.tradingview.com/news/cryptobriefing:d28b030f0094b:0-bitcoin-ends-9-week-losing-streak-with-nearly-3-gain/"
+      ]
+    },
+    {
+      "label": "Giá đóng tuần 13/12/2026",
+      "value": "47.587",
+      "unit": "USD",
+      "period": "tuần kết thúc 13/12/2026",
+      "comparison": "tăng gần 3% so với giá mở tuần 46.409 USD; sáng 14/12 quanh 47.500–47.850 USD",
+      "source_urls": [
+        "https://chogia.vn/bitcoin-dut-chuoi-9-tuan-giam-day-that-hay-nhip-hoi-78714/",
+        "https://1thegioi.vn/gia-bitcoin-hom-nay-14-12-giu-vung-47-000-usd-cham-dut-chuoi-9-tuan-giam-gia-lien-tiep-263119.html"
+      ]
+    },
+    {
+      "label": "Đáy gần 3 năm ngày 5/12",
+      "value": "40.876",
+      "unit": "USD",
+      "period": "05/12/2026",
+      "comparison": "mất khoảng 67% so với đỉnh lịch sử ~126.200 USD lập đầu tháng 10/2025",
+      "source_urls": [
+        "https://dantri.com.vn/kinh-doanh/bitcoin-thung-moc-42000-usd-boc-hoi-gan-70-tu-dinh-lich-su-20261205140842656.htm",
+        "https://doanhnhan.baophapluat.vn/bitcoin-lui-ve-day-40-876-usd-nha-dau-tu-lau-nam-ban-thao-truoc-lo-ngai-ai-va-dien-toan-luong-tu.html"
+      ]
+    },
+    {
+      "label": "Chuỗi 9 tuần giảm năm 2022",
+      "value": "37%",
+      "unit": "%",
+      "period": "28/03/2022 – 29/05/2022",
+      "comparison": "từ 46.828 USD xuống 29.468 USD",
+      "source_urls": [
+        "https://www.tradingview.com/news/cryptobriefing:d28b030f0094b:0-bitcoin-ends-9-week-losing-streak-with-nearly-3-gain/",
+        "https://24hmoney.vn/news/9-tuan-mat-46-bitcoin-doi-mat-cu-soc-lich-su-c80a2869676.html"
+      ]
+    },
+    {
+      "label": "Cú rơi tiếp sau tuần xanh năm 2022",
+      "value": "40%",
+      "unit": "%",
+      "period": "tháng 6/2022 (chưa đầy 2 tuần sau khi dứt chuỗi 9 tuần)",
+      "comparison": "nhịp hồi đầu tiên năm 2022 rất ngắn trước khi giảm sâu thêm",
+      "source_urls": [
+        "https://www.tradingview.com/news/cryptobriefing:d28b030f0094b:0-bitcoin-ends-9-week-losing-streak-with-nearly-3-gain/",
+        "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain"
+      ]
+    },
+    {
+      "label": "Khoản lỗ kỷ lục trong 1 tuần",
+      "value": "16,4",
+      "unit": "tỷ USD",
+      "period": "tuần đầu tháng 12/2026",
+      "comparison": "mức lỗ ghi nhận kỷ lục của nhà đầu tư Bitcoin trong một tuần",
+      "source_urls": [
+        "https://doanhnhan.baophapluat.vn/bitcoin-doi-mat-khoan-lo-ky-luc-trien-vong-dong-tien-so-tro-nen-kho-doan.html",
+        "https://baomoi.com/bitcoin-doi-mat-khoan-lo-ky-luc-trien-vong-dong-tien-so-tro-nen-kho-doan-c56747162.epi"
+      ]
+    },
+    {
+      "label": "Dòng tiền ETF Bitcoin giao ngay Mỹ",
+      "value": "570,9 triệu USD vào ròng / 197,2 triệu USD rút ròng phiên thứ Sáu",
+      "unit": "triệu USD",
+      "period": "tuần kết thúc 13/12/2026",
+      "comparison": "tuần dòng tiền dương đầu tiên sau 6 tuần, nhưng vẫn có phiên bị rút mạnh",
+      "source_urls": [
+        "https://bingx.com/vi/news/post/bitcoin-price-outlook-for-december-one-level-remains-critical-as-etf-cash-returns",
+        "https://www.tradingview.com/news/cryptobriefing:d28b030f0094b:0-bitcoin-ends-9-week-losing-streak-with-nearly-3-gain/"
+      ]
+    },
+    {
+      "label": "Số tổ chức nâng cấp bảo mật chống lượng tử",
+      "value": "hơn 80",
+      "unit": "tổ chức",
+      "period": "tháng 12/2026",
+      "comparison": "gồm Coinbase, cùng đề xuất BIP SHRINCS nộp ngày 10/12",
+      "source_urls": [
+        "https://doanhnhan.baophapluat.vn/bitcoin-lui-ve-day-40-876-usd-nha-dau-tu-lau-nam-ban-thao-truoc-lo-ngai-ai-va-dien-toan-luong-tu.html",
+        "https://24hmoney.vn/news/9-tuan-mat-46-bitcoin-doi-mat-cu-soc-lich-su-c80a2869676.html"
+      ]
+    }
+  ],
+  "counterpoints": [
+    "Dòng tiền tổ chức qua các quỹ ETF Bitcoin giao ngay tại Mỹ chưa rút hoàn toàn: tuần qua có lúc hút ròng trở lại hàng trăm triệu USD sau 6 tuần bị rút.",
+    "Chưa có bằng chứng công khai nào cho thấy hệ thống mật mã của Bitcoin bị máy tính lượng tử xâm phạm; cộng đồng đã nộp đề xuất BIP SHRINCS ngày 10/12 và hơn 80 tổ chức đang nâng cấp ví.",
+    "Chuỗi khối Bitcoin đã vận hành bền bỉ 15 năm và từng vượt qua nhiều đợt lo ngại công nghệ tương tự trong quá khứ."
+  ],
+  "ending_type": "moc_theo_doi",
+  "ending_note": "Điều đáng theo dõi trong các tuần tới không phải một cây nến xanh 3%, mà là dòng tiền ETF giao ngay và tín hiệu lãi suất từ Fed."
+}
