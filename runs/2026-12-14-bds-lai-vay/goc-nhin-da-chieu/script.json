@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-14",
+  "channel": "goc-nhin-da-chieu",
+  "slug": "2026-12-14-bds-lai-vay",
+  "style": "real-esri-satellite-documentary",
+  "structure": "so",
+  "thesis": "Lãi suất quảng cáo từ 3,99% chỉ là bề mặt — khi cố định 1–2 năm ở mức 9–10%/năm, với căn hộ 69 triệu/m², riêng tiền lãi đã ngốn khoảng 25 triệu đồng mỗi tháng.",
+  "lines": [
+    {
+      "id": "s01",
+      "chapter": "hook",
+      "text_display": "Cuối năm 2026, nhiều ngân hàng quảng cáo lãi vay mua nhà từ 3,99% một năm, nhưng vì sao sức mua căn hộ TP.HCM vẫn yếu?",
+      "text_tts": "Cuối năm hai nghìn không trăm hai mươi sáu, nhiều ngân hàng quảng cáo lãi vay mua nhà từ ba phẩy chín chín phần trăm một năm, nhưng vì sao sức mua căn hộ Thành phố Hồ Chí Minh vẫn yếu?",
+      "station": 1
+    },
+    {
+      "id": "s02",
+      "chapter": "gia_nha",
+      "text_display": "Nhìn từ bản đồ TP.HCM, theo DKRA công bố ngày 14 tháng 12, giá căn hộ sơ cấp bình quân vẫn quanh 69 triệu đồng mỗi mét vuông.",
+      "text_tts": "Nhìn từ bản đồ Thành phố Hồ Chí Minh, theo Đê Ca Rờ A công bố ngày mười bốn tháng mười hai, giá căn hộ sơ cấp bình quân vẫn quanh sáu mươi chín triệu đồng mỗi mét vuông.",
+      "station": 2
+    },
+    {
+      "id": "s03",
+      "chapter": "gia_nha",
+      "text_display": "Tức là một căn hộ 70 mét vuông có giá khoảng 4,8 tỷ đồng — dù thị trường thứ cấp đã hạ về quanh 60 triệu mỗi mét vuông theo CBRE.",
+      "text_tts": "Tức là một căn hộ bảy mươi mét vuông có giá khoảng bốn phẩy tám tỷ đồng — dù thị trường thứ cấp đã hạ về quanh sáu mươi triệu mỗi mét vuông theo Xê Bê Rờ E.",
+      "station": 2
+    },
+    {
+      "id": "s04",
+      "chapter": "lai_suat",
+      "text_display": "Nhưng nút thắt thật sự nằm ở bảng lãi suất cố định sau lớp vỏ ưu đãi ngắn hạn.",
+      "text_tts": "Nhưng nút thắt thật sự nằm ở bảng lãi suất cố định sau lớp vỏ ưu đãi ngắn hạn.",
+      "station": 3
+    },
+    {
+      "id": "s05",
+      "chapter": "lai_suat",
+      "text_display": "Theo tổng hợp ngày 14 tháng 12, gói cố định 1 đến 2 năm tại Vietcombank và BIDV đang ở mức 9 đến 10% một năm.",
+      "text_tts": "Theo tổng hợp ngày mười bốn tháng mười hai, gói cố định một đến hai năm tại Việt com banh và Bê I Đê Vê đang ở mức chín đến mười phần trăm một năm.",
+      "station": 3
+    },
+    {
+      "id": "s06",
+      "chapter": "lai_suat",
+      "text_display": "Tại ACB là 8,3 đến 8,8%, còn Sacombank khởi điểm từ 10,35% một năm.",
+      "text_tts": "Tại A Xê Bê là tám phẩy ba đến tám phẩy tám phần trăm, còn Sa com banh khởi điểm từ mười phẩy ba lăm phần trăm một năm.",
+      "station": 3
+    },
+    {
+      "id": "s07",
+      "chapter": "bai_toan",
+      "text_display": "Thử làm phép tính thật cho túi tiền của bạn: mua căn hộ 4,8 tỷ và vay ngân hàng 3 tỷ đồng.",
+      "text_tts": "Thử làm phép tính thật cho túi tiền của bạn: mua căn hộ bốn phẩy tám tỷ và vay ngân hàng ba tỷ đồng.",
+      "station": 4
+    },
+    {
+      "id": "s08",
+      "chapter": "bai_toan",
+      "text_display": "Ở mức lãi 10% một năm, riêng tiền lãi năm đầu đã khoảng 25 triệu đồng mỗi tháng, chưa tính tiền gốc phải trả.",
+      "text_tts": "Ở mức lãi mười phần trăm một năm, riêng tiền lãi năm đầu đã khoảng hai mươi lăm triệu đồng mỗi tháng, chưa tính tiền gốc phải trả.",
+      "station": 4
+    },
+    {
+      "id": "s09",
+      "chapter": "bai_toan",
+      "text_display": "Và cứ mỗi 1% lãi suất thả nổi nhích lên sau ưu đãi, người vay 3 tỷ lại gánh thêm khoảng 30 triệu tiền lãi mỗi năm.",
+      "text_tts": "Và cứ mỗi một phần trăm lãi suất thả nổi nhích lên sau ưu đãi, người vay ba tỷ lại gánh thêm khoảng ba mươi triệu tiền lãi mỗi năm.",
+      "station": 4
+    },
+    {
+      "id": "s10",
+      "chapter": "mat_khac",
+      "text_display": "Nhưng nhìn từ phía ngược lại, thị trường không hoàn toàn đóng băng.",
+      "text_tts": "Nhưng nhìn từ phía ngược lại, thị trường không hoàn toàn đóng băng.",
+      "station": 5
+    },
+    {
+      "id": "s11",
+      "chapter": "mat_khac",
+      "text_display": "Phân khúc căn hộ dưới 50 triệu mỗi mét vuông tại TP.HCM vẫn giữ được lực mua thực, còn người dưới 35 tuổi vay nhà ở xã hội tại Agribank vẫn có mức 6,5% trong 5 năm đầu.",
+      "text_tts": "Phân khúc căn hộ dưới năm mươi triệu mỗi mét vuông tại Thành phố Hồ Chí Minh vẫn giữ được lực mua thực, còn người dưới ba mươi lăm tuổi vay nhà ở xã hội tại A gờ ri banh vẫn có mức sáu phẩy năm phần trăm trong năm năm đầu.",
+      "station": 5
+    },
+    {
+      "id": "s12",
+      "chapter": "ket",
+      "text_display": "Nói gọn lại: mua nhà lúc này không chỉ là câu chuyện giá bao nhiêu một mét vuông, mà là dòng tiền hàng tháng có chịu nổi mức lãi sau ưu đãi hay không.",
+      "text_tts": "Nói gọn lại: mua nhà lúc này không chỉ là câu chuyện giá bao nhiêu một mét vuông, mà là dòng tiền hàng tháng có chịu nổi mức lãi sau ưu đãi hay không.",
+      "station": 6
+    },
+    {
+      "id": "s13",
+      "chapter": "ket",
+      "text_display": "Nguyên tắc an toàn vẫn là giữ tổng gốc và lãi không vượt quá 40% thu nhập gia đình.",
+      "text_tts": "Nguyên tắc an toàn vẫn là giữ tổng gốc và lãi không vượt quá bốn mươi phần trăm thu nhập gia đình.",
+      "station": 6
+    }
+  ]
+}
