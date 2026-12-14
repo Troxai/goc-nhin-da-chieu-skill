@@ -2,8 +2,12 @@ name: Daily Autopilot (Goc Nhin Da Chieu + VieNeu-TTS API)
 
 on:
   schedule:
-    # 07:00 AM Vietnam time (00:00 UTC) every day
-    - cron: "0 0 * * *"
+    # Slot 1: 08:00 VN (01:00 UTC) - Hạ tầng, chính sách, luật, thuế
+    - cron: "0 1 * * *"
+    # Slot 2: 11:00 VN (04:00 UTC) - Bất động sản (dự án trọng điểm, điểm nghẽn)
+    - cron: "0 4 * * *"
+    # Slot 3: 17:30 VN (10:30 UTC) - Tài chính, vàng, bitcoin, chứng khoán, ngân hàng
+    - cron: "30 10 * * *"
   workflow_dispatch:
     inputs:
       mode:
