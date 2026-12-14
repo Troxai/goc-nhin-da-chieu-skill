@@ -6,8 +6,8 @@ on:
     - cron: "0 1 * * *"
     # Slot 2: 11:00 VN (04:00 UTC) - Bất động sản (dự án trọng điểm, điểm nghẽn)
     - cron: "0 4 * * *"
-    # Slot 3: 17:30 VN (10:30 UTC) - Tài chính, vàng, bitcoin, chứng khoán, ngân hàng
-    - cron: "30 10 * * *"
+    # Slot 3: 20:00 VN (13:00 UTC) - Tài chính, vàng, bitcoin, chứng khoán, ngân hàng
+    - cron: "0 13 * * *"
   workflow_dispatch:
     inputs:
       mode:
