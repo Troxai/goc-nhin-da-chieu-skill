@@ -70,8 +70,32 @@ jobs:
           python3 social-video/scripts/map_tiles.py "$LAT" "$LON" "$DEST"
           ls -lh "$DEST"
 
+      - name: Fetch real editorial photos from Pexels
+        if: ${{ startsWith(github.event.inputs.out_dir, 'pexels:') }}
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          QUERY: ${{ github.event.inputs.target_path }}
+          OUT_PATH: ${{ github.event.inputs.out_dir }}
+        run: |
+          DEST="${OUT_PATH#pexels:}"
+          mkdir -p "$DEST"
+          python3 - <<'PY'
+          import json, os, urllib.parse, urllib.request
+          key = os.environ.get("PEXELS_API_KEY", "").strip()
+          if not key:
+            raise SystemExit("Missing PEXELS_API_KEY secret in repository settings")
+          q = urllib.parse.quote(os.environ["QUERY"])
+          req = urllib.request.Request(f"https://api.pexels.com/v1/search?query={q}&per_page=4&orientation=landscape", headers={"Authorization": key})
+          data = json.loads(urllib.request.urlopen(req, timeout=20).read().decode())
+          dest = os.environ["OUT_PATH"].removeprefix("pexels:")
+          for idx, p in enumerate(data.get("photos", []), 1):
+            url = p["src"]["large"]
+            urllib.request.urlretrieve(url, f"{dest}/p{idx:02d}.jpg")
+            print(f"Saved {dest}/p{idx:02d}.jpg ({p.get('photographer', '')})")
+          PY
+
       - name: Run chroma_key cutout
-        if: ${{ github.event.inputs.task == 'chroma' && !startsWith(github.event.inputs.out_dir, 'fetch_mp4:') && !startsWith(github.event.inputs.out_dir, 'map_tiles:') }}
+        if: ${{ github.event.inputs.task == 'chroma' && !startsWith(github.event.inputs.out_dir, 'fetch_mp4:') && !startsWith(github.event.inputs.out_dir, 'map_tiles:') && !startsWith(github.event.inputs.out_dir, 'pexels:') }}
         env:
           IN_DIR: ${{ github.event.inputs.target_path }}
         run: |

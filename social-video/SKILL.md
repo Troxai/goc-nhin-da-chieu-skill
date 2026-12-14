@@ -15,7 +15,10 @@ Skill nằm ở `~/.claude/skills/social-video` (gọi là `$SKILL`). Workspace 
   3. Push lên GitHub rồi chạy các bước nặng trên **GitHub Actions** qua `gh workflow run`:
      - **Tạo giọng Thanh Bình (VieNeu-TTS API):** `gh workflow run media-tools.yml -f task=tts -f target_path=<script.json> -f out_dir=<voice_dir>` (tự commit kết quả về repo).
      - **Tách nền xanh / rembg / khớp chữ Whisper:** `gh workflow run media-tools.yml -f task=chroma|rembg|whisper -f target_path=<path>`.
-     - **Render Remotion:** `gh workflow run render.yml -f composition=<Comp> -f scale=0.5` (hoặc `1`) → tải `.mp4` bằng `gh run download` rồi đẩy thẳng lên thư mục Google Drive của Project cho anh duyệt.
+     - **Ảnh vệ tinh thật Esri (BĐS & Tài chính):** `gh workflow run media-tools.yml -f task=chroma -f target_path="<lat> <lon>" -f out_dir="map_tiles:<dir>"`.
+     - **Ảnh chụp thật Pexels (nếu đã thêm `PEXELS_API_KEY`):** `gh workflow run media-tools.yml -f task=chroma -f target_path="<từ khoá>" -f out_dir="pexels:<dir>"`.
+     - **Engine khuyến nghị (`FlagshipEngine.tsx`):** 2.5D Parallax 3 lớp + Match-Cut Morph + `LineIcon` SVG tự vẽ (0% cảm giác AI) + `EditorialPhoto` khung ảnh báo chí + Sound Design nhiều lớp (music ducking + SFX).
+     - **Render Remotion & kéo MP4 về Drive:** `gh workflow run render.yml -f composition=<Comp> -f scale=0.5` (hoặc `1`) → chạy `media-tools.yml` với `out_dir=fetch_mp4:<dest.mp4>` để nén H.264 `+faststart`, `git pull`, rồi `gdrive mutate upload` thẳng lên thư mục **GNDC Cloud** cho anh xem trên điện thoại.
   4. Chế độ tự động 7:00 sáng mỗi ngày chạy qua `.github/workflows/daily-auto.yml`.
 
 ## 0-mac. Chạy trên macOS
