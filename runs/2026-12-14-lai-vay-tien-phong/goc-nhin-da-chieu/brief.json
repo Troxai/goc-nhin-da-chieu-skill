@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-14",
+  "channel": "goc-nhin-da-chieu",
+  "topic": "tài chính & bất động sản",
+  "source_article": "https://tienphong.vn/lai-suat-cho-vay-mua-nha-cuoi-nam-the-nao-post1899423.tpo",
+  "title": "Lãi vay mua nhà cuối năm 2026: Chênh nhau 4,55% giữa các ngân hàng — soi gì trước khi ký?",
+  "thesis": "Chênh lệch lãi vay mua nhà cuối năm giữa các ngân hàng lên tới 4,55% (5,8% đến 10,35%), nhưng với khoản vay 15–25 năm, quyết định đúng không nằm ở lãi ưu đãi ban đầu mà ở 4 điều khoản sau ưu đãi.",
+  "verified_numbers": [
+    {"bank": "VietinBank", "rate": "5,8% (12T), 6,5% (24T), 7,3% (36T)", "source": "Tiền Phong, CafeF"},
+    {"bank": "Agribank", "rate": "7,8% thông thường; 6,5% (5 năm đầu) & 7,5% (10 năm sau) cho <35 tuổi", "source": "Tiền Phong, MoneyF"},
+    {"bank": "ACB", "rate": "8,3% (12T), 8,8% (24T)", "source": "Tiền Phong, 24H"},
+    {"bank": "Vietcombank & BIDV", "rate": "9% (12T), BIDV 9,5% (18T) – 10% (24T)", "source": "Tiền Phong, 24H"},
+    {"bank": "Sacombank", "rate": "từ 10,35% (gói 10.000 tỷ, cố định 12–36T, sau đó +1,5–2%)", "source": "Tiền Phong, MoneyF"}
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-14",
+  "channel": "goc-nhin-da-chieu",
+  "slug": "2026-12-14-bitcoin-9-tuan",
+  "structure": "so",
+  "thesis": "Một tuần xanh tăng gần 3% sau 9 tuần lao dốc mất 46% chưa đủ để khẳng định đáy — bởi lịch sử năm 2022 cho thấy chính sau tuần xanh đầu tiên ấy, Bitcoin mới có cú rơi tiếp 40%.",
+  "lines": [
+    {
+      "id": "s01",
+      "chapter": "hook",
+      "text_display": "Bitcoin vừa chốt tuần xanh đầu tiên sau 9 tuần đỏ liên tiếp, tăng gần 3% lên quanh 47.587 USD.",
+      "text_tts": "Bít coin vừa chốt tuần xanh đầu tiên sau chín tuần đỏ liên tiếp, tăng gần ba phần trăm lên quanh bốn mươi bảy nghìn năm trăm tám mươi bảy đô la.",
+      "station": 1,
+      "visual": "Cutout đồng Bitcoin trên biểu đồ 9 cây nến đỏ và 1 cây nến xanh nhỏ + số +3% và 47.587 USD"
+    },
+    {
+      "id": "s02",
+      "chapter": "hook",
+      "text_display": "Nghe như tin mừng với người đang giữ hàng, đúng không?",
+      "text_tts": "Nghe như tin mừng với người đang giữ hàng, đúng không?",
+      "station": 1,
+      "visual": "Dấu hỏi lớn màu cam bên cạnh cây nến xanh nhỏ"
+    },
+    {
+      "id": "s03",
+      "chapter": "hook",
+      "text_display": "Nhưng lần duy nhất trước đó Bitcoin có chuỗi 9 tuần giảm như thế này, chuyện xảy ra ngay sau tuần xanh đầu tiên mới là điều đáng chú ý.",
+      "text_tts": "Nhưng lần duy nhất trước đó Bít coin có chuỗi chín tuần giảm như thế này, chuyện xảy ra ngay sau tuần xanh đầu tiên mới là điều đáng chú ý.",
+      "station": 1,
+      "visual": "Nhãn 2022 nổi bật gạch chân đỏ"
+    },
+    {
+      "id": "s04",
+      "chapter": "cu_roi",
+      "text_display": "Hãy nhìn lại con số thật của 9 tuần vừa qua.",
+      "text_tts": "Hãy nhìn lại con số thật của chín tuần vừa qua.",
+      "station": 2,
+      "visual": "Timeline từ 05/10 đến 14/12/2026"
+    },
+    {
+      "id": "s05",
+      "chapter": "cu_roi",
+      "text_display": "Từ đầu tháng 10 đến ngày 6 tháng 12, Bitcoin rơi từ 86.480 USD xuống còn 46.409 USD.",
+      "text_tts": "Từ đầu tháng mười đến ngày sáu tháng mười hai, Bít coin rơi từ tám mươi sáu nghìn bốn trăm tám mươi đô la xuống còn bốn mươi sáu nghìn bốn trăm lẻ chín đô la.",
+      "station": 2,
+      "visual": "Cutout lịch 9 tuần đỏ + mũi tên rơi từ 86.480 USD về 46.409 USD"
+    },
+    {
+      "id": "s06",
+      "chapter": "cu_roi",
+      "text_display": "Tức là chỉ trong hơn hai tháng, 46% giá trị đã bốc hơi.",
+      "text_tts": "Tức là chỉ trong hơn hai tháng, bốn mươi sáu phần trăm giá trị đã bốc hơi.",
+      "station": 2,
+      "visual": "Số lớn −46% chạy đếm màu đỏ"
+    },
+    {
+      "id": "s07",
+      "chapter": "cu_roi",
+      "text_display": "Cứ 100 triệu đồng bỏ vào đầu tháng 10, đến đầu tháng 12 chỉ còn khoảng 54 triệu.",
+      "text_tts": "Cứ một trăm triệu đồng bỏ vào đầu tháng mười, đến đầu tháng mười hai chỉ còn khoảng năm mươi tư triệu.",
+      "station": 2,
+      "visual": "Phép tính 100 TRIỆU → 54 TRIỆU"
+    },
+    {
+      "id": "s08",
+      "chapter": "cu_roi",
+      "text_display": "Thậm chí ngày 5 tháng 12, giá có lúc thủng về 40.876 USD, thấp nhất gần 3 năm.",
+      "text_tts": "Thậm chí ngày năm tháng mười hai, giá có lúc thủng về bốn mươi nghìn tám trăm bảy mươi sáu đô la, thấp nhất gần ba năm.",
+      "station": 3,
+      "visual": "Cutout khối Bitcoin nứt vỡ + mốc 40.876 USD"
+    },
+    {
+      "id": "s09",
+      "chapter": "cu_roi",
+      "text_display": "So với đỉnh lịch sử 126.200 USD hồi tháng 10 năm ngoái, Bitcoin đã mất khoảng 67%.",
+      "text_tts": "So với đỉnh lịch sử một trăm hai mươi sáu nghìn hai trăm đô la hồi tháng mười năm ngoái, Bít coin đã mất khoảng sáu mươi bảy phần trăm.",
+      "station": 3,
+      "visual": "Mũi tên từ 126.200 USD (10/2025) → −67%"
+    },
+    {
+      "id": "s10",
+      "chapter": "cu_roi",
+      "text_display": "Nói gọn lại: nếu bạn mất 46%, giá không chỉ cần tăng lại 46% để hoà vốn, mà phải tăng tới 85%.",
+      "text_tts": "Nói gọn lại: nếu bạn mất bốn mươi sáu phần trăm, giá không chỉ cần tăng lại bốn mươi sáu phần trăm để hoà vốn, mà phải tăng tới tám mươi lăm phần trăm.",
+      "station": 3,
+      "visual": "Số lớn CẦN +85% ĐỂ HOÀ VỐN gạch chân vàng"
+    },
+    {
+      "id": "s11",
+      "chapter": "bong_ma_2022",
+      "text_display": "Bây giờ đặt cú rơi năm 2026 cạnh lịch sử năm 2022.",
+      "text_tts": "Bây giờ đặt cú rơi năm hai nghìn không trăm hai mươi sáu cạnh lịch sử năm hai nghìn không trăm hai mươi hai.",
+      "station": 4,
+      "visual": "Tiêu đề 2022 VS 2026"
+    },
+    {
+      "id": "s12",
+      "chapter": "bong_ma_2022",
+      "text_display": "Từ cuối tháng 3 đến cuối tháng 5 năm 2022, Bitcoin cũng ghi nhận đúng 9 tuần đỏ liên tiếp.",
+      "text_tts": "Từ cuối tháng ba đến cuối tháng năm năm hai nghìn không trăm hai mươi hai, Bít coin cũng ghi nhận đúng chín tuần đỏ liên tiếp.",
+      "station": 4,
+      "visual": "Cutout cái bẫy gấu 2022 + nhãn 9 TUẦN ĐỎ (2022)"
+    },
+    {
+      "id": "s13",
+      "chapter": "bong_ma_2022",
+      "text_display": "Nhưng năm đó, 9 tuần giảm chỉ làm mất 37%, từ 46.828 USD về 29.468 USD.",
+      "text_tts": "Nhưng năm đó, chín tuần giảm chỉ làm mất ba mươi bảy phần trăm, từ bốn mươi sáu nghìn tám trăm hai mươi tám đô la về hai mươi chín nghìn bốn trăm sáu mươi tám đô la.",
+      "station": 4,
+      "visual": "So sánh 2022: −37% vs 2026: −46%"
+    },
+    {
+      "id": "s14",
+      "chapter": "bong_ma_2022",
+      "text_display": "Tức là cú trượt năm 2026 sâu hơn cả năm 2022.",
+      "text_tts": "Tức là cú trượt năm hai nghìn không trăm hai mươi sáu sâu hơn cả năm hai nghìn không trăm hai mươi hai.",
+      "station": 4,
+      "visual": "Nhãn SÂU HƠN 2022 màu đỏ"
+    },
+    {
+      "id": "s15",
+      "chapter": "bong_ma_2022",
+      "text_display": "Và điểm mấu chốt nằm ở đây: năm 2022, sau tuần xanh đầu tiên kết thúc chuỗi 9 tuần, nhiều người cũng tin đáy đã ở phía sau.",
+      "text_tts": "Và điểm mấu chốt nằm ở đây: năm hai nghìn không trăm hai mươi hai, sau tuần xanh đầu tiên kết thúc chuỗi chín tuần, nhiều người cũng tin đáy đã ở phía sau.",
+      "station": 4,
+      "visual": "Thẻ báo tóm tắt TradingView về nhịp hồi ngắn 2022"
+    },
+    {
+      "id": "s16",
+      "chapter": "bong_ma_2022",
+      "text_display": "Chỉ có điều là ngay trong chưa đầy hai tuần sau đó, Bitcoin lại giảm thêm khoảng 40% nữa.",
+      "text_tts": "Chỉ có điều là ngay trong chưa đầy hai tuần sau đó, Bít coin lại giảm thêm khoảng bốn mươi phần trăm nữa.",
+      "station": 4,
+      "visual": "Mũi tên cắm xuống + số lớn GIẢM THÊM −40% màu đỏ"
+    },
+    {
+      "id": "s17",
+      "chapter": "ap_luc",
+      "text_display": "Vậy điều gì đang đè lên Bitcoin ở cuối năm 2026?",
+      "text_tts": "Vậy điều gì đang đè lên Bít coin ở cuối năm hai nghìn không trăm hai mươi sáu?",
+      "station": 5,
+      "visual": "Tiêu đề AI ĐANG BÁN?"
+    },
+    {
+      "id": "s18",
+      "chapter": "ap_luc",
+      "text_display": "Đầu tiên là áp lực cắt lỗ khổng lồ: theo Báo Pháp Luật, nhà đầu tư Bitcoin ghi nhận khoản lỗ kỷ lục 16,4 tỷ USD chỉ trong một tuần.",
+      "text_tts": "Đầu tiên là áp lực cắt lỗ khổng lồ: theo Báo Pháp Luật, nhà đầu tư Bít coin ghi nhận khoản lỗ kỷ lục mười sáu phẩy bốn tỷ đô la chỉ trong một tuần.",
+      "station": 5,
+      "visual": "Cutout chồng tiền đô bốc hơi + số lớn 16,4 TỶ USD LỖ / 1 TUẦN"
+    },
+    {
+      "id": "s19",
+      "chapter": "ap_luc",
+      "text_display": "Thứ hai là dòng tiền tổ chức qua các quỹ ETF giao ngay tại Mỹ vẫn rất giằng co.",
+      "text_tts": "Thứ hai là dòng tiền tổ chức qua các quỹ Ét tê ép giao ngay tại Mỹ vẫn rất giằng co.",
+      "station": 6,
+      "visual": "Cutout két sắt quỹ ETF có 2 ống dòng tiền vào ra"
+    },
+    {
+      "id": "s20",
+      "chapter": "ap_luc",
+      "text_display": "Dù tuần qua có lúc hút ròng trở lại hơn 570 triệu USD theo SoSoValue, riêng phiên thứ Sáu các quỹ vẫn bị rút ròng 197,2 triệu USD.",
+      "text_tts": "Dù tuần qua có lúc hút ròng trở lại hơn năm trăm bảy mươi triệu đô la theo Sô Sô Va lưu, riêng phiên thứ Sáu các quỹ vẫn bị rút ròng một trăm chín mươi bảy phẩy hai triệu đô la.",
+      "station": 6,
+      "visual": "+570,9 TRIỆU USD VÀO vs −197,2 TRIỆU USD RÚT"
+    },
+    {
+      "id": "s21",
+      "chapter": "ap_luc",
+      "text_display": "Nghĩa là tay to chưa quay lại đồng thuận, mà vẫn đang thăm dò từng phiên.",
+      "text_tts": "Nghĩa là tay to chưa quay lại đồng thuận, mà vẫn đang thăm dò từng phiên.",
+      "station": 6,
+      "visual": "Nhãn TAY TO CÒN THĂM DÒ màu cam"
+    },
+    {
+      "id": "s22",
+      "chapter": "ap_luc",
+      "text_display": "Thứ ba là ba biến số mới cùng lúc xuất hiện: lãi suất của Fed, dòng vốn chảy sang cổ phiếu AI, và nỗi lo điện toán lượng tử.",
+      "text_tts": "Thứ ba là ba biến số mới cùng lúc xuất hiện: lãi suất của Phét, dòng vốn chảy sang cổ phiếu Ây Ai, và nỗi lo điện toán lượng tử.",
+      "station": 7,
+      "visual": "Cutout máy tính lượng tử + chip AI kéo dòng vốn"
+    },
+    {
+      "id": "s23",
+      "chapter": "ap_luc",
+      "text_display": "Một bộ phận nhà đầu tư lâu năm đã bán tiền số để chuyển vốn sang nhóm cổ phiếu hưởng lợi trực tiếp từ AI.",
+      "text_tts": "Một bộ phận nhà đầu tư lâu năm đã bán tiền số để chuyển vốn sang nhóm cổ phiếu hưởng lợi trực tiếp từ Ây Ai.",
+      "station": 7,
+      "visual": "Mũi tên BTC → CỔ PHIẾU AI"
+    },
+    {
+      "id": "s24",
+      "chapter": "ap_luc",
+      "text_display": "Giống như một chiếc xe vốn chạy bằng tiền rẻ, nay vừa hết đà, vừa bị xe đua AI bên cạnh hút mất khách.",
+      "text_tts": "Giống như một chiếc xe vốn chạy bằng tiền rẻ, nay vừa hết đà, vừa bị xe đua Ây Ai bên cạnh hút mất khách.",
+      "station": 7,
+      "visual": "Nhãn 3 ÁP LỰC: FED · AI · LƯỢNG TỬ"
+    },
+    {
+      "id": "s25",
+      "chapter": "mat_khac",
+      "text_display": "Nhưng nhìn từ phía ngược lại, bức tranh không hoàn toàn một màu xám.",
+      "text_tts": "Nhưng nhìn từ phía ngược lại, bức tranh không hoàn toàn một màu xám.",
+      "station": 8,
+      "visual": "Tiêu đề MẶT KHÁC"
+    },
+    {
+      "id": "s26",
+      "chapter": "mat_khac",
+      "text_display": "Thứ nhất, đến nay chưa có bất kỳ bằng chứng công khai nào cho thấy mật mã Bitcoin bị máy tính lượng tử xâm phạm.",
+      "text_tts": "Thứ nhất, đến nay chưa có bất kỳ bằng chứng công khai nào cho thấy mật mã Bít coin bị máy tính lượng tử xâm phạm.",
+      "station": 8,
+      "visual": "Cutout khiên bảo mật che ổ khoá Bitcoin"
+    },
+    {
+      "id": "s27",
+      "chapter": "mat_khac",
+      "text_display": "Ngày 10 tháng 12, cộng đồng phát triển Bitcoin đã nộp đề xuất cải tiến bảo mật chống lượng tử, cùng hơn 80 tổ chức lớn đang nâng cấp ví.",
+      "text_tts": "Ngày mười tháng mười hai, cộng đồng phát triển Bít coin đã nộp đề xuất cải tiến bảo mật chống lượng tử, cùng hơn tám mươi tổ chức lớn đang nâng cấp ví.",
+      "station": 8,
+      "visual": "Nhãn BIP SHRINCS · HƠN 80 TỔ CHỨC NÂNG CẤP"
+    },
+    {
+      "id": "s28",
+      "chapter": "mat_khac",
+      "text_display": "Thứ hai, dòng tiền ETF tuy giằng co nhưng chưa rút sạch; tuần qua vẫn là tuần dương đầu tiên sau 6 tuần liên tiếp bị rút.",
+      "text_tts": "Thứ hai, dòng tiền Ét tê ép tuy giằng co nhưng chưa rút sạch; tuần qua vẫn là tuần dương đầu tiên sau sáu tuần liên tiếp bị rút.",
+      "station": 8,
+      "visual": "Nhãn TUẦN DƯƠNG ĐẦU TIÊN SAU 6 TUẦN"
+    },
+    {
+      "id": "s29",
+      "chapter": "mat_khac",
+      "text_display": "Thứ ba, trong 15 năm tồn tại, Bitcoin đã nhiều lần trải qua những đợt nghi ngờ công nghệ tương tự rồi vẫn trụ lại.",
+      "text_tts": "Thứ ba, trong mười lăm năm tồn tại, Bít coin đã nhiều lần trải qua những đợt nghi ngờ công nghệ tương tự rồi vẫn trụ lại.",
+      "station": 8,
+      "visual": "Số 15 NĂM VẬN HÀNH"
+    },
+    {
+      "id": "s30",
+      "chapter": "ket",
+      "text_display": "Vậy chung quy lại, con số gần 3% của tuần vừa rồi nói lên điều gì với túi tiền của chúng ta?",
+      "text_tts": "Vậy chung quy lại, con số gần ba phần trăm của tuần vừa rồi nói lên điều gì với túi tiền của chúng ta?",
+      "station": 9,
+      "visual": "Tiêu đề BỨC TRANH THẬT"
+    },
+    {
+      "id": "s31",
+      "chapter": "ket",
+      "text_display": "Nó cho thấy đà rơi tự do tạm thời chững lại, chứ chưa phải tín hiệu xác nhận đảo chiều.",
+      "text_tts": "Nó cho thấy đà rơi tự do tạm thời chững lại, chứ chưa phải tín hiệu xác nhận đảo chiều.",
+      "station": 9,
+      "visual": "Nhãn CHỮNG LẠI ≠ ĐẢO CHIỀU màu cam gạch chân"
+    },
+    {
+      "id": "s32",
+      "chapter": "ket",
+      "text_display": "Với người dùng đòn bẩy hay vội bắt đáy theo một cây nến xanh, rủi ro lặp lại kịch bản tháng 6 năm 2022 vẫn còn nguyên.",
+      "text_tts": "Với người dùng đòn bẩy hay vội bắt đáy theo một cây nến xanh, rủi ro lặp lại kịch bản tháng sáu năm hai nghìn không trăm hai mươi hai vẫn còn nguyên.",
+      "station": 9,
+      "visual": "Nhãn CẨN TRỌNG ĐÒN BẨY · BÀI HỌC 2022"
+    },
+    {
+      "id": "s33",
+      "chapter": "ket",
+      "text_display": "Điều đáng theo dõi trong các tuần tới không phải một tuần tăng 3%, mà là dòng tiền ETF có giữ được đà vào ròng và tín hiệu lãi suất từ Fed.",
+      "text_tts": "Điều đáng theo dõi trong các tuần tới không phải một tuần tăng ba phần trăm, mà là dòng tiền Ét tê ép có giữ được đà vào ròng và tín hiệu lãi suất từ Phét.",
+      "station": 9,
+      "visual": "2 mốc theo dõi: DÒNG TIỀN ETF + TÍN HIỆU FED"
+    }
+  ]
+}

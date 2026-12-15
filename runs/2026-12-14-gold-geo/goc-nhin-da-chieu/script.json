@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-14",
+  "channel": "goc-nhin-da-chieu",
+  "slug": "2026-12-14-vang-sjc-geo",
+  "style": "geo-finance-map-flow",
+  "structure": "dong_tien",
+  "thesis": "Khi vàng SJC đắt hơn thế giới 18,4 triệu và chênh mua-bán 4 triệu/lượng, người mua đang gánh sẵn hai lớp rủi ro ngay lúc bước ra khỏi tiệm.",
+  "lines": [
+    {
+      "id": "s01",
+      "chapter": "hook",
+      "text_display": "Sáng 14 tháng 12, vàng miếng SJC vẫn neo ở 136 triệu đồng một lượng.",
+      "text_tts": "Sáng mười bốn tháng mười hai, vàng miếng Ét giê xê vẫn neo ở một trăm ba mươi sáu triệu đồng một lượng.",
+      "station": 1,
+      "visual": "Bản đồ vệ tinh Việt Nam zoom vào Hà Nội & TP.HCM, ghim đỏ 136 TRIỆU/LƯỢNG"
+    },
+    {
+      "id": "s02",
+      "chapter": "hook",
+      "text_display": "Nhưng nếu kéo bản đồ ra toàn cầu, cùng một lượng vàng đó ở thế giới chỉ khoảng 117,6 triệu đồng.",
+      "text_tts": "Nhưng nếu kéo bản đồ ra toàn cầu, cùng một lượng vàng đó ở thế giới chỉ khoảng một trăm mười bảy phẩy sáu triệu đồng.",
+      "station": 1,
+      "visual": "Bản đồ lùi ra toàn cầu, đường dòng tiền nối từ Mỹ/London về Việt Nam"
+    },
+    {
+      "id": "s03",
+      "chapter": "hook",
+      "text_display": "Chênh nhau tới 18,4 triệu đồng mỗi lượng — khoản tiền này đang đi đâu?",
+      "text_tts": "Chênh nhau tới mười tám phẩy bốn triệu đồng mỗi lượng — khoản tiền này đang đi đâu?",
+      "station": 1,
+      "visual": "Số lớn +18,4 TRIỆU/LƯỢNG nổi bật trên tuyến dòng tiền"
+    },
+    {
+      "id": "s04",
+      "chapter": "tram_1_fed",
+      "text_display": "Hãy lần theo dòng tiền bắt đầu từ Washington.",
+      "text_tts": "Hãy lần theo dòng tiền bắt đầu từ Oa sinh tơn.",
+      "station": 2,
+      "visual": "Bản đồ zoom vào Mỹ, ghim phát sáng WASHINGTON · FED"
+    },
+    {
+      "id": "s05",
+      "chapter": "tram_1_fed",
+      "text_display": "Tín hiệu lãi suất từ Fed giữ đồng đô la ở vùng cao, kéo tỷ giá bán ra tại Vietcombank lên 26.240 đồng.",
+      "text_tts": "Tín hiệu lãi suất từ Phét giữ đồng đô la ở vùng cao, kéo tỷ giá bán ra tại Việt com banh lên hai mươi sáu nghìn hai trăm bốn mươi đồng.",
+      "station": 2,
+      "visual": "Cutout nam châm USD + số 26.240 ĐỒNG/USD"
+    },
+    {
+      "id": "s06",
+      "chapter": "tram_2_the_gioi",
+      "text_display": "Từ đó, áp lực chảy sang sàn vàng quốc tế, kéo giá thế giới lùi về quanh 3.730 USD một ounce.",
+      "text_tts": "Từ đó, áp lực chảy sang sàn vàng quốc tế, kéo giá thế giới lùi về quanh ba nghìn bảy trăm ba mươi đô la một ao xơ.",
+      "station": 3,
+      "visual": "Tuyến sáng chạy từ Washington sang London/New York, số 3.730 USD/OUNCE"
+    },
+    {
+      "id": "s07",
+      "chapter": "tram_2_the_gioi",
+      "text_display": "Quy đổi theo tỷ giá ngân hàng, mức này tương đương khoảng 117,6 triệu đồng một lượng.",
+      "text_tts": "Quy đổi theo tỷ giá ngân hàng, mức này tương đương khoảng một trăm mười bảy phẩy sáu triệu đồng một lượng.",
+      "station": 3,
+      "visual": "Phép quy đổi 3.730 USD → 117,6 TRIỆU/LƯỢNG"
+    },
+    {
+      "id": "s08",
+      "chapter": "tram_3_viet_nam",
+      "text_display": "Nhưng khi dòng giá đó về tới Hà Nội và Thành phố Hồ Chí Minh, câu chuyện lại rẽ sang hướng khác.",
+      "text_tts": "Nhưng khi dòng giá đó về tới Hà Nội và Thành phố Hồ Chí Minh, câu chuyện lại rẽ sang hướng khác.",
+      "station": 4,
+      "visual": "Tuyến sáng bay về Việt Nam, zoom cận bản đồ vệ tinh Việt Nam"
+    },
+    {
+      "id": "s09",
+      "chapter": "tram_3_viet_nam",
+      "text_display": "SJC, DOJI, PNJ đồng loạt niêm yết bán ra 136 triệu, cao hơn thế giới hơn 15%.",
+      "text_tts": "Ét giê xê, Đô gi, Pê en gi đồng loạt niêm yết bán ra một trăm ba mươi sáu triệu, cao hơn thế giới hơn mười lăm phần trăm.",
+      "station": 4,
+      "visual": "Cutout thỏi vàng trên cán cân: 117,6 TRIỆU vs 136 TRIỆU (+15,6%)"
+    },
+    {
+      "id": "s10",
+      "chapter": "tram_3_viet_nam",
+      "text_display": "Chưa hết, giá mua vào chỉ 132 triệu — tức biên độ mua bán bị kéo giãn tới 4 triệu đồng một lượng.",
+      "text_tts": "Chưa hết, giá mua vào chỉ một trăm ba mươi hai triệu — tức biên độ mua bán bị kéo giãn tới bốn triệu đồng một lượng.",
+      "station": 5,
+      "visual": "Cutout quầy vàng + nhãn MUA 132 · BÁN 136 · CHÊNH 4 TRIỆU"
+    },
+    {
+      "id": "s11",
+      "chapter": "tram_4_tui_tien",
+      "text_display": "Thử làm phép tính đơn giản: bạn mua 1 lượng sáng nay hết 136 triệu, quay đầu bán lại ngay chỉ thu về 132 triệu.",
+      "text_tts": "Thử làm phép tính đơn giản: bạn mua một lượng sáng nay hết một trăm ba mươi sáu triệu, quay đầu bán lại ngay chỉ thu về một trăm ba mươi hai triệu.",
+      "station": 5,
+      "visual": "Phép tính chạy: 136 TRIỆU → 132 TRIỆU (−4 TRIỆU NGAY TẠI QUẦY)"
+    },
+    {
+      "id": "s12",
+      "chapter": "tram_4_tui_tien",
+      "text_display": "Thực tế, theo CafeF, người mua ở vùng đỉnh đầu tuần trước nếu bán sáng nay đang lỗ từ 5 đến 7 triệu đồng mỗi lượng.",
+      "text_tts": "Thực tế, theo Ca phê Ép, người mua ở vùng đỉnh đầu tuần trước nếu bán sáng nay đang lỗ từ năm đến bảy triệu đồng mỗi lượng.",
+      "station": 5,
+      "visual": "Số lớn LỖ 5 – 7 TRIỆU/LƯỢNG màu đỏ"
+    },
+    {
+      "id": "s13",
+      "chapter": "mat_khac",
+      "text_display": "Nhưng nhìn từ phía ngược lại, vì sao giá trong nước vẫn neo cao như vậy?",
+      "text_tts": "Nhưng nhìn từ phía ngược lại, vì sao giá trong nước vẫn neo cao như vậy?",
+      "station": 6,
+      "visual": "Tiêu đề MẶT KHÁC trên nền bản đồ mờ"
+    },
+    {
+      "id": "s14",
+      "chapter": "mat_khac",
+      "text_display": "Thứ nhất, nguồn cung vàng miếng nội địa còn hạn chế nên giá thường giảm chậm hơn thế giới.",
+      "text_tts": "Thứ nhất, nguồn cung vàng miếng nội địa còn hạn chế nên giá thường giảm chậm hơn thế giới.",
+      "station": 6,
+      "visual": "Cutout két sắt vàng + nhãn NGUỒN CUNG HẠN CHẾ"
+    },
+    {
+      "id": "s15",
+      "chapter": "mat_khac",
+      "text_display": "Thứ hai, nhu cầu tích trữ cuối năm cùng tỷ giá đô la neo cao vẫn giữ lực đỡ tâm lý cho người cầm dài hạn.",
+      "text_tts": "Thứ hai, nhu cầu tích trữ cuối năm cùng tỷ giá đô la neo cao vẫn giữ lực đỡ tâm lý cho người cầm dài hạn.",
+      "station": 6,
+      "visual": "Nhãn TÍCH TRỮ CUỐI NĂM · TỶ GIÁ 26.240"
+    },
+    {
+      "id": "s16",
+      "chapter": "ket",
+      "text_display": "Nói gọn lại: người mua vàng miếng lúc này đang gánh sẵn hai lớp chi phí — 18,4 triệu chênh thế giới và 4 triệu chênh tại quầy.",
+      "text_tts": "Nói gọn lại: người mua vàng miếng lúc này đang gánh sẵn hai lớp chi phí — mười tám phẩy bốn triệu chênh thế giới và bốn triệu chênh tại quầy.",
+      "station": 7,
+      "visual": "Sơ đồ 2 LỚP RỦI RO: +18,4 TRIỆU + 4 TRIỆU"
+    },
+    {
+      "id": "s17",
+      "chapter": "ket",
+      "text_display": "Điều đáng theo dõi trong các tuần tới không chỉ là giá thế giới, mà là khoảng cách 18 triệu này có bị thu hẹp lại hay không.",
+      "text_tts": "Điều đáng theo dõi trong các tuần tới không chỉ là giá thế giới, mà là khoảng cách mười tám triệu này có bị thu hẹp lại hay không.",
+      "station": 7,
+      "visual": "Mốc theo dõi: CHÊNH LỆCH 18,4 TRIỆU + TÍN HIỆU FED"
+    }
+  ]
+}
