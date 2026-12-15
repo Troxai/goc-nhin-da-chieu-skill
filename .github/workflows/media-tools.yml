@@ -94,8 +94,48 @@ jobs:
             print(f"Saved {dest}/p{idx:02d}.jpg ({p.get('photographer', '')})")
           PY
 
+      - name: Check connected YouTube channel & Facebook Page (read-only)
+        if: ${{ github.event.inputs.out_dir == 'check_channels' }}
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+        run: |
+          pip install -q google-auth google-api-python-client
+          python3 - <<'PY'
+          import json, os, urllib.request
+          res = {}
+          # 1. Check Facebook Page name (public metadata only)
+          try:
+            pid = os.environ.get("FB_PAGE_ID", "").strip()
+            tok = os.environ.get("FB_PAGE_TOKEN", "").strip()
+            url = f"https://graph.facebook.com/v21.0/{pid}?fields=id,name,link&access_token={tok}"
+            data = json.loads(urllib.request.urlopen(url, timeout=15).read().decode())
+            res["facebook"] = {"id": data.get("id"), "name": data.get("name"), "link": data.get("link")}
+          except Exception as e:
+            res["facebook"] = {"error": str(e)}
+          # 2. Check YouTube Channel name (public metadata only)
+          try:
+            from google.oauth2.credentials import Credentials
+            from googleapiclient.discovery import build
+            info = json.loads(os.environ["YOUTUBE_TOKEN_JSON"])
+            creds = Credentials.from_authorized_user_info(info)
+            yt = build("youtube", "v3", credentials=creds)
+            ch = yt.channels().list(part="snippet", mine=True).execute()
+            items = ch.get("items", [])
+            if items:
+              res["youtube"] = {"id": items[0]["id"], "title": items[0]["snippet"]["title"], "customUrl": items[0]["snippet"].get("customUrl")}
+            else:
+              res["youtube"] = {"error": "No channel found"}
+          except Exception as e:
+            res["youtube"] = {"error": str(e)}
+          with open("runs/channel_check.json", "w", encoding="utf-8") as f:
+            json.dump(res, f, ensure_ascii=False, indent=2)
+          print(json.dumps(res, ensure_ascii=False, indent=2))
+          PY
+
       - name: Run chroma_key cutout
-        if: ${{ github.event.inputs.task == 'chroma' && !startsWith(github.event.inputs.out_dir, 'fetch_mp4:') && !startsWith(github.event.inputs.out_dir, 'map_tiles:') && !startsWith(github.event.inputs.out_dir, 'pexels:') }}
+        if: ${{ github.event.inputs.task == 'chroma' && !startsWith(github.event.inputs.out_dir, 'fetch_mp4:') && !startsWith(github.event.inputs.out_dir, 'map_tiles:') && !startsWith(github.event.inputs.out_dir, 'pexels:') && github.event.inputs.out_dir != 'check_channels' }}
         env:
           IN_DIR: ${{ github.event.inputs.target_path }}
         run: |
