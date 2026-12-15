@@ -7,6 +7,7 @@ import {BdsLaiVayDoc, TOTAL as BDS_DOC_TOTAL} from './episodes/2026-12-14-bds-la
 import {BdsLaiVayMotion, TOTAL as BDS_MOTION_TOTAL} from './episodes/2026-12-14-bds-lai-vay-motion';
 import {BdsLaiVayFlagship, TOTAL as BDS_FLAGSHIP_TOTAL} from './episodes/2026-12-14-bds-lai-vay-flagship';
 import {LaiVayTienPhong, TOTAL as TP_TOTAL} from './episodes/2026-12-14-lai-vay-tien-phong';
+import {LaiVayPro, TOTAL as PRO_TOTAL} from './episodes/2026-12-14-lai-vay-pro';
 // Each episode: add <Composition id="<date>-<slug>" component={...} durationInFrames={TOTAL} .../>
 export const RemotionRoot: React.FC = () => (
   <>
@@ -17,5 +18,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="BdsLaiVayMotion" component={BdsLaiVayMotion} durationInFrames={BDS_MOTION_TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="BdsLaiVayFlagship" component={BdsLaiVayFlagship} durationInFrames={BDS_FLAGSHIP_TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="LaiVayTienPhong" component={LaiVayTienPhong} durationInFrames={TP_TOTAL} fps={30} width={1080} height={1920} />
+    <Composition id="LaiVayPro" component={LaiVayPro} durationInFrames={PRO_TOTAL} fps={30} width={1080} height={1920} />
   </>
 );
