@@ -82,8 +82,8 @@ Mọi con số trong hook **phải là số đã kiểm trong `brief.json`**. N�
 1. Không khuyên mua/bán tài sản, mã, sàn cụ thể; không dự báo giá mục tiêu. Chỉ phân tích "cuộc chơi đang có lợi cho phía nào".
 2. Không công kích chính sách/cơ quan quản lý; giải thích lý do của chính sách trước rồi mới nói điểm cần điều chỉnh.
 3. Không con số nào thiếu mốc so sánh; không số chưa kiểm.
-4. Không xưng tên người dẫn, không quảng cáo app/sản phẩm, không "link in bio", không xin like/share.
-5. **Không đọc "không phải khuyến nghị đầu tư" thành lời.** Câu cuối của lời thoại là câu đúc kết. Dòng miễn trừ chỉ hiện chữ nhỏ ở khung cuối và nằm trong mô tả bài đăng.
+4. Không xưng tên người dẫn, không quảng cáo app/sản phẩm, không "link in bio". **Có 1 câu voice CTA ngắn ở cuối video** (mời bình luận góc nhìn + bấm theo dõi lịch 08:00 · 11:00 · 20:00 mỗi ngày), đi kèm màn hình CTA outro.
+5. **Không đọc "không phải khuyến nghị đầu tư" thành lời.** Dòng miễn trừ chỉ hiện chữ nhỏ ở đáy khung hình và nằm trong mô tả bài đăng.
 
 ## Kỹ thuật trường `text_tts` / `text_display`
 

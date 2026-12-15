@@ -16,10 +16,14 @@ Skill nằm ở `~/.claude/skills/social-video` (gọi là `$SKILL`). Workspace 
      - **Tạo giọng Thanh Bình (VieNeu-TTS API):** `gh workflow run media-tools.yml -f task=tts -f target_path=<script.json> -f out_dir=<voice_dir>` (tự commit kết quả về repo).
      - **Tách nền xanh / rembg / khớp chữ Whisper:** `gh workflow run media-tools.yml -f task=chroma|rembg|whisper -f target_path=<path>`.
      - **Ảnh vệ tinh thật Esri (BĐS & Tài chính):** `gh workflow run media-tools.yml -f task=chroma -f target_path="<lat> <lon>" -f out_dir="map_tiles:<dir>"`.
-     - **Ảnh chụp thật Pexels (nếu đã thêm `PEXELS_API_KEY`):** `gh workflow run media-tools.yml -f task=chroma -f target_path="<từ khoá>" -f out_dir="pexels:<dir>"`.
-     - **Engine khuyến nghị (`FlagshipEngine.tsx`):** 2.5D Parallax 3 lớp + Match-Cut Morph + `LineIcon` SVG tự vẽ (0% cảm giác AI) + `EditorialPhoto` khung ảnh báo chí + Sound Design nhiều lớp (music ducking + SFX).
+     - **Ảnh chụp thật Pexels (`PEXELS_API_KEY` đã cài trên GitHub Secrets):** `gh workflow run media-tools.yml -f task=chroma -f target_path="<từ khoá>" -f out_dir="pexels:<dir>"`.
+     - **Chuẩn hình ảnh mới (BẮT BUỘC — anh chốt 15/12/2026):**
+       - **KHÔNG trùng lặp hình ảnh / biểu tượng giữa các video** — mỗi tập phải có bộ ảnh riêng (ảnh thật Pexels, ảnh từ chính bài báo, hoặc ảnh phóng sự 35mm Nano Banana) + đổi nền liên tục theo từng phân đoạn (chỉ dùng bản đồ Esri khi có địa danh/BĐS, không giữ map chạy suốt video).
+       - **Được dùng logo/badge thương hiệu** (ngân hàng, báo chí, đơn vị) ở dạng minh hoạ số liệu trung lập.
+       - **Luôn có 1 câu voice CTA ngắn ở cuối video** (mời bình luận + theo dõi lịch **08:00 · 11:00 · 20:00** mỗi ngày).
+     - **Engine khuyến nghị (`FlagshipEngine.tsx` / mẫu `LaiVayPro`):** Đổi nền phóng sự liên tục + biểu đồ có logo đơn vị + `LineIcon` SVG tự vẽ + Sound Design nhiều lớp + CTA Outro có voice.
      - **Render Remotion & kéo MP4 về Drive:** `gh workflow run render.yml -f composition=<Comp> -f scale=0.5` (hoặc `1`) → chạy `media-tools.yml` với `out_dir=fetch_mp4:<dest.mp4>` để nén H.264 `+faststart`, `git pull`, rồi `gdrive mutate upload` thẳng lên thư mục **GNDC Cloud** cho anh xem trên điện thoại.
-  4. Chế độ tự động 7:00 sáng mỗi ngày chạy qua `.github/workflows/daily-auto.yml`.
+  4. Chế độ tự động 3 khung giờ mỗi ngày (**08:00 · 11:00 · 20:00 VN**) chạy qua `.github/workflows/daily-auto.yml`.
 
 ## 0-mac. Chạy trên macOS
 Xem `README.md` của repo cài đặt. Khác VPS: không cần Xvfb; `render_safe.py` tự dùng `angle` (Metal) trên Mac; `word_times.py` tự chuyển Whisper sang CPU (model medium) khi không có CUDA; `config/env` đặt `CHROME_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"`. VieNeu chạy trên máy (CPU/MPS), chậm hơn VPS GPU — chờ lâu hơn là bình thường.
