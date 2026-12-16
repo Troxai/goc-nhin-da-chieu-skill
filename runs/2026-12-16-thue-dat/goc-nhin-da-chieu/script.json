@@ -1,0 +1,67 @@
+{
+  "episode_id": "2026-12-16-thue-dat",
+  "title": "Thuế đất bỏ hoang 0,2% từ 1/7/2027: Ai bị đánh thuế, ai được đề xuất ân hạn?",
+  "voice": "Thanh Bình",
+  "lines": [
+    {
+      "id": "01",
+      "scene": "hook",
+      "text": "Mua một lô đất để dành chưa kịp xây nhà, liệu có sắp bị đánh thuế đất bỏ hoang không?"
+    },
+    {
+      "id": "02",
+      "scene": "hook_fact",
+      "text": "Câu hỏi này đang nóng nhất sáng nay, khi mốc áp thuế suất không phẩy hai phần trăm từ mùng một tháng bảy năm hai nghìn hai mươi bảy đang đến gần."
+    },
+    {
+      "id": "03",
+      "scene": "policy_law",
+      "text": "Theo luật thuế sửa đổi đã được Quốc hội thông qua, đất bỏ hoang sẽ chịu mức thuế không phẩy hai phần trăm trên giá tính thuế."
+    },
+    {
+      "id": "04",
+      "scene": "cycle_change",
+      "text": "Không chỉ vậy, từ năm hai nghìn hai mươi tám, chu kỳ ổn định giá đất tính thuế cũng rút ngắn từ năm năm xuống còn ba năm."
+    },
+    {
+      "id": "05",
+      "scene": "cycle_meaning",
+      "text": "Điều này có nghĩa là giá tính thuế sẽ bám sát thị trường nhanh hơn, khiến chi phí ôm đất không khai thác tăng lên rõ rệt."
+    },
+    {
+      "id": "06",
+      "scene": "horea_proposal",
+      "text": "Nhưng điểm tranh luận lớn nhất sáng mười sáu tháng mười hai lại nằm ở ranh giới giữa người đầu cơ và người mua ở thực."
+    },
+    {
+      "id": "07",
+      "scene": "horea_detail",
+      "text": "Hiệp hội Bất động sản Thành phố Hồ Chí Minh vừa đề xuất ân hạn từ ba đến năm năm cho người dân chỉ sở hữu duy nhất một nền nhà."
+    },
+    {
+      "id": "08",
+      "scene": "horea_reason",
+      "text": "Bởi rất nhiều gia đình tích cóp mua được một mảnh đất, nhưng chưa đủ tiền xây dựng ngay, hoặc đang vướng thủ tục pháp lý."
+    },
+    {
+      "id": "09",
+      "scene": "contrast_policy",
+      "text": "Nhìn rộng hơn, chính sách thuế giai đoạn hai nghìn hai mươi sáu đến hai nghìn hai mươi bảy đang phân hóa rất rõ."
+    },
+    {
+      "id": "10",
+      "scene": "contrast_support",
+      "text": "Trong khi đất bỏ hoang bị siết chặt, thì hộ kinh doanh doanh thu dưới mười tỷ đồng một năm lại được giảm ba mươi phần trăm thuế theo Nghị định ba trăm chín mươi tám."
+    },
+    {
+      "id": "11",
+      "scene": "takeaway",
+      "text": "Thông điệp điều hành rất nhất quán: khuyến khích dòng tiền chảy vào sản xuất kinh doanh, thay vì nằm im trong những lô đất bỏ trống."
+    },
+    {
+      "id": "12",
+      "scene": "cta",
+      "text": "Bạn thấy đề xuất ân hạn ba đến năm năm cho người có một nền nhà có hợp lý không? Bình luận bên dưới và theo dõi Góc Nhìn Đa Chiều lúc tám giờ và mười chín giờ mỗi ngày nhé."
+    }
+  ]
+}

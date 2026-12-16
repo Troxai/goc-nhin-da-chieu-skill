@@ -6,14 +6,10 @@ publish_time: "17:30"   # giờ đăng mặc định (+07)
 daily_slots:
   - slot: 1
     time_vn: "08:00"
-    category: "hạ tầng, chính sách, luật, thuế"
-    focus: "Hạ tầng trọng điểm (cao tốc, vành đai, sân bay, metro), chính sách mới, luật, thuế ảnh hưởng trực tiếp tới người dân & nhà đầu tư."
+    category: "hạ tầng, chính sách, luật, thuế & bất động sản"
+    focus: "Hạ tầng trọng điểm, chính sách mới, luật, thuế và các điểm nghẽn/dự án BĐS ảnh hưởng trực tiếp tới người dân & nhà đầu tư."
   - slot: 2
-    time_vn: "11:00"
-    category: "bất động sản"
-    focus: "Dự án được nhà nước chú trọng, các điểm nghẽn pháp lý/nguồn cung/tín dụng trong BĐS, mặt bằng giá và quy hoạch."
-  - slot: 3
-    time_vn: "20:00"
+    time_vn: "19:00"
     category: "tài chính, thị trường"
     focus: "Giá vàng, Bitcoin, chứng khoán, lãi suất ngân hàng và dòng tiền vĩ mô."
 

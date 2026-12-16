@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-16",
+  "slot": "08:00 VN — Hạ tầng, chính sách, luật, thuế & BĐS",
+  "channel": "goc-nhin-da-chieu",
+  "topic": "Thuế đất bỏ hoang 0,2% từ 1/7/2027 và đề xuất ân hạn 3-5 năm cho người có một nền nhà",
+  "angle": "Phân tích sắc thuế mới đánh vào đất bỏ hoang và ranh giới giữa người đầu cơ với người dân mua 1 lô đất tích cóp chưa kịp xây nhà.",
+  "facts": [
+    {
+      "claim": "Quốc hội đã thông qua quy định áp thuế suất 0,2% với đất bỏ hoang, chính thức có hiệu lực từ ngày 01/07/2027.",
+      "sources": ["VnExpress", "CafeF", "VietnamPlus", "Chinhphu.vn"]
+    },
+    {
+      "claim": "Ngày 16/12/2026, Hiệp hội BĐS TP.HCM (HoREA) góp ý nghị định hướng dẫn Luật Đất đai 2026, đề xuất ân hạn 3 đến 5 năm cho người dân chỉ có 1 nền nhà chưa kịp xây dựng.",
+      "sources": ["Dân Trí (16/12/2026)", "VnExpress"]
+    },
+    {
+      "claim": "Từ năm 2028, chu kỳ ổn định giá đất tính thuế sử dụng đất phi nông nghiệp rút ngắn từ 5 năm xuống còn 3 năm.",
+      "sources": ["LuatVietnam", "Chinhphu.vn"]
+    },
+    {
+      "claim": "Song song đó, theo Nghị định 398/2026/NĐ-CP, hộ kinh doanh có doanh thu không quá 10 tỷ đồng/năm trong giai đoạn 2026-2027 được giảm 30% thuế.",
+      "sources": ["VOV", "Thư Viện Pháp Luật"]
+    }
+  ]
+}
