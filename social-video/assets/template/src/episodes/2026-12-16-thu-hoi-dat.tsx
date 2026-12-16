@@ -76,18 +76,13 @@ const Txt: React.FC<{s: number; c?: string; w?: number; it?: boolean; ls?: numbe
   <div style={{fontFamily: font, fontSize: s, fontWeight: w, color: c, fontStyle: it ? 'italic' : 'normal', letterSpacing: ls, lineHeight: lh,
     textTransform: up ? 'uppercase' : 'none', whiteSpace: wrap ? 'normal' : 'nowrap', textAlign: 'center', textShadow: '0 6px 24px rgba(0,0,0,.45)'}}>{children}</div>
 );
-let uid = 0;
 const Dots: React.FC<{d: string; at: number; dur?: number; color?: string; w?: number}> = ({d, at, dur = 16, color = C.line, w = 5}) => {
   const f = useCurrentFrame();
-  const id = React.useMemo(() => `td${uid++}`, []);
   const p = ramp(f, at, dur, (t) => t);
   if (p <= 0) return null;
   return (
     <svg style={{position: 'absolute', left: 0, top: 0, overflow: 'visible', pointerEvents: 'none'}} width={1} height={1}>
-      <defs><mask id={id} maskUnits="userSpaceOnUse" x={-20000} y={-20000} width={40000} height={40000}>
-        <path d={d} fill="none" stroke="#fff" strokeWidth={w * 4} pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - p} />
-      </mask></defs>
-      <path d={d} fill="none" stroke={color} strokeWidth={w} strokeDasharray={`${w * 0.2} ${w * 2.6}`} strokeLinecap="round" mask={`url(#${id})`} />
+      <path d={d} fill="none" stroke={color} strokeWidth={w} strokeDasharray="10 14" strokeLinecap="round" opacity={p} />
     </svg>
   );
 };
@@ -128,8 +123,12 @@ const Board: React.FC<{cam: {x: number; y: number; z: number}}> = ({cam}) => {
   return (
     <>
       <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 40%, ${t.mid}, ${t.edge} 75%)`}} />
-      <AbsoluteFill style={{backgroundImage: lines, backgroundSize: `${1200 * Math.max(0.5, cam.z)}px ${2024 * Math.max(0.5, cam.z)}px`,
-        backgroundPosition: `${-cam.x * 0.35 * cam.z}px ${-cam.y * 0.35 * cam.z}px`}} />
+      <AbsoluteFill style={{
+        opacity: 0.08,
+        backgroundImage: 'linear-gradient(to right, #efe2c4 1px, transparent 1px), linear-gradient(to bottom, #efe2c4 1px, transparent 1px)',
+        backgroundSize: `${120 * Math.max(0.5, cam.z)}px ${120 * Math.max(0.5, cam.z)}px`,
+        backgroundPosition: `${-cam.x * 0.35 * cam.z}px ${-cam.y * 0.35 * cam.z}px`,
+      }} />
     </>
   );
 };
