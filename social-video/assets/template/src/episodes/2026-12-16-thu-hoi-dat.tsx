@@ -130,10 +130,6 @@ const Board: React.FC<{cam: {x: number; y: number; z: number}}> = ({cam}) => {
       <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 40%, ${t.mid}, ${t.edge} 75%)`}} />
       <AbsoluteFill style={{backgroundImage: lines, backgroundSize: `${1200 * Math.max(0.5, cam.z)}px ${2024 * Math.max(0.5, cam.z)}px`,
         backgroundPosition: `${-cam.x * 0.35 * cam.z}px ${-cam.y * 0.35 * cam.z}px`}} />
-      <AbsoluteFill style={{opacity: 0.08, mixBlendMode: 'screen'}}>
-        <svg width="1080" height="1920"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves={2} seed={f % 30} /></filter>
-          <rect width="1080" height="1920" filter="url(#g)" /></svg>
-      </AbsoluteFill>
     </>
   );
 };
