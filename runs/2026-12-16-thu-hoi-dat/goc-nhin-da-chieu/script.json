@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-16",
+  "channel": "goc-nhin-da-chieu",
+  "slug": "2026-12-16-thu-hoi-dat",
+  "style": "infinite-board",
+  "lines": [
+    {
+      "id": "n1",
+      "chapter": "hook",
+      "text_display": "Dự án nhà ở cho thuê và trung tâm logistics trên 50 ha sắp có thể thuộc diện Nhà nước thu hồi đất?",
+      "text_tts": "Dự án nhà ở cho thuê và trung tâm lô gít tích trên năm mươi héc ta sắp có thể thuộc diện Nhà nước thu hồi đất?"
+    },
+    {
+      "id": "n2",
+      "chapter": "context",
+      "text_display": "Trong dự thảo Luật Đất đai sửa đổi, Chính phủ giữ nguyên 32 trường hợp thu hồi đất hiện hành, đồng thời đề xuất bổ sung thêm 3 trường hợp mới.",
+      "text_tts": "Trong dự thảo Luật Đất đai sửa đổi, Chính phủ giữ nguyên ba mươi hai trường hợp thu hồi đất hiện hành, đồng thời đề xuất bổ sung thêm ba trường hợp mới."
+    },
+    {
+      "id": "n3",
+      "chapter": "case1",
+      "text_display": "Thứ nhất là thu hồi đất để thực hiện Điều ước quốc tế mà Việt Nam là thành viên có yêu cầu phải thu hồi đất.",
+      "text_tts": "Thứ nhất là thu hồi đất để thực hiện Điều ước quốc tế mà Việt Nam là thành viên có yêu cầu phải thu hồi đất."
+    },
+    {
+      "id": "n4",
+      "chapter": "case2",
+      "text_display": "Thứ hai là các dự án đầu tư xây dựng nhà ở công vụ, nhà ở cho thuê và nhà ở chính sách.",
+      "text_tts": "Thứ hai là các dự án đầu tư xây dựng nhà ở công vụ, nhà ở cho thuê và nhà ở chính sách."
+    },
+    {
+      "id": "n5",
+      "chapter": "case3",
+      "text_display": "Thứ ba là dự án trung tâm logistics phục vụ cảng biển, cảng hàng không, cảng thủy nội địa có quy mô trên 50 ha.",
+      "text_tts": "Thứ ba là dự án trung tâm lô gít tích phục vụ cảng biển, cảng hàng không, cảng thủy nội địa có quy mô trên năm mươi héc ta."
+    },
+    {
+      "id": "n6",
+      "chapter": "nq254",
+      "text_display": "Chưa hết, dự thảo còn đề nghị luật hóa 3 trường hợp từ Nghị quyết 254, nổi bật nhất là cơ chế mốc 75%.",
+      "text_tts": "Chưa hết, dự thảo còn đề nghị luật hóa ba trường hợp từ Nghị quyết hai trăm năm mươi tư, nổi bật nhất là cơ chế mốc bảy mươi lăm phần trăm."
+    },
+    {
+      "id": "n7",
+      "chapter": "rule75",
+      "text_display": "Cụ thể, nếu chủ đầu tư đã thỏa thuận được trên 75% diện tích và hơn 75% số người có đất, Hội đồng nhân dân cấp tỉnh sẽ xem xét thu hồi phần còn lại.",
+      "text_tts": "Cụ thể, nếu chủ đầu tư đã thỏa thuận được trên bảy mươi lăm phần trăm diện tích và hơn bảy mươi lăm phần trăm số người có đất, Hội đồng nhân dân cấp tỉnh sẽ xem xét thu hồi phần còn lại."
+    },
+    {
+      "id": "n8",
+      "chapter": "defense",
+      "text_display": "Ngoài ra, nhóm quốc phòng an ninh cũng bổ sung thu hồi đất làm bãi tạm giữ phương tiện vi phạm, trung tâm sát hạch lái xe và nhà khách.",
+      "text_tts": "Ngoài ra, nhóm quốc phòng an ninh cũng bổ sung thu hồi đất làm bãi tạm giữ phương tiện vi phạm, trung tâm sát hạch lái xe và nhà khách."
+    },
+    {
+      "id": "mk",
+      "chapter": "mat_khac",
+      "text_display": "Mặt khác, cơ quan thẩm tra là Ủy ban Kinh tế và Tài chính yêu cầu phải lượng hóa rõ tiêu chí lợi ích công cộng, hạn chế tối đa thu hồi đất ở của dân chỉ để đấu giá tạo nguồn thu, và tránh thu hồi đất hai lần cho cùng một dự án.",
+      "text_tts": "Mặt khác, cơ quan thẩm tra là Ủy ban Kinh tế và Tài chính yêu cầu phải lượng hóa rõ tiêu chí lợi ích công cộng, hạn chế tối đa thu hồi đất ở của dân chỉ để đấu giá tạo nguồn thu, và tránh thu hồi đất hai lần cho cùng một dự án."
+    },
+    {
+      "id": "n9",
+      "chapter": "closing",
+      "text_display": "Theo bạn, mở rộng thu hồi đất để gỡ điểm nghẽn dự án hay cần siết chặt hơn để bảo vệ quyền lợi người dân? Bình luận bên dưới nhé.",
+      "text_tts": "Theo bạn, mở rộng thu hồi đất để gỡ điểm nghẽn dự án hay cần siết chặt hơn để bảo vệ quyền lợi người dân? Bình luận bên dưới nhé."
+    }
+  ]
+}
