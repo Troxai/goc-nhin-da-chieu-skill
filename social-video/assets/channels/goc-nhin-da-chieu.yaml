@@ -1,17 +1,8 @@
 name: Góc nhìn đa chiều
 slug: goc-nhin-da-chieu
 language: vi
-topics: [hạ tầng và chính sách luật thuế, bất động sản, vàng, bitcoin, lãi suất ngân hàng, chứng khoán, vĩ mô]
-publish_time: "17:30"   # giờ đăng mặc định (+07)
-daily_slots:
-  - slot: 1
-    time_vn: "08:00"
-    category: "hạ tầng, chính sách, luật, thuế & bất động sản"
-    focus: "Hạ tầng trọng điểm, chính sách mới, luật, thuế và các điểm nghẽn/dự án BĐS ảnh hưởng trực tiếp tới người dân & nhà đầu tư."
-  - slot: 2
-    time_vn: "19:00"
-    category: "tài chính, thị trường"
-    focus: "Giá vàng, Bitcoin, chứng khoán, lãi suất ngân hàng và dòng tiền vĩ mô."
+topics: [vàng, bitcoin, lãi suất ngân hàng, đại gia và tài sản lớn, bất động sản, chứng khoán, vĩ mô]
+publish_time: "17:30"   # giờ đăng mặc định (+07), anh chốt 2026-11-08 theo gợi ý YouTube: đăng trước đợt xem 18–21h. Thêm video thứ 2 → 10:30. Lên lịch: scripts/publish_at.sh <run> "<ngày> 17:30 +07"
 
 # Ưu tiên chủ đề (cập nhật 2026-11-05 theo số liệu 100 video Facebook gần nhất:
 # median view — bitcoin 23.685, vàng 7.463, đại gia 3.278, chứng khoán 462, lãi suất/vĩ mô 264, BĐS 244; toàn trang 287).
