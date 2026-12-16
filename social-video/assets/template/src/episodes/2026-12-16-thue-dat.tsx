@@ -112,7 +112,7 @@ export const ThueDat2027: React.FC = () => {
         <AbsoluteFill style={{opacity: s2Op}}>
           <div style={{position: 'absolute', top: 240, left: 60, right: 60}}>
             <div style={{display: 'flex', alignItems: 'center', gap: 18}}>
-              <LineIcon type="scale" size={56} color={C.amber} startFrame={S.s03} />
+              <LineIcon name="building" size={56} color={C.amber} at={S.s03} />
               <div>
                 <div style={{fontFamily: mono, fontSize: 22, color: C.amber, letterSpacing: 1.5}}>QUỐC HỘI THÔNG QUA · 20/11/2026</div>
                 <div style={{fontFamily: font, fontWeight: 900, fontSize: 44, color: C.white}}>2 ĐIỂM THAY ĐỔI CỐT LÕI</div>
