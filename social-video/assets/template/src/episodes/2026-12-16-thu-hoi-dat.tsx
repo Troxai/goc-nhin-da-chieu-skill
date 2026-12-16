@@ -152,12 +152,7 @@ export const ThuHoiDatBoard: React.FC = () => {
         transform: `scale(${cam.z}) translate(${-cam.x}px, ${-cam.y}px)`,
         transformOrigin: '0 0',
       }}>
-        {/* Dotted threads connecting all 10 stations */}
-        {P.slice(0, -1).map((a, i) => {
-          const b = P[i + 1];
-          const midY = (a.y + b.y) / 2;
-          return <Dots key={i} d={`M ${a.x} ${a.y + 420} C ${a.x} ${midY}, ${b.x} ${midY}, ${b.x} ${b.y - 420}`} at={T(i + 1) - 14} dur={20} />;
-        })}
+        {/* Stations connected by smooth camera travel */}
 
         {/* STATION 0 (n1): Hook + Apartment cutout */}
         <El x={P[0].x} y={P[0].y - 440} at={T(0, 0.1)} kind="pop"><Tag bg={C.red}>LUẬT ĐẤT ĐAI SỬA ĐỔI</Tag></El>
@@ -202,10 +197,10 @@ export const ThuHoiDatBoard: React.FC = () => {
         <El x={P[5].x} y={P[5].y - 40} at={T(5, 0.6)} w={880}><Txt s={64} c={C.cream} wrap>LUẬT HÓA 3 CƠ CHẾ</Txt></El>
         <El x={P[5].x} y={P[5].y + 130} at={T(5, 1.4)} kind="pop"><Txt s={108} c={C.orange}>MỐC 75%</Txt></El>
 
-        {/* STATION 6 (n7): Mốc >75% + Handshake BW cutout with rising 75% red fill */}
+        {/* STATION 6 (n7): Mốc >75% + Zoning map board cutout with rising 75% red fill */}
         <El x={P[6].x} y={P[6].y - 420} at={T(6, 0.2)}><Txt s={38} c={C.mute}>CHỦ ĐẦU TƯ THỎA THUẬN ĐƯỢC</Txt></El>
-        <El x={P[6].x} y={P[6].y - 120} at={T(6, 0.3)} kind="pop">
-          <Cut src={`${DIR}/raw/_cutout/c05.png`} w={560} h={480} tone={BW} fill={fill75} fillColor={C.red} />
+        <El x={P[6].x} y={P[6].y - 110} at={T(6, 0.3)} kind="pop">
+          <Cut src={`${DIR}/raw/_cutout/c09.png`} w={540} h={480} tone={SEPIA} fill={fill75} fillColor={C.red} />
         </El>
         <El x={P[6].x} y={P[6].y + 180} at={T(6, 0.8)} w={760}>
           <div style={{display: 'flex', justifyContent: 'space-between', marginBottom: 8}}><Txt s={30} c={C.cream}>DIỆN TÍCH &amp; SỐ NGƯỜI</Txt><Txt s={38} c={C.red}>&gt; 75%</Txt></div>
