@@ -21,6 +21,7 @@ Skill nằm ở `~/.claude/skills/social-video` (gọi là `$SKILL`). Workspace 
        - **KHÔNG trùng lặp hình ảnh / biểu tượng giữa các video** — mỗi tập phải có bộ ảnh riêng (ảnh thật Pexels, ảnh từ chính bài báo, hoặc ảnh phóng sự 35mm Nano Banana) + đổi nền liên tục theo từng phân đoạn (chỉ dùng bản đồ Esri khi có địa danh/BĐS, không giữ map chạy suốt video).
        - **Được dùng logo/badge thương hiệu** (ngân hàng, báo chí, đơn vị) ở dạng minh hoạ số liệu trung lập.
        - **Luôn có 1 câu voice CTA ngắn ở cuối video** (mời bình luận + theo dõi lịch **08:00 · 11:00 · 20:00** mỗi ngày).
+       - **Thumbnail 2 tỷ lệ:** xuất sẵn **`thumbnail_tiktok_3x4.jpg` (3:4)** cho TikTok và **`thumbnail.jpg` (9:16)** cho Facebook Reels & YouTube Shorts.
      - **Engine khuyến nghị (`FlagshipEngine.tsx` / mẫu `LaiVayPro`):** Đổi nền phóng sự liên tục + biểu đồ có logo đơn vị + `LineIcon` SVG tự vẽ + Sound Design nhiều lớp + CTA Outro có voice.
      - **Render Remotion & kéo MP4 về Drive:** `gh workflow run render.yml -f composition=<Comp> -f scale=0.5` (hoặc `1`) → chạy `media-tools.yml` với `out_dir=fetch_mp4:<dest.mp4>` để nén H.264 `+faststart`, `git pull`, rồi `gdrive mutate upload` thẳng lên thư mục **GNDC Cloud** cho anh xem trên điện thoại.
   4. Chế độ tự động 3 khung giờ mỗi ngày (**08:00 · 11:00 · 20:00 VN**) chạy qua `.github/workflows/daily-auto.yml`.
