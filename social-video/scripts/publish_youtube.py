@@ -67,4 +67,13 @@ while res is None:
     else:
         raise SystemExit('upload failed after retries')
 
-print(json.dumps({'platform': 'youtube', 'id': res['id'], 'url': f"https://youtube.com/shorts/{res['id']}", 'privacy': status['privacyStatus'], 'publishAt': publish_at}))
+thumb = os.path.join(os.path.dirname(os.path.abspath(video)), 'thumbnail.jpg')
+thumb_ok = False
+if os.path.exists(thumb):
+    try:
+        yt.thumbnails().set(videoId=res['id'], media_body=MediaFileUpload(thumb, mimetype='image/jpeg')).execute()
+        thumb_ok = True
+    except Exception as e:
+        print('yt thumbnail warning:', e, file=sys.stderr)
+
+print(json.dumps({'platform': 'youtube', 'id': res['id'], 'url': f"https://youtube.com/shorts/{res['id']}", 'privacy': status['privacyStatus'], 'publishAt': publish_at, 'thumbnail_uploaded': thumb_ok}))

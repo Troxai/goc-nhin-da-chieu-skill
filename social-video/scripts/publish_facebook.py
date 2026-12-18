@@ -52,4 +52,20 @@ for _ in range(40):
         break
     time.sleep(15)
 p = s.get('permalink_url', '')
-print(json.dumps({'platform': 'facebook', 'id': vid, 'scheduled': sched, 'url': ('https://facebook.com' + p) if p.startswith('/') else p}))
+thumb = os.path.join(os.path.dirname(os.path.abspath(video)), 'thumbnail.jpg')
+thumb_ok = False
+if os.path.exists(thumb):
+    try:
+        with open(thumb, 'rb') as tf:
+            tr = requests.post(
+                f'https://graph.facebook.com/{V}/{vid}/thumbnails',
+                data={'is_preferred': 'true', 'access_token': TOKEN},
+                files={'source': ('thumbnail.jpg', tf, 'image/jpeg')},
+                timeout=60,
+            )
+            thumb_ok = tr.ok
+            if not tr.ok:
+                print('fb thumbnail warning:', tr.status_code, tr.text, file=sys.stderr)
+    except Exception as e:
+        print('fb thumbnail error:', e, file=sys.stderr)
+print(json.dumps({'platform': 'facebook', 'id': vid, 'scheduled': sched, 'thumbnail_uploaded': thumb_ok, 'url': ('https://facebook.com' + p) if p.startswith('/') else p}))
