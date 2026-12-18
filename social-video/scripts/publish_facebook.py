@@ -11,6 +11,23 @@ TOKEN = os.environ.get('FB_PAGE_TOKEN') or file_env['FB_PAGE_TOKEN']
 V = os.environ.get('FB_API') or file_env.get('FB_API', 'v21.0')
 
 video = sys.argv[1]
+if video.lower().endswith(('.jpg', '.jpeg', '.png')):
+    target = sys.argv[2]
+    vid = target if target.isdigit() else ''
+    if not vid:
+        reels = requests.get(f'https://graph.facebook.com/{V}/{PAGE}/video_reels', params={'fields': 'id,description', 'limit': 10, 'access_token': TOKEN}, timeout=30).json().get('data', [])
+        for item in reels:
+            if target.lower() in (item.get('description') or '').lower():
+                vid = item['id']
+                break
+    if not vid:
+        raise SystemExit(f'Reel not found for target: {target}')
+    with open(video, 'rb') as tf:
+        tr = requests.post(f'https://graph.facebook.com/{V}/{vid}/thumbnails', data={'is_preferred': 'true', 'access_token': TOKEN}, files={'source': ('thumbnail.jpg', tf, 'image/jpeg')}, timeout=60)
+        tr.raise_for_status()
+    print(json.dumps({'platform': 'facebook', 'id': vid, 'thumbnail_updated': True}))
+    raise SystemExit(0)
+
 post = json.load(open(sys.argv[2], encoding='utf-8'))
 sched = sys.argv[3] if len(sys.argv) > 3 and sys.argv[3] else os.environ.get('FB_SCHEDULE_TIME', '').strip()
 
