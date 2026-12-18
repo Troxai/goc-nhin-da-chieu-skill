@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-18",
+  "channel": "goc-nhin-da-chieu",
+  "slug": "2026-12-18-vang-nguoc-chieu",
+  "style": "infinite-board-v2-motion-grammar",
+  "lines": [
+    {
+      "id": "n1",
+      "chapter": "hook",
+      "text_display": "Vàng thế giới giảm hơn 1%, nhưng vàng SJC trong nước tối 18/12 lại ngược chiều tăng lên 136 triệu đồng một lượng!",
+      "text_tts": "Vàng thế giới giảm hơn một phần trăm, nhưng vàng SJC trong nước tối mười tám tháng mười hai lại ngược chiều tăng lên một trăm ba mươi sáu triệu đồng một lượng!"
+    },
+    {
+      "id": "n2",
+      "chapter": "split_compare",
+      "text_display": "Cụ thể, giá vàng quốc tế lùi về 3.655 đô la mỗi ounce, trong khi SJC tại PNJ, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải đồng loạt bán ra 136 triệu.",
+      "text_tts": "Cụ thể, giá vàng quốc tế lùi về ba nghìn sáu trăm năm mươi lăm đô la mỗi ao, trong khi SJC tại PNJ, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải đồng loạt bán ra một trăm ba mươi sáu triệu."
+    },
+    {
+      "id": "n3",
+      "chapter": "rings_chart",
+      "text_display": "Đáng chú ý nhất hôm nay là vàng nhẫn trơn 9999 đang chênh nhau tới 4,5 triệu đồng mỗi lượng giữa các thương hiệu.",
+      "text_tts": "Đáng chú ý nhất hôm nay là vàng nhẫn trơn chín chín chín chín đang chênh nhau tới bốn phẩy năm triệu đồng mỗi lượng giữa các thương hiệu."
+    },
+    {
+      "id": "n4",
+      "chapter": "brands",
+      "text_display": "Nhẫn tròn trơn Bảo Tín Minh Châu và Bảo Tín Mạnh Hải bán ra 135,5 triệu, chỉ kém vàng miếng 500 nghìn, còn nhẫn trơn PNJ ở mức 131 triệu đồng một lượng.",
+      "text_tts": "Nhẫn tròn trơn Bảo Tín Minh Châu và Bảo Tín Mạnh Hải bán ra một trăm ba mươi lăm phẩy năm triệu, chỉ kém vàng miếng năm trăm nghìn, còn nhẫn trơn PNJ ở mức một trăm ba mươi mốt triệu đồng một lượng."
+    },
+    {
+      "id": "n5",
+      "chapter": "spread",
+      "text_display": "Cùng lúc đó, chênh lệch mua vào và bán ra vẫn neo rất rộng, từ 4 đến 4,5 triệu đồng mỗi lượng.",
+      "text_tts": "Cùng lúc đó, chênh lệch mua vào và bán ra vẫn neo rất rộng, từ bốn đến bốn phẩy năm triệu đồng mỗi lượng."
+    },
+    {
+      "id": "mk",
+      "chapter": "mat_khac",
+      "text_display": "Mặt khác, khi giá thế giới đã quay đầu giảm mà biên độ mua bán trong nước lên tới 4,5 triệu, người mua lướt sóng ngắn hạn sẽ chịu rủi ro lỗ ngay khi vừa rời khỏi tiệm.",
+      "text_tts": "Mặt khác, khi giá thế giới đã quay đầu giảm mà biên độ mua bán trong nước lên tới bốn phẩy năm triệu, người mua lướt sóng ngắn hạn sẽ chịu rủi ro lỗ ngay khi vừa rời khỏi tiệm."
+    },
+    {
+      "id": "n6",
+      "chapter": "closing",
+      "text_display": "Theo bạn, vàng trong nước sẽ sớm giảm theo thế giới hay tiếp tục giữ vùng 136 triệu? Bình luận bên dưới và theo dõi Góc Nhìn Đa Chiều lúc 8 giờ và 19 giờ mỗi ngày nhé.",
+      "text_tts": "Theo bạn, vàng trong nước sẽ sớm giảm theo thế giới hay tiếp tục giữ vùng một trăm ba mươi sáu triệu? Bình luận bên dưới và theo dõi Góc Nhìn Đa Chiều lúc tám giờ và mười chín giờ mỗi ngày nhé."
+    }
+  ]
+}
