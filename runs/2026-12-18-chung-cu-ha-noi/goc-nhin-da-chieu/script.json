@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-18",
+  "channel": "goc-nhin-da-chieu",
+  "slug": "2026-12-18-chung-cu-ha-noi",
+  "style": "infinite-board",
+  "lines": [
+    {
+      "id": "n1",
+      "chapter": "hook",
+      "text_display": "Hơn 80% dự án chung cư Hà Nội đang giảm giá rao bán — nhưng vì sao người mua vẫn đứng ngoài?",
+      "text_tts": "Hơn tám mươi phần trăm dự án chung cư Hà Nội đang giảm giá rao bán, nhưng vì sao người mua vẫn đứng ngoài?"
+    },
+    {
+      "id": "n2",
+      "chapter": "cbre",
+      "text_display": "Theo số liệu mới nhất từ VnExpress và báo cáo CBRE quý 3 năm 2026, giá căn hộ thứ cấp Hà Nội đã hạ nhiệt rõ rệt.",
+      "text_tts": "Theo số liệu mới nhất từ VnExpress và báo cáo CBRE quý ba năm hai nghìn không trăm hai mươi sáu, giá căn hộ thứ cấp Hà Nội đã hạ nhiệt rõ rệt."
+    },
+    {
+      "id": "n3",
+      "chapter": "price60",
+      "text_display": "Mặt bằng chào bán bình quân hiện khoảng 60 triệu đồng mỗi mét vuông, giảm 8% so với cùng kỳ năm ngoái.",
+      "text_tts": "Mặt bằng chào bán bình quân hiện khoảng sáu mươi triệu đồng mỗi mét vuông, giảm tám phần trăm so với cùng kỳ năm ngoái."
+    },
+    {
+      "id": "n4",
+      "chapter": "suburb",
+      "text_display": "Giảm mạnh nhất là khu vực vùng ven có nguồn cung mới dồi dào như Đông Anh, Gia Lâm, Bắc Từ Liêm và Nam Từ Liêm.",
+      "text_tts": "Giảm mạnh nhất là khu vực vùng ven có nguồn cung mới dồi dào như Đông Anh, Gia Lâm, Bắc Từ Liêm và Nam Từ Liêm."
+    },
+    {
+      "id": "n5",
+      "chapter": "center",
+      "text_display": "Ngay cả ở 4 quận trung tâm cũ như Hoàn Kiếm, Ba Đình, Đống Đa và Tây Hồ, cũng chỉ còn 25 đến 39% dự án giữ hoặc tăng giá.",
+      "text_tts": "Ngay cả ở bốn quận trung tâm cũ như Hoàn Kiếm, Ba Đình, Đống Đa và Tây Hồ, cũng chỉ còn hai mươi lăm đến ba mươi chín phần trăm dự án giữ hoặc tăng giá."
+    },
+    {
+      "id": "n6",
+      "chapter": "why_drop",
+      "text_display": "Nguyên nhân đến từ việc giai đoạn 2024 đến 2025, chung cư Hà Nội đã tăng quá nóng do dòng tiền đầu cơ đẩy giá.",
+      "text_tts": "Nguyên nhân đến từ việc giai đoạn hai nghìn không trăm hai mươi tư đến hai nghìn không trăm hai mươi lăm, chung cư Hà Nội đã tăng quá nóng do dòng tiền đầu cơ đẩy giá."
+    },
+    {
+      "id": "n7",
+      "chapter": "supply",
+      "text_display": "Nay nguồn cung mới bung ra nhiều hơn, áp lực bán chốt lời tăng lên khiến hàng loạt chủ nhà phải hạ giá rao bán.",
+      "text_tts": "Nay nguồn cung mới bung ra nhiều hơn, áp lực bán chốt lời tăng lên khiến hàng loạt chủ nhà phải hạ giá rao bán."
+    },
+    {
+      "id": "n8",
+      "chapter": "paradox",
+      "text_display": "Nhưng nghịch lý là giá giảm, mà thanh khoản vẫn chưa bứt phá.",
+      "text_tts": "Nhưng nghịch lý là giá giảm, mà thanh khoản vẫn chưa bứt phá."
+    },
+    {
+      "id": "mk",
+      "chapter": "mat_khac",
+      "text_display": "Mặt khác, theo đại diện Batdongsan, dù đã giảm 8%, mức giá 60 triệu đồng một mét vuông vẫn vượt quá khả năng chi trả của số đông người mua ở thực, nên tâm lý chờ giảm thêm vẫn áp đảo.",
+      "text_tts": "Mặt khác, theo đại diện Bất động sản chấm com, dù đã giảm tám phần trăm, mức giá sáu mươi triệu đồng một mét vuông vẫn vượt quá khả năng chi trả của số đông người mua ở thực, nên tâm lý chờ giảm thêm vẫn áp đảo."
+    },
+    {
+      "id": "n9",
+      "chapter": "closing",
+      "text_display": "Theo bạn, giá chung cư Hà Nội sẽ còn giảm thêm trong năm 2027 hay đã gần vùng cân bằng? Bình luận bên dưới và theo dõi Góc Nhìn Đa Chiều lúc 8 giờ và 19 giờ mỗi ngày nhé.",
+      "text_tts": "Theo bạn, giá chung cư Hà Nội sẽ còn giảm thêm trong năm hai nghìn không trăm hai mươi bảy hay đã gần vùng cân bằng? Bình luận bên dưới và theo dõi Góc Nhìn Đa Chiều lúc tám giờ và mười chín giờ mỗi ngày nhé."
+    }
+  ]
+}
