@@ -12,6 +12,8 @@ Skill nằm ở `~/.claude/skills/social-video` (gọi là `$SKILL`). Workspace 
 - **Luôn chạy theo luồng Cloud + GitHub Actions:**
   1. Nghiên cứu tin 24h bằng tool search tích hợp sẵn → viết `brief.json`, `script.json`, `post.json` và file Remotion `social-video/assets/template/src/episodes/<date>-<slug>.tsx` (đăng ký trong `src/Root.tsx`).
   2. Tạo ảnh cutout nền xanh `#00FF00` trực tiếp bằng tool tạo ảnh tích hợp sẵn (`generate_image` / `image-generator`) thay cho `flow_generate.mjs`.
+  3. Áp dụng bộ luật chuyển động & 9 ngữ pháp giải thích trong `reference/motion-grammar.md` (tích hợp từ `bang-motion` & `huashu-art-motion`): không làm slide PPT, không để frame 0 đen trơn, không tô màu dâng lên người, tạo đủ 2 thumbnail (`thumbnail.jpg` 9:16 và `thumbnail_tiktok_3x4.jpg` 3:4).
+  3. Áp dụng bộ luật chuyển động & 9 ngữ pháp giải thích trong `reference/motion-grammar.md` (tích hợp từ `bang-motion` & `huashu-art-motion`): không làm slide PPT, không để frame 0 đen trơn, không tô màu dâng lên người, tạo đủ 2 thumbnail (`thumbnail.jpg` 9:16 và `thumbnail_tiktok_3x4.jpg` 3:4).
   3. Push lên GitHub rồi chạy các bước nặng trên **GitHub Actions** qua `gh workflow run`:
      - **Tạo giọng Thanh Bình (VieNeu-TTS API):** `gh workflow run media-tools.yml -f task=tts -f target_path=<script.json> -f out_dir=<voice_dir>` (tự commit kết quả về repo).
      - **Tách nền xanh / rembg / khớp chữ Whisper:** `gh workflow run media-tools.yml -f task=chroma|rembg|whisper -f target_path=<path>`.
