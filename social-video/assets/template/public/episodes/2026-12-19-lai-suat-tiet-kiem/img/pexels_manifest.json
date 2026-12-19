@@ -1,52 +1,12 @@
 [
   {
-    "id": "c2_saver_phone",
-    "pexels_id": 39105074,
-    "query": "asian businesswoman blazer holding smartphone isolated background",
-    "url": "https://www.pexels.com/photo/confident-businesswoman-on-phone-in-office-39105074/",
-    "photographer": "Esase",
-    "alt": "Young professional woman in a dark blazer talking on a smartphone in an office setting.",
-    "width": 3421,
-    "height": 4275
-  },
-  {
     "id": "c5_central_bank",
-    "pexels_id": 11251720,
-    "query": "neoclassical bank building columns facade architecture",
-    "url": "https://www.pexels.com/photo/photograph-of-the-facade-of-a-bank-11251720/",
-    "photographer": "Erik Mclean",
-    "alt": "A historic bank building with classical architecture featuring the HSBC logo on its facade.",
-    "width": 3648,
-    "height": 5472
-  },
-  {
-    "id": "c6_fx_globe",
-    "pexels_id": 40289023,
-    "query": "vintage world globe brass desk isolated",
-    "url": "https://www.pexels.com/photo/vintage-globes-in-dim-lighting-40289023/",
-    "photographer": "Filipe Braggio",
-    "alt": "Close-up of vintage globes on stands in a dimly lit setting.",
-    "width": 2832,
-    "height": 4240
-  },
-  {
-    "id": "c7_bank_director",
-    "pexels_id": 8068725,
-    "query": "asian businessman dark suit holding documents studio portrait",
-    "url": "https://www.pexels.com/photo/a-man-in-black-suit-jacket-looking-at-the-camera-8068725/",
-    "photographer": "RDNE Stock project",
-    "alt": "Elderly businessman in a suit holding documents in a modern kitchen setting.",
-    "width": 4067,
-    "height": 6100
-  },
-  {
-    "id": "c8_hourglass_coins",
-    "pexels_id": 4092356,
-    "query": "glass hourglass sand timer dark background",
-    "url": "https://www.pexels.com/photo/brown-hour-glass-on-wooden-frame-4092356/",
-    "photographer": "osama naser",
-    "alt": "Close-up of a wooden framed hourglass with purple sand flowing on a textured dark background.",
-    "width": 3648,
-    "height": 5472
+    "pexels_id": 6534073,
+    "query": "federal reserve building washington columns architecture",
+    "url": "https://www.pexels.com/photo/fed-building-facade-against-stairs-in-city-6534073/",
+    "photographer": "K",
+    "alt": "From below of Federal Reserve building exterior against USA flags and staircase under cloudy sky in town",
+    "width": 5503,
+    "height": 4127
   }
 ]
