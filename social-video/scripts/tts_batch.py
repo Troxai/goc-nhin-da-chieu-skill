@@ -5,7 +5,7 @@
 3. Fallback: VieNeu local -> edge-tts (vi-VN-NamMinhNeural)
 Usage: tts_batch.py script.json out_dir [--voice "Thanh Bình"] [--style doc_truyen]
 script.json: {"lines":[{"id":"n1","text_tts":"..."}, ...]} -> out_dir/<id>.wav + out_dir/timing.json"""
-import json, os, sys, wave, contextlib, argparse, urllib.request, subprocess
+import json, os, sys, wave, contextlib, argparse, urllib.request, subprocess, time
 
 ENGINE = os.environ.get('TTS_ENGINE', '').lower()
 EDGE_VOICE = os.environ.get('EDGE_VOICE', 'vi-VN-NamMinhNeural')
@@ -34,8 +34,20 @@ class EdgeTTS:
         return text
     def save(self, text, p):
         mp3 = p + '.mp3'
-        subprocess.run([sys.executable, '-m', 'edge_tts', '--voice', EDGE_VOICE, '--text', text, '--write-media', mp3], check=True)
-        to_pcm_wav(mp3, p)
+        last_err = None
+        for attempt in range(1, 6):
+            try:
+                if os.path.exists(mp3):
+                    os.remove(mp3)
+                subprocess.run([sys.executable, '-m', 'edge_tts', '--voice', EDGE_VOICE, '--text', text, '--write-media', mp3], check=True)
+                to_pcm_wav(mp3, p)
+                time.sleep(1.2)
+                return
+            except Exception as e:
+                last_err = e
+                print(f'[WARN] edge-tts attempt {attempt}/5 failed for {p}: {e}', file=sys.stderr)
+                time.sleep(2.5 * attempt)
+        raise last_err
 
 class VnttsAPI:
     def __init__(self):
