@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-19",
+  "channel": "goc-nhin-da-chieu",
+  "slug": "2026-12-19-dau-gia-thu-thiem",
+  "topic": "bất động sản",
+  "title": "TP.HCM công nhận đấu giá 3.790 căn hộ Thủ Thiêm: Hơn 18.313 tỷ đồng về tay công ty mới lập 38 ngày",
+  "angle": "Sau 4 lần đấu giá bất thành và hơn 10 năm bỏ trống, 3.790 căn hộ tái định cư Bình Khánh có chủ mới với giá chỉ nhỉnh hơn khởi điểm 60 tỷ đồng — nhưng bài toán vốn còn phải nộp hơn 14.663 tỷ và chi phí cải tạo vẫn ở phía trước.",
+  "thesis": "Thương vụ 18.313 tỷ đồng giải quyết được nút thắt pháp lý kéo dài một thập kỷ, nhưng việc thực thi nghĩa vụ tài chính và cải tạo quỹ nhà xuống cấp mới là phép thử thật sự quyết định giá bán đầu ra.",
+  "sources": [
+    "https://vnexpress.net/tp-hcm-cong-nhan-doanh-nghiep-trung-dau-gia-3-790-can-ho-thu-thiem-5157685.html",
+    "https://dantri.com.vn/bat-dong-san/tphcm-cong-nhan-ket-qua-trung-dau-gia-5-lo-dat-voi-3790-can-ho-o-thu-thiem-20261218145152108.htm",
+    "https://tuoitre.vn/tphcm-duyet-ket-qua-trung-dau-gia-3790-can-ho-tai-dinh-cu-o-thu-thiem-100261218114824506.htm",
+    "https://cafef.vn/tphcm-phe-duyet-ket-qua-trung-dau-gia-3790-can-ho-tai-dinh-cu-o-thu-thiem-18826121816404132.chn",
+    "https://vneconomy.vn/tp-ho-chi-minh-se-dau-gia-3790-can-ho-lan-thu-4-tai-khu-do-thi-moi-thu-thiem.htm",
+    "https://tienphong.vn/toan-canh-3790-can-ho-tai-dinh-cu-thu-thiem-vua-sang-tay-chu-moi-o-lan-dau-gia-thu-5-post1902192.tpo"
+  ],
+  "numbers": [
+    {
+      "label": "Số căn hộ đấu giá",
+      "value": 3790,
+      "unit": "căn hộ",
+      "period": "18/12/2026",
+      "note": "Chia 2 dự án: 2.220 căn (R1: 1.438, R2: 416, R3: 366) và 1.570 căn (R4: 975, R5: 595)"
+    },
+    {
+      "label": "Tổng diện tích 5 lô đất",
+      "value": 78822.7,
+      "unit": "m2 (gần 7,9 ha)",
+      "period": "18/12/2026",
+      "note": "Đất hỗn hợp nhà ở và dịch vụ, thời hạn giao đất 50 năm"
+    },
+    {
+      "label": "Giá khởi điểm lần 5",
+      "value": 18253,
+      "unit": "tỷ đồng",
+      "period": "12/2026",
+      "note": "Gấp hơn 2 lần mức 8.800 tỷ năm 2017"
+    },
+    {
+      "label": "Giá trúng đấu giá",
+      "value": 18313,
+      "unit": "tỷ đồng",
+      "period": "18/12/2026",
+      "note": "Cao hơn khởi điểm 60 tỷ đồng (0,33%)"
+    },
+    {
+      "label": "Giá bình quân tính gộp đất và căn hộ",
+      "value": 4.83,
+      "unit": "tỷ đồng/căn",
+      "period": "12/2026",
+      "note": "18.313 tỷ / 3.790 căn; khoảng 232 triệu đồng/m2 đất"
+    },
+    {
+      "label": "Tiền đặt trước (cọc)",
+      "value": 3650,
+      "unit": "tỷ đồng",
+      "period": "12/2026",
+      "note": "Khoảng 20% giá khởi điểm; VnExpress/Tuổi Trẻ ghi hơn 3.659 tỷ, Dân Trí/CafeF ghi hơn 3.650 tỷ"
+    },
+    {
+      "label": "Số tiền còn phải nộp",
+      "value": 14663,
+      "unit": "tỷ đồng",
+      "period": "18/12/2026",
+      "note": "Khớp cả 4 nguồn VnExpress, Dân Trí, Tuổi Trẻ, CafeF"
+    },
+    {
+      "label": "Lịch sử giá khởi điểm",
+      "value": "8.800 → 9.100 → 9.900 → 18.253",
+      "unit": "tỷ đồng",
+      "period": "2017–2026",
+      "note": "4 lần trước (2017, 2018, 2021, 2023) đều bất thành"
+    },
+    {
+      "label": "Thời gian thành lập Solistia trước phiên đấu giá",
+      "value": 38,
+      "unit": "ngày",
+      "period": "03/11/2026 → 11/12/2026",
+      "note": "Trụ sở số 7 Tú Xương, phường Xuân Hòa, TP.HCM"
+    },
+    {
+      "label": "Vốn điều lệ Solistia",
+      "value": 8600,
+      "unit": "tỷ đồng",
+      "period": "12/2026",
+      "note": "Bằng khoảng 47% giá trúng đấu giá 18.313 tỷ đồng"
+    },
+    {
+      "label": "Tổng vốn đầu tư dự kiến (chưa VAT)",
+      "value": 21590,
+      "unit": "tỷ đồng",
+      "period": "12/2026",
+      "note": "Theo CafeF/VTC News"
+    }
+  ],
+  "counterpoints": [
+    "Nếu doanh nghiệp không nộp đủ hơn 14.663 tỷ đồng đúng hạn, UBND TP.HCM sẽ hủy kết quả công nhận trúng đấu giá và xử lý tiền cọc theo quy định.",
+    "Quỹ 3.790 căn hộ hoàn thành từ năm 2015, bỏ trống hơn 10 năm nên nhiều hạng mục xuống cấp; chi phí cải tạo hoặc xây mới cùng thủ tục pháp lý có thể đẩy tổng vốn dự kiến lên tới khoảng 21.590 tỷ đồng chưa thuế (theo CafeF/VTC).",
+    "Mặt bằng giá đầu vào bình quân khoảng 4,83 tỷ đồng/căn (gộp cả đất dịch vụ, chưa tính chi phí hoàn thiện và tài chính) đặt dấu hỏi về mức giá bán thương mại khi ra thị trường."
+  ],
+  "closing_question": "Sau hơn 10 năm bỏ trống, thương vụ 18.313 tỷ đồng này sẽ hồi sinh Thủ Thiêm hay lại đối mặt bài toán tiến độ?"
+}

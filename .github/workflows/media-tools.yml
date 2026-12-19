@@ -30,6 +30,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      actions: read
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -41,6 +42,21 @@ jobs:
 
       - name: Install ffmpeg
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Fetch and compress rendered MP4
+        if: ${{ startsWith(github.event.inputs.out_dir, 'fetch_mp4:') }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_ID: ${{ github.event.inputs.target_path }}
+          OUT_PATH: ${{ github.event.inputs.out_dir }}
+        run: |
+          DEST="${OUT_PATH#fetch_mp4:}"
+          mkdir -p /tmp/art "$(dirname "$DEST")"
+          gh run download "$RUN_ID" -D /tmp/art
+          MP4=$(find /tmp/art -name "*.mp4" | head -1)
+          ls -lh "$MP4"
+          ffmpeg -y -i "$MP4" -c:v libx264 -preset fast -crf 23 -movflags +faststart -c:a aac -b:a 128k "$DEST"
+          ls -lh "$DEST"
 
       - name: Run chroma_key cutout
         if: ${{ github.event.inputs.task == 'chroma' }}

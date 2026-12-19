@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-19",
+  "channel": "goc-nhin-da-chieu",
+  "slug": "2026-12-19-dau-gia-thu-thiem",
+  "style": "infinite-board",
+  "structure": "so",
+  "lines": [
+    {
+      "id": "n1",
+      "chapter": "hook",
+      "station": 0,
+      "text_display": "3.790 căn hộ bỏ trống hơn 10 năm ở Thủ Thiêm vừa chính thức có chủ mới — với giá hơn 18.313 tỷ đồng.",
+      "text_tts": "Ba nghìn bảy trăm chín mươi căn hộ bỏ trống hơn mười năm ở Thủ Thiêm vừa chính thức có chủ mới, với giá hơn mười tám nghìn ba trăm mười ba tỷ đồng.",
+      "visual": "Cutout c01 5 tòa chung cư bỏ trống (SEPIA, Tape góc) + số lớn 18.313 TỶ + 3.790 căn hộ"
+    },
+    {
+      "id": "n2",
+      "chapter": "decision",
+      "station": 1,
+      "text_display": "Ngày 18/12, UBND TP.HCM công nhận kết quả đấu giá. Giá trúng chỉ cao hơn khởi điểm 18.253 tỷ đúng 60 tỷ đồng — tức 0,33%.",
+      "text_tts": "Ngày mười tám tháng mười hai, Ủy ban nhân dân thành phố Hồ Chí Minh công nhận kết quả đấu giá. Giá trúng chỉ cao hơn khởi điểm mười tám nghìn hai trăm năm mươi ba tỷ đúng sáu mươi tỷ đồng, tức không phẩy ba mươi ba phần trăm.",
+      "visual": "Cutout c02 búa đấu giá và hồ sơ (SEPIA) + thanh so sánh 18.253 vs 18.313 tỷ + Tag +60 TỶ (+0,33%)"
+    },
+    {
+      "id": "n3",
+      "chapter": "lots",
+      "station": 2,
+      "text_display": "Khu đất rộng gần 7,9 ha gồm 5 lô R1 đến R5, chia làm hai dự án: 2.220 căn và 1.570 căn, đất hỗn hợp giao 50 năm.",
+      "text_tts": "Khu đất rộng gần bảy phẩy chín héc ta gồm năm lô Rờ một đến Rờ năm, chia làm hai dự án: hai nghìn hai trăm hai mươi căn và một nghìn năm trăm bảy mươi căn, đất hỗn hợp giao năm mươi năm.",
+      "visual": "Cutout c03 sa bàn 5 lô đất (SEPIA, fill dâng % màu cam/xanh) + đối chiếu 2.220 căn vs 1.570 căn"
+    },
+    {
+      "id": "n4",
+      "chapter": "history",
+      "station": 3,
+      "text_display": "Hoàn thành từ năm 2015 nhưng từng 4 lần đấu giá bất thành. Giá khởi điểm tăng từ 8.800 tỷ năm 2017, lên 9.900 tỷ năm 2021, 2023 — nay gấp hơn 2 lần.",
+      "text_tts": "Hoàn thành từ năm hai nghìn không trăm mười lăm nhưng từng bốn lần đấu giá bất thành. Giá khởi điểm tăng từ tám nghìn tám trăm tỷ năm hai nghìn không trăm mười bảy, lên chín nghìn chín trăm tỷ năm hai nghìn không trăm hai mươi mốt, hai nghìn không trăm hai mươi ba, nay gấp hơn hai lần.",
+      "visual": "Cutout c04 đồng hồ cát và chùm chìa khóa (SEPIA) + biểu đồ cột tăng dần 2017→2026"
+    },
+    {
+      "id": "n5",
+      "chapter": "unit_math",
+      "station": 4,
+      "text_display": "Chia đều giá trúng cho 3.790 căn, mỗi căn tương đương khoảng 4,83 tỷ đồng — hay khoảng 232 triệu mỗi mét vuông đất, tính gộp cả đất dịch vụ.",
+      "text_tts": "Chia đều giá trúng cho ba nghìn bảy trăm chín mươi căn, mỗi căn tương đương khoảng bốn phẩy tám mươi ba tỷ đồng, hay khoảng hai trăm ba mươi hai triệu mỗi mét vuông đất, tính gộp cả đất dịch vụ.",
+      "visual": "Cutout c05 máy tính và mô hình căn hộ (SEPIA) + phép tính chạy 4,83 TỶ/CĂN và 232 TR/M² ĐẤT"
+    },
+    {
+      "id": "n6",
+      "chapter": "winner",
+      "station": 5,
+      "text_display": "Đáng chú ý, doanh nghiệp trúng đấu giá là Công ty bất động sản Solistia, mới thành lập ngày 3/11/2026 — chỉ 38 ngày trước phiên đấu giá 11/12.",
+      "text_tts": "Đáng chú ý, doanh nghiệp trúng đấu giá là Công ty bất động sản Sô lít ti a, mới thành lập ngày ba tháng mười một năm hai nghìn không trăm hai mươi sáu, chỉ ba mươi tám ngày trước phiên đấu giá mười một tháng mười hai.",
+      "visual": "Cutout c06 cặp da doanh nghiệp và hồ sơ niêm phong (SEPIA, Tape góc) + số lớn 38 NGÀY + timeline 03/11→11/12"
+    },
+    {
+      "id": "n7",
+      "chapter": "capital",
+      "station": 6,
+      "text_display": "Vốn điều lệ công ty là 8.600 tỷ đồng, chưa tới một nửa giá trúng. Sau khi đặt trước hơn 3.650 tỷ, doanh nghiệp còn phải nộp hơn 14.663 tỷ đồng.",
+      "text_tts": "Vốn điều lệ công ty là tám nghìn sáu trăm tỷ đồng, chưa tới một nửa giá trúng. Sau khi đặt trước hơn ba nghìn sáu trăm năm mươi tỷ, doanh nghiệp còn phải nộp hơn mười bốn nghìn sáu trăm sáu mươi ba tỷ đồng.",
+      "visual": "Cutout c07 cán cân đồng lệch (SEPIA) + đối chiếu Vốn điều lệ 8.600 tỷ (47%) vs Còn phải nộp 14.663 tỷ"
+    },
+    {
+      "id": "n8",
+      "chapter": "buyers",
+      "station": 7,
+      "text_display": "Ở phía thị trường, người mua nhà ở thực vẫn chờ xem gần 3.800 căn hộ này khi chuyển sang thương mại sẽ có mức giá ra sao.",
+      "text_tts": "Ở phía thị trường, người mua nhà ở thực vẫn chờ xem gần ba nghìn tám trăm căn hộ này khi chuyển sang thương mại sẽ có mức giá ra sao.",
+      "visual": "Cutout c08 đôi người trẻ Việt Nam nhìn lên tòa nhà (BW, không tô màu) + callout GIÁ MỞ BÁN?"
+    },
+    {
+      "id": "mk",
+      "chapter": "mat_khac",
+      "station": 8,
+      "text_display": "Mặt khác, nếu không nộp đủ hơn 14.663 tỷ đồng đúng hạn, kết quả sẽ bị hủy và xử lý tiền cọc. Thêm vào đó, 3.790 căn hộ bỏ trống hơn 10 năm đã xuống cấp, chi phí cải tạo hoặc xây mới rất lớn — tổng vốn dự kiến có thể lên tới 21.590 tỷ chưa thuế.",
+      "text_tts": "Mặt khác, nếu không nộp đủ hơn mười bốn nghìn sáu trăm sáu mươi ba tỷ đồng đúng hạn, kết quả sẽ bị hủy và xử lý tiền cọc. Thêm vào đó, ba nghìn bảy trăm chín mươi căn hộ bỏ trống hơn mười năm đã xuống cấp, chi phí cải tạo hoặc xây mới rất lớn, tổng vốn dự kiến có thể lên tới hai mươi mốt nghìn năm trăm chín mươi tỷ chưa thuế.",
+      "visual": "Nền đỏ đô #2e0f0f + chữ dọc MẶT KHÁC + 3 thẻ rủi ro: Hủy cọc nếu thiếu 14.663 tỷ, Xuống cấp >10 năm, Tổng vốn dự kiến 21.590 tỷ"
+    },
+    {
+      "id": "n9",
+      "chapter": "closing",
+      "station": 9,
+      "text_display": "Theo bạn, thương vụ 18.313 tỷ đồng này sẽ hồi sinh Thủ Thiêm hay lại đối mặt bài toán tiến độ? Bình luận bên dưới và theo dõi Góc Nhìn Đa Chiều lúc 8 giờ và 19 giờ mỗi ngày nhé.",
+      "text_tts": "Theo bạn, thương vụ mười tám nghìn ba trăm mười ba tỷ đồng này sẽ hồi sinh Thủ Thiêm hay lại đối mặt bài toán tiến độ? Bình luận bên dưới và theo dõi Góc Nhìn Đa Chiều lúc tám giờ và mười chín giờ mỗi ngày nhé.",
+      "visual": "Câu hỏi kết khoanh từ khóa + thẻ tóm tắt 3 dòng + badge 08:00 & 19:00 + outro logo chính thức"
+    }
+  ]
+}
