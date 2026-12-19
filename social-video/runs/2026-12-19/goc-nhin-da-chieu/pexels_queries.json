@@ -1,0 +1,49 @@
+[
+  {
+    "id": "c2_saver_phone",
+    "queries": [
+      "asian businesswoman blazer holding smartphone isolated background",
+      "business woman suit looking phone plain background portrait",
+      "asian woman office blazer smartphone vertical"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c5_central_bank",
+    "queries": [
+      "neoclassical bank building columns facade architecture",
+      "classic stone government building columns facade"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c6_fx_globe",
+    "queries": [
+      "vintage world globe brass desk isolated",
+      "antique globe map desk studio"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c7_bank_director",
+    "queries": [
+      "asian businessman dark suit holding documents studio portrait",
+      "businessman suit folder papers plain background",
+      "executive man suit documents vertical"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c8_hourglass_coins",
+    "queries": [
+      "glass hourglass sand timer dark background",
+      "hourglass sand clock close up studio"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  }
+]

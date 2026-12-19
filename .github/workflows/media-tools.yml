@@ -81,13 +81,32 @@ jobs:
         if: ${{ github.event.inputs.task == 'rembg' }}
         env:
           IN_DIR: ${{ github.event.inputs.target_path }}
+          OUT_OPT: ${{ github.event.inputs.out_dir }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: |
-          pip install -q "rembg[cli]" pillow numpy
+          pip install -q "rembg[cli]" pillow numpy onnxruntime
           mkdir -p "$IN_DIR/_cutout"
-          for img in "$IN_DIR"/*.png "$IN_DIR"/*.jpg "$IN_DIR"/*.jpeg; do
+          SRC_DIR="$IN_DIR"
+          if [[ "$OUT_OPT" == pexels:* ]]; then
+            QFILE="${OUT_OPT#pexels:}"
+            SRC_DIR="/tmp/pexels_raw"
+            python3 social-video/scripts/fetch_pexels_cutouts.py "$QFILE" "$SRC_DIR"
+            cp "$SRC_DIR/pexels_manifest.json" "$IN_DIR/pexels_manifest.json"
+          fi
+          for img in "$SRC_DIR"/*.png "$SRC_DIR"/*.jpg "$SRC_DIR"/*.jpeg; do
             [ -f "$img" ] || continue
             base="$(basename "${img%.*}")"
-            rembg i -m u2net "$img" "$IN_DIR/_cutout/${base}.png"
+            out="$IN_DIR/_cutout/${base}.png"
+            rembg i -m u2net "$img" "$out"
+            python3 -c "
+          from PIL import Image
+          im = Image.open('$out').convert('RGBA')
+          bb = im.getbbox()
+          if bb:
+              im = im.crop(bb)
+              im.save('$out')
+          print('$out', im.size)
+          "
           done
 
       - name: Run VieNeu-TTS API
