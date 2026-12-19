@@ -59,7 +59,7 @@ jobs:
           ls -lh "$DEST"
 
       - name: Run chroma_key cutout
-        if: ${{ github.event.inputs.task == 'chroma' }}
+        if: ${{ github.event.inputs.task == 'chroma' && !startsWith(github.event.inputs.out_dir, 'fetch_mp4:') }}
         env:
           IN_DIR: ${{ github.event.inputs.target_path }}
         run: |
