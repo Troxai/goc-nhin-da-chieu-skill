@@ -1,0 +1,88 @@
+{
+  "episode": "2026-12-19-lai-suat-tiet-kiem",
+  "channel": "goc-nhin-da-chieu",
+  "structure": "so",
+  "thesis": "Con số lãi suất tiết kiệm 9%/năm cuối năm 2026 không phản ánh mặt bằng đại trà, mà là hệ quả của áp lực thiếu vốn cục bộ hơn 1 triệu tỷ đồng cộng hưởng với chu kỳ thắt chặt tiền tệ toàn cầu.",
+  "lines": [
+    {
+      "id": "n1",
+      "chapter": "Hook",
+      "station": 0,
+      "text_display": "Cuối năm 2026, lãi suất tiết kiệm bật lên sát 9,1%/năm — trong khi nhóm Big4 tại quầy tối đa 5,5%/năm. Chênh tới 3,6 điểm phần trăm. Chuyện gì đang xảy ra?",
+      "text_tts": "Cuối năm hai nghìn không trăm hai mươi sáu, lãi suất tiết kiệm bật lên sát chín phẩy một phần trăm một năm, trong khi nhóm Bích Phô tại quầy tối đa năm phẩy năm phần trăm. Chênh ba phẩy sáu điểm phần trăm. Chuyện gì đang xảy ra?",
+      "visual": "Cutout quầy ngân hàng + cọc tiền SEPIA, tiêu đề dọc LÃI SUẤT 12/2026, highlight đỏ 9,1% vs 5,5% và tag CHÊNH 3,6%"
+    },
+    {
+      "id": "n2",
+      "chapter": "Bảng giá hai cực",
+      "station": 1,
+      "text_display": "Ngày 19/12, Cake by VPBank cộng thêm 2,2% cho khách mới 6 tháng lên 9,1%/năm. Vikki Bank đạt 9%, GPBank mở trần 8,9%, còn ACB niêm yết online dẫn đầu 7,6%/năm.",
+      "text_tts": "Ngày mười chín tháng mười hai, Kếch bai Vê Pê Banh cộng hai phẩy hai phần trăm cho khách mới sáu tháng lên chín phẩy một phần trăm. Víc ki Banh đạt chín phần trăm, Giê Pê Banh mở trần tám phẩy chín, còn A Xê Bê niêm yết trực tuyến dẫn đầu bảy phẩy sáu phần trăm.",
+      "visual": "Cutout nhân viên văn phòng cầm điện thoại BW có dán Tape + 4 thanh ngang so sánh 9,1% / 9,0% / 8,9% / 7,6% so với đường mốc 5,5% Big4"
+    },
+    {
+      "id": "n3",
+      "chapter": "Phép tính thực tế",
+      "station": 2,
+      "text_display": "Với 100 triệu đồng gửi 6 tháng: mức 9,1% mang về 4,55 triệu tiền lãi. Ngay cả lấy trần 5,5% của Big4, con số chỉ là 2,75 triệu — chênh 1,8 triệu đồng.",
+      "text_tts": "Với một trăm triệu đồng gửi sáu tháng, mức chín phẩy một phần trăm mang về bốn phẩy năm mươi lăm triệu tiền lãi. Ngay cả lấy trần năm phẩy năm phần trăm của Bích Phô, con số chỉ hai phẩy bảy mươi lăm triệu, chênh một phẩy tám triệu đồng.",
+      "visual": "Cutout máy tính cơ + tiền giấy + xu đồng SEPIA, phép tính chạy 100 TR × 6T: 4,55 TR vs 2,75 TR, nổi bật +1,8 TRIỆU"
+    },
+    {
+      "id": "n4",
+      "chapter": "Chênh lệch 1 triệu tỷ",
+      "station": 3,
+      "text_display": "Theo SHS Research, lãi bình quân niêm yết 12 tháng giảm từ 6,3% tháng 6 về 5,6% tháng 11, nhưng thực tế vẫn neo 8,5–9%. Bởi tới 30/11, tín dụng đạt 21,1 triệu tỷ, vượt huy động 20,04 triệu tỷ tới 1,06 triệu tỷ đồng.",
+      "text_tts": "Theo Ét Hát Ét Ri xớt, lãi bình quân mười hai tháng giảm từ sáu phẩy ba phần trăm tháng sáu về năm phẩy sáu tháng mười một, nhưng thực tế vẫn neo tám phẩy năm đến chín phần trăm. Bởi tới ba mươi tháng mười một, tín dụng đạt hai mươi mốt phẩy một triệu tỷ, vượt huy động hai mươi phẩy không bốn triệu tỷ tới một phẩy không sáu triệu tỷ đồng.",
+      "visual": "Cutout cán cân đồng SEPIA tô màu dâng cam + cột 21,1 vs 20,04 triệu tỷ đồng, tag VƯỢT 1,06 TRIỆU TỶ"
+    },
+    {
+      "id": "n5",
+      "chapter": "Áp lực toàn cầu",
+      "station": 4,
+      "text_display": "Áp lực còn đến từ thế giới. Chưa đầy hai tuần: Fed nâng lên 4–4,25%, ECB tăng lần ba lên 2,75%, và ngày 18/12 Nhật Bản nâng lên 1,5% — cao nhất 31 năm.",
+      "text_tts": "Áp lực còn đến từ thế giới. Chưa đầy hai tuần, Phét nâng lên bốn đến bốn phẩy hai mươi lăm phần trăm, E Xê Bê tăng lần ba lên hai phẩy bảy mươi lăm, và ngày mười tám tháng mười hai Nhật Bản nâng lên một phẩy năm phần trăm, cao nhất ba mươi mốt năm.",
+      "visual": "Nền đỏ đô, cutout tòa nhà ngân hàng trung ương SEPIA dán Tape + 3 thẻ Fed 4–4,25%, ECB 2,75%, BoJ 1,5% (đỉnh 31 năm)"
+    },
+    {
+      "id": "n6",
+      "chapter": "Tỷ giá neo đỉnh",
+      "station": 5,
+      "text_display": "Đồng USD mạnh đẩy chỉ số DXY vượt 106 điểm, cao nhất từ tháng 3/2025. Sáng 19/12, tỷ giá trung tâm chốt tuần ở 25.725 đồng/USD, tăng 36 đồng sau một tuần.",
+      "text_tts": "Đồng đô la Mỹ mạnh đẩy chỉ số Đê Ích Y vượt một trăm linh sáu điểm, cao nhất từ tháng ba năm hai nghìn không trăm hai mươi lăm. Sáng mười chín tháng mười hai, tỷ giá trung tâm chốt tuần ở hai mươi lăm nghìn bảy trăm hai mươi lăm đồng một đô la, tăng ba mươi sáu đồng sau một tuần.",
+      "visual": "Cutout quả địa cầu + cọc đô la + la bàn SEPIA, số lớn 25.725 Đ/USD, vòng tròn DXY 106,12"
+    },
+    {
+      "id": "n7",
+      "chapter": "Điều tiết song song",
+      "station": 6,
+      "text_display": "Tuần 14–18/12, NHNN hút ròng 15.169 tỷ qua OMO, lũy kế 3 tuần tới 51.527 tỷ. Song song, cơ quan này hoán đổi 1 tỷ USD kỳ hạn 63 ngày, bơm thêm 24.465 tỷ đồng vốn dài hơn.",
+      "text_tts": "Tuần mười bốn đến mười tám tháng mười hai, Ngân hàng Nhà nước hút ròng mười lăm nghìn một trăm sáu mươi chín tỷ qua Ô em ô, lũy kế ba tuần tới năm mươi mốt nghìn năm trăm hai mươi bảy tỷ. Song song, cơ quan này hoán đổi một tỷ đô la kỳ hạn sáu mươi ba ngày, bơm thêm hai mươi tư nghìn bốn trăm sáu mươi lăm tỷ vốn dài hơn.",
+      "visual": "Nền xanh rêu, cutout chuyên gia ngân hàng BW + hai mũi tên đối trọng: HÚT OMO -51.527 TỶ vs HOÁN ĐỔI +24.465 TỶ"
+    },
+    {
+      "id": "n8",
+      "chapter": "Thanh khoản hai tầng",
+      "station": 7,
+      "text_display": "Thị trường tiền tệ vì thế chia hai tầng: lãi qua đêm rơi về 2,16%/năm, nhưng kỳ hạn 3 tháng lại leo lên 8,17%/năm do nhu cầu vốn cuối năm vẫn căng.",
+      "text_tts": "Thị trường tiền tệ vì thế chia hai tầng. Lãi qua đêm rơi về hai phẩy mười sáu phần trăm, nhưng kỳ hạn ba tháng lại leo lên tám phẩy mười bảy phần trăm do nhu cầu vốn cuối năm vẫn căng.",
+      "visual": "Cutout đồng hồ cát + sổ cái SEPIA, biểu đồ 2 cột chênh lệch lớn: Qua đêm 2,16% vs 3 tháng 8,17%"
+    },
+    {
+      "id": "mk",
+      "chapter": "Mặt khác",
+      "station": 8,
+      "text_display": "Mặt khác, mức 8,9–9,1% đều có điều kiện gửi lần đầu hoặc phê duyệt riêng — online thường ở GPBank tối đa chỉ 5,05%. SCB 8,7% chỉ áp dụng kỳ hạn 13 tháng; PVcomBank 10% đòi số dư 2.000 tỷ đồng. Chi phí vốn cao khiến lãi vay đầu năm 2027 khó hạ nhanh.",
+      "text_tts": "Mặt khác, mức tám phẩy chín đến chín phẩy một phần trăm đều có điều kiện gửi lần đầu hoặc phê duyệt riêng. Trực tuyến thường ở Giê Pê Banh tối đa năm phẩy không năm phần trăm. Ét Xê Bê tám phẩy bảy chỉ áp dụng kỳ hạn mười ba tháng, còn Pê Vê com Banh mười phần trăm đòi số dư hai nghìn tỷ đồng. Chi phí vốn cao khiến lãi vay đầu năm hai nghìn không trăm hai mươi bảy khó hạ nhanh.",
+      "visual": "Nền đỏ thẫm, tiêu đề dọc MẶT KHÁC, 3 khối cảnh báo: Điều kiện 5,05% / 2.000 tỷ (SCB & PVcomBank) / Chi phí vốn & lãi vay 2027"
+    },
+    {
+      "id": "n9",
+      "chapter": "Kết & CTA",
+      "station": 9,
+      "text_display": "Giữa an toàn quanh 5,5% ở Big4 và ưu đãi 8,9–9,1% kèm điều kiện, bạn ưu tiên tiêu chí nào? Bình luận bên dưới và theo dõi Góc Nhìn Đa Chiều lúc 08:00 & 19:00 mỗi ngày.",
+      "text_tts": "Giữa an toàn quanh năm phẩy năm phần trăm ở Bích Phô và ưu đãi tám phẩy chín đến chín phẩy một kèm điều kiện, bạn ưu tiên tiêu chí nào? Hãy bình luận bên dưới và theo dõi Góc Nhìn Đa Chiều lúc tám giờ sáng và mười chín giờ tối mỗi ngày.",
+      "visual": "Câu hỏi mở nổi bật + thẻ tổng kết 3 dòng (9,1% vs 5,5% / Vượt 1,06 triệu tỷ / DXY 106,12) + khung giờ 08:00 & 19:00 + dòng chữ nhỏ cuối khung: Không phải khuyến nghị đầu tư"
+    }
+  ]
+}

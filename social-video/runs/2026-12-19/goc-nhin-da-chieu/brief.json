@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-19",
+  "channel": "goc-nhin-da-chieu",
+  "slug": "2026-12-19-lai-suat-tiet-kiem",
+  "topic": "lãi suất ngân hàng",
+  "title": "Lãi suất tiết kiệm sát 9,1%/năm cuối năm 2026: Đằng sau khoảng cách 3,6% với Big4?",
+  "angle": "Ngân hàng số và một số nhà băng tung gói ưu đãi 8,9–9,1%/năm, cao hơn trần tại quầy Big4 (5,5%/năm) tới 3,6 điểm phần trăm — xuất phát từ dư nợ tín dụng vượt huy động hơn 1 triệu tỷ đồng và làn sóng tăng lãi suất của Fed, ECB, BoJ — nhưng đi kèm nhiều điều kiện cần đọc kỹ.",
+  "thesis": "Con số lãi suất tiết kiệm 9%/năm cuối năm 2026 không phản ánh mặt bằng đại trà, mà là hệ quả của áp lực thiếu vốn cục bộ hơn 1 triệu tỷ đồng cộng hưởng với chu kỳ thắt chặt tiền tệ toàn cầu.",
+  "avoid_repeat_check": "Đã kiểm tra GNDC Cloud 14 ngày gần nhất (05–19/12/2026): không trùng vàng SJC (14 & 18/12), Bitcoin (14/12), lãi vay mua nhà (14/12), thuế đất bỏ hoang (16/12), thu hồi đất (16/12), chung cư Hà Nội (18/12), đấu giá Thủ Thiêm (19/12 sáng).",
+  "checked_at": "2026-12-19T18:05:00+07:00",
+  "sources": [
+    "https://dantri.com.vn/kinh-doanh/sap-het-nam-them-ngan-hang-nang-lai-suat-thoa-thuan-len-sat-9nam-20261219160014896.htm",
+    "https://laodong.vn/tien-te-dau-tu/gui-tiet-kiem-6-thang-sinh-loi-voi-lai-suat-cao-91-1819645.ldo",
+    "https://laodong.vn/kinh-doanh/lai-suat-ngan-hang-hom-nay-1912-ngan-hang-bat-ngo-cong-bo-muc-lai-suat-89-1819456.ldo",
+    "https://laodong.vn/tien-te-dau-tu/lai-suat-agribank-vietcombank-bidv-va-vietinbank-moi-nhat-ngay-1912-1819433.ldo",
+    "https://tapchikinhtetaichinh.vn/lai-suat-ty-gia-hom-nay-lai-suat-kho-giam-manh-usd-duy-tri-suc-manh-175850.html",
+    "https://thoibaotaichinhvietnam.vn/thi-truong-tien-te-tuan-14-18-12-lai-suat-qua-dem-ve-sat-2-du-hut-rong-hon-51-000-ty-dong-tiep-tuc-hoan-doi-1-ty-usd-208735.html",
+    "https://www.vietnamplus.vn/ngan-hang-trung-uong-nhat-ban-nang-lai-suat-len-muc-cao-nhat-trong-31-nam-post1155380.vnp",
+    "https://vneconomy.vn/ecb-tang-lai-suat-boe-an-binh-bat-dong.htm",
+    "https://www.vietnamplus.vn/fed-quyet-dinh-tang-lai-suat-tu-4-den-425-post1153619.vnp",
+    "https://vov.vn/thi-truong/ty-gia-usd-hom-nay-1912-ty-gia-trung-tam-o-muc-25725-dongusd-post1359520.vov"
+  ],
+  "numbers": [
+    {
+      "label": "Cake by VPBank ưu đãi gửi lần đầu 6 tháng",
+      "value": 9.1,
+      "unit": "%/năm",
+      "period": "19/12/2026",
+      "basis": "niêm yết 6,9% + cộng thêm 2,2 điểm % (1/12–31/12/2026)",
+      "source_urls": [
+        "https://dantri.com.vn/kinh-doanh/sap-het-nam-them-ngan-hang-nang-lai-suat-thoa-thuan-len-sat-9nam-20261219160014896.htm",
+        "https://laodong.vn/tien-te-dau-tu/gui-tiet-kiem-6-thang-sinh-loi-voi-lai-suat-cao-91-1819645.ldo"
+      ]
+    },
+    {
+      "label": "GPBank trần lãi suất có điều kiện vs biểu online thường",
+      "value": "8,9 vs 5,05",
+      "unit": "%/năm",
+      "period": "19/12/2026",
+      "basis": "6–13 tháng theo phê duyệt có điều kiện vs online thường cao nhất",
+      "source_urls": [
+        "https://dantri.com.vn/kinh-doanh/sap-het-nam-them-ngan-hang-nang-lai-suat-thoa-thuan-len-sat-9nam-20261219160014896.htm",
+        "https://laodong.vn/kinh-doanh/lai-suat-ngan-hang-hom-nay-1912-ngan-hang-bat-ngo-cong-bo-muc-lai-suat-89-1819456.ldo"
+      ]
+    },
+    {
+      "label": "Vikki Bank Phát Lộc 6 tháng (từ 10 triệu, cộng tối đa 3,18%)",
+      "value": 9.0,
+      "unit": "%/năm",
+      "period": "12/2026",
+      "basis": "sau ưu đãi cộng thêm",
+      "source_urls": [
+        "https://dantri.com.vn/kinh-doanh/sap-het-nam-them-ngan-hang-nang-lai-suat-thoa-thuan-len-sat-9nam-20261219160014896.htm",
+        "https://www.vietnamplus.vn/lai-suat-ngan-hang-ngay-812-diem-danh-nhung-ngan-hang-co-lai-suat-tren-85-post1153094.vnp"
+      ]
+    },
+    {
+      "label": "ACB lãi suất niêm yết online cao nhất thông thường",
+      "value": 7.6,
+      "unit": "%/năm",
+      "period": "19/12/2026",
+      "basis": "online kỳ hạn 6, 9, 12 tháng",
+      "source_urls": [
+        "https://dantri.com.vn/kinh-doanh/sap-het-nam-them-ngan-hang-nang-lai-suat-thoa-thuan-len-sat-9nam-20261219160014896.htm",
+        "https://vneconomy.vn/lai-suat-tiet-kiem-ngan-hang-nao-cao-nhat-thang-72026.htm"
+      ]
+    },
+    {
+      "label": "Big4 lãi suất tại quầy cao nhất",
+      "value": 5.5,
+      "unit": "%/năm",
+      "period": "19/12/2026",
+      "basis": "tại quầy kỳ hạn 24–36 tháng (Agribank, BIDV, Vietcombank, VietinBank)",
+      "source_urls": [
+        "https://laodong.vn/tien-te-dau-tu/lai-suat-agribank-vietcombank-bidv-va-vietinbank-moi-nhat-ngay-1912-1819433.ldo",
+        "https://tapchikinhtetaichinh.vn/lai-suat-ty-gia-hom-nay-lai-suat-kho-giam-manh-usd-duy-tri-suc-manh-175850.html"
+      ]
+    },
+    {
+      "label": "Tiền lãi 100 triệu đồng gửi 6 tháng ở 9,1% vs 5,5%",
+      "value": "4,55 vs 2,75",
+      "unit": "triệu đồng",
+      "period": "19/12/2026",
+      "derived": true,
+      "basis": "chênh lệch 1,8 triệu đồng trong 6 tháng (9,1 - 5,5 = 3,6 điểm %)",
+      "source_urls": [
+        "https://laodong.vn/tien-te-dau-tu/gui-tiet-kiem-6-thang-sinh-loi-voi-lai-suat-cao-91-1819645.ldo",
+        "https://dantri.com.vn/kinh-doanh/sap-het-nam-them-ngan-hang-nang-lai-suat-thoa-thuan-len-sat-9nam-20261219160014896.htm"
+      ]
+    },
+    {
+      "label": "Tín dụng toàn hệ thống vs Huy động vốn (SHS Research)",
+      "value": "21,1 vs 20,04",
+      "unit": "triệu tỷ đồng",
+      "period": "30/11/2026",
+      "basis": "tín dụng +14,7%, huy động +14,1%, chênh 1,06 triệu tỷ đồng",
+      "source_urls": [
+        "https://dantri.com.vn/kinh-doanh/sap-het-nam-them-ngan-hang-nang-lai-suat-thoa-thuan-len-sat-9nam-20261219160014896.htm",
+        "https://www.tinnhanhchungkhoan.vn/shs-research-lai-suat-huy-dong-thuc-te-neo-cao-ap-luc-von-ngan-hang-keo-dai-sang-2027-post402897.html"
+      ]
+    },
+    {
+      "label": "Lãi suất bình quân niêm yết 12 tháng của 4 nhóm NH",
+      "value": "6,3 → 5,6",
+      "unit": "%/năm",
+      "period": "T6 → T11/2026",
+      "basis": "SHS Research, thực tế chào khách vẫn 8,5–9%/năm",
+      "source_urls": [
+        "https://dantri.com.vn/kinh-doanh/sap-het-nam-them-ngan-hang-nang-lai-suat-thoa-thuan-len-sat-9nam-20261219160014896.htm",
+        "https://thuongtruong.com.vn/news/tien-gui-lai-cao-dao-han-lai-vay-kho-giam-nhanh-dau-nam-2027-173238.html"
+      ]
+    },
+    {
+      "label": "Lãi suất điều hành Fed / ECB / BoJ",
+      "value": "4–4,25% / 2,75% / 1,5%",
+      "unit": "%/năm",
+      "period": "09–18/12/2026",
+      "basis": "BoJ cao nhất 31 năm (từ 4/1995); ECB tăng lần 3 trong năm 2026",
+      "source_urls": [
+        "https://www.vietnamplus.vn/fed-quyet-dinh-tang-lai-suat-tu-4-den-425-post1153619.vnp",
+        "https://vneconomy.vn/ecb-tang-lai-suat-boe-an-binh-bat-dong.htm",
+        "https://www.vietnamplus.vn/ngan-hang-trung-uong-nhat-ban-nang-lai-suat-len-muc-cao-nhat-trong-31-nam-post1155380.vnp"
+      ]
+    },
+    {
+      "label": "Tỷ giá trung tâm NHNN & chỉ số DXY",
+      "value": "25.725 đồng/USD | DXY 106,12",
+      "unit": "VND/USD & điểm",
+      "period": "19/12/2026",
+      "basis": "tỷ giá trung tâm +36 đồng/tuần; DXY cao nhất từ 3/2025",
+      "source_urls": [
+        "https://thoibaotaichinhvietnam.vn/thi-truong-tien-te-tuan-14-18-12-lai-suat-qua-dem-ve-sat-2-du-hut-rong-hon-51-000-ty-dong-tiep-tuc-hoan-doi-1-ty-usd-208735.html",
+        "https://vov.vn/thi-truong/ty-gia-usd-hom-nay-1912-ty-gia-trung-tam-o-muc-25725-dongusd-post1359520.vov"
+      ]
+    },
+    {
+      "label": "NHNN hút ròng OMO & hoán đổi ngoại tệ",
+      "value": "51.527 tỷ (3 tuần) | 1 tỷ USD (~24.465 tỷ)",
+      "unit": "tỷ đồng",
+      "period": "14–18/12/2026",
+      "basis": "tuần 14–18/12 hút ròng 15.169 tỷ; qua đêm 2,16%/năm, 3 tháng 8,17%/năm",
+      "source_urls": [
+        "https://thoibaotaichinhvietnam.vn/thi-truong-tien-te-tuan-14-18-12-lai-suat-qua-dem-ve-sat-2-du-hut-rong-hon-51-000-ty-dong-tiep-tuc-hoan-doi-1-ty-usd-208735.html",
+        "https://diendandoanhnghiep.vn/tiep-tuc-hoan-doi-ngoai-te-ngan-hang-nha-nuoc-nang-quy-mo-ho-tro-thanh-khoan-10189061.html"
+      ]
+    },
+    {
+      "label": "Điều kiện lãi suất đặc biệt (SCB & PVcomBank)",
+      "value": "8,7% (13T) | 10% (từ 2.000 tỷ)",
+      "unit": "%/năm",
+      "period": "12/2026",
+      "basis": "SCB chỉ áp dụng 1 kỳ hạn 13 tháng; PVcomBank yêu cầu số dư 2.000 tỷ",
+      "source_urls": [
+        "https://dantri.com.vn/kinh-doanh/sap-het-nam-them-ngan-hang-nang-lai-suat-thoa-thuan-len-sat-9nam-20261219160014896.htm",
+        "https://www.vietnamplus.vn/lai-suat-ngan-hang-ngay-812-diem-danh-nhung-ngan-hang-co-lai-suat-tren-85-post1153094.vnp"
+      ]
+    }
+  ],
+  "counterpoints": [
+    "Lãi 8,9–9,1%/năm đều gắn điều kiện: gửi lần đầu (Cake), sản phẩm riêng (Vikki Bank), hoặc phê duyệt riêng (GPBank online thường chỉ 5,05%/năm).",
+    "Mức đặc biệt 8,7%–10%/năm giới hạn cực hẹp: SCB chỉ áp dụng kỳ hạn 13 tháng, PVcomBank đòi gửi tối thiểu 2.000 tỷ đồng.",
+    "Chi phí vốn huy động thực tế cao khiến áp lực lãi vay đầu ra khó hạ nhanh trong đầu năm 2027 (SHS Research)."
+  ],
+  "closing_question": "Giữa mức an toàn khoảng 5,5% tại Big4 và gói ưu đãi 8,9–9,1% kèm điều kiện, bạn ưu tiên tiêu chí nào khi gửi tiết kiệm cuối năm?"
+}
