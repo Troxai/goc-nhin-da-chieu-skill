@@ -359,8 +359,8 @@ const Material: React.FC = () => (
       </React.Fragment>
     ))}
     {/* Tape on exactly 2 stations (c2_saver_phone at n2, c5_central_bank at n5) */}
-    <Tape x={P[1].x + 290} y={P[1].y - 300} r={-6} w={155} />
-    <Tape x={P[4].x + 230} y={P[4].y - 270} r={5} w={160} />
+    <Tape x={P[1].x + 260} y={P[1].y - 360} r={-6} w={150} />
+    <Tape x={P[4].x + 240} y={P[4].y - 500} r={5} w={165} />
   </>
 );
 
@@ -414,8 +414,8 @@ const World: React.FC = () => {
       ))}
 
       {/* n1 — HOOK: 9,1% vs 5,5% Big4 (chênh 3,6 điểm %) */}
-      <El x={p[0].x - 120} y={p[0].y - 140} at={0} kind="fade">
-        <Cut src={`${EP}/img/_cutout/c1_bank_counter.png`} w={560} h={560} tone={SEPIA} />
+      <El x={p[0].x - 100} y={p[0].y - 160} at={0} kind="fade">
+        <Cut src={`${EP}/img/_cutout/c1_bank_counter.png`} w={560} h={420} tone={SEPIA} />
       </El>
       <El x={p[0].x + 310} y={p[0].y - 120} at={F(0.3)} kind="up" rot={90}>
         <Txt s={86} ls={2}>LÃI SUẤT · 12/2026</Txt>
@@ -443,8 +443,8 @@ const World: React.FC = () => {
       </El>
 
       {/* n2 — Bảng giá hai cực (BW person + Tape) */}
-      <El x={p[1].x + 290} y={p[1].y + 90} at={T(1, 0)} kind="fade">
-        <Cut src={`${EP}/img/_cutout/c2_saver_phone.png`} w={380} h={760} tone={BW} />
+      <El x={p[1].x + 260} y={p[1].y - 140} at={T(1, 0)} kind="fade">
+        <Cut src={`${EP}/img/_cutout/c2_saver_phone.png`} w={380} h={434} tone={BW} />
       </El>
       <El x={p[1].x - 100} y={p[1].y - 540} at={T(1, 0.2)} kind="left">
         <Txt s={38} w={800} ls={5} c={C.mute}>KHẢO SÁT 19/12/2026</Txt>
@@ -453,14 +453,14 @@ const World: React.FC = () => {
         <Txt s={66} it c={C.cream}>HAI CỰC LÃI SUẤT</Txt>
       </El>
       {[
-        {name: 'Cake by VPBank (ưu đãi 6T)', rate: '9,1%', w: 370, c: C.red, at: 1.5},
-        {name: 'Vikki Bank (Phát Lộc 6T)', rate: '9,0%', w: 365, c: C.orange, at: 5.8},
-        {name: 'GPBank (có điều kiện)', rate: '8,9%', w: 360, c: C.gold, at: 8.0},
-        {name: 'ACB (niêm yết online)', rate: '7,6%', w: 308, c: C.green, at: 10.4},
+        {name: 'Cake by VPBank (ưu đãi 6T)', rate: '9,1%', w: 340, c: C.red, at: 1.5},
+        {name: 'Vikki Bank (Phát Lộc 6T)', rate: '9,0%', w: 336, c: C.orange, at: 5.8},
+        {name: 'GPBank (có điều kiện)', rate: '8,9%', w: 332, c: C.gold, at: 8.0},
+        {name: 'ACB (niêm yết online)', rate: '7,6%', w: 284, c: C.green, at: 10.4},
       ].map((r, k) => (
         <React.Fragment key={r.name}>
-          <El x={p[1].x - 180} y={p[1].y - 250 + k * 190} at={T(1, r.at)} kind="left">
-            <div style={{width: 500, textAlign: 'left'}}>
+          <El x={p[1].x - 190} y={p[1].y - 250 + k * 190} at={T(1, r.at)} kind="left">
+            <div style={{width: 460, textAlign: 'left'}}>
               <Txt s={30} w={700} up={false} c={C.cream}>{r.name}</Txt>
               <div style={{display: 'flex', alignItems: 'center', gap: 14, marginTop: 10}}>
                 <Bar at={T(1, r.at)} w={r.w} h={42} color={r.c} />
@@ -471,16 +471,16 @@ const World: React.FC = () => {
         </React.Fragment>
       ))}
       {/* Solid reference line for Big4 5.5% */}
-      <El x={p[1].x - 180 - 250 + Math.round(370 * (5.5 / 9.1))} y={p[1].y + 100} at={T(1, 2.2)} kind="fade" z={3}>
+      <El x={p[1].x - 190 - 230 + Math.round(340 * (5.5 / 9.1))} y={p[1].y + 100} at={T(1, 2.2)} kind="fade" z={3}>
         <div style={{width: 4, height: 780, background: C.cream, opacity: 0.72}} />
       </El>
-      <El x={p[1].x - 180 - 250 + Math.round(370 * (5.5 / 9.1)) + 85} y={p[1].y + 520} at={T(1, 2.5)} kind="up">
+      <El x={p[1].x - 190 - 230 + Math.round(340 * (5.5 / 9.1)) + 85} y={p[1].y + 520} at={T(1, 2.5)} kind="up">
         <Tag bg={C.cream} c={C.bg} s={28}>BIG4: 5,5%</Tag>
       </El>
 
       {/* n3 — Phép tính thực tế 100 triệu / 6 tháng */}
       <El x={p[2].x + 210} y={p[2].y + 300} at={T(2, 0)} kind="fade">
-        <Cut src={`${EP}/img/_cutout/c3_cash_calculator.png`} w={490} h={490} tone={SEPIA} />
+        <Cut src={`${EP}/img/_cutout/c3_cash_calculator.png`} w={480} h={370} tone={SEPIA} />
       </El>
       <El x={p[2].x} y={p[2].y - 510} at={T(2, 0.2)} kind="left">
         <Txt s={40} w={800} ls={5} c={C.orange}>PHÉP TÍNH · 100 TRIỆU / 6 THÁNG</Txt>
@@ -505,8 +505,8 @@ const World: React.FC = () => {
       </El>
 
       {/* n4 — Cơn khát vốn 1,06 triệu tỷ (SEPIA object + rising color fill!) */}
-      <El x={p[3].x - 200} y={p[3].y + 330} at={T(3, 0)} kind="fade">
-        <Cut src={`${EP}/img/_cutout/c4_vault_scale.png`} w={490} h={680} tone={SEPIA} fill={ramp(f, T(3, 8.8), 45)} fillColor={C.orange} />
+      <El x={p[3].x - 205} y={p[3].y + 280} at={T(3, 0)} kind="fade">
+        <Cut src={`${EP}/img/_cutout/c4_vault_scale.png`} w={460} h={550} tone={SEPIA} fill={ramp(f, T(3, 8.8), 45)} fillColor={C.orange} />
       </El>
       <El x={p[3].x} y={p[3].y - 580} at={T(3, 0.2)} kind="left">
         <Txt s={38} w={800} ls={5} c={C.mute}>SHS RESEARCH · 30/11/2026</Txt>
@@ -554,14 +554,14 @@ const World: React.FC = () => {
         <Txt s={26} w={700} up={false} c={C.mute}>Đơn vị: triệu tỷ đồng</Txt>
       </El>
 
-      {/* n5 — Áp lực toàn cầu: Fed, ECB, BoJ (SEPIA building + Tape) */}
-      <El x={p[4].x + 210} y={p[4].y + 60} at={T(4, 0)} kind="fade">
-        <Cut src={`${EP}/img/_cutout/c5_central_bank.png`} w={490} h={660} tone={SEPIA} />
+      {/* n5 — Áp lực toàn cầu: Fed, ECB, BoJ (wide SEPIA building banner + Tape) */}
+      <El x={p[4].x + 20} y={p[4].y - 380} at={T(4, 0)} kind="fade">
+        <Cut src={`${EP}/img/_cutout/c5_central_bank.png`} w={810} h={272} tone={SEPIA} />
       </El>
-      <El x={p[4].x - 360} y={p[4].y - 110} at={T(4, 0.2)} kind="up" rot={-90}>
-        <Txt s={118} c={C.red}>TOÀN CẦU</Txt>
+      <El x={p[4].x - 365} y={p[4].y + 180} at={T(4, 0.2)} kind="up" rot={-90}>
+        <Txt s={108} c={C.red}>TOÀN CẦU</Txt>
       </El>
-      <El x={p[4].x + 40} y={p[4].y - 540} at={T(4, 0.3)} kind="left">
+      <El x={p[4].x} y={p[4].y - 595} at={T(4, 0.3)} kind="left">
         <Txt s={42} w={800} ls={5} c={C.cream}>3 NHTW LỚN CÙNG TĂNG LÃI</Txt>
       </El>
       {[
@@ -569,10 +569,10 @@ const World: React.FC = () => {
         {bank: 'ECB · CHÂU ÂU', val: '2,75%', note: '17/12 · lần 3', c: C.gold, at: 5.5},
         {bank: 'BOJ · NHẬT BẢN', val: '1,5%', note: '18/12 · đỉnh 31 năm', c: C.red, at: 8.2},
       ].map((b, k) => (
-        <El key={b.bank} x={p[4].x - 100} y={p[4].y - 250 + k * 255} at={T(4, b.at)} kind="left" z={4}>
-          <div style={{background: C.darkCard, borderLeft: `10px solid ${b.c}`, padding: '22px 32px', width: 510}}>
+        <El key={b.bank} x={p[4].x + 70} y={p[4].y - 75 + k * 250} at={T(4, b.at)} kind="left" z={4}>
+          <div style={{background: C.darkCard, borderLeft: `10px solid ${b.c}`, padding: '22px 32px', width: 570}}>
             <Txt s={30} w={800} ls={3} c={C.mute}>{b.bank}</Txt>
-            <Txt s={96} it c={b.c}>{b.val}</Txt>
+            <Txt s={92} it c={b.c}>{b.val}</Txt>
             <Txt s={28} w={700} up={false} c={C.cream}>{b.note}</Txt>
           </div>
         </El>
