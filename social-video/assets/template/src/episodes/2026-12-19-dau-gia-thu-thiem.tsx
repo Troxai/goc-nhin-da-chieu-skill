@@ -582,7 +582,7 @@ const World: React.FC = () => {
       </El>
       <El x={P[0].x} y={P[0].y + 272} at={0} kind="instant" z={5}>
         <Txt s={118} it ls={-4} c="#fff">
-          <Count to={18313} at={0} dur={24} instant={f < 1} /> <span style={{fontSize: 56}}>TỶ</span>
+          18.313 <span style={{fontSize: 56}}>TỶ</span>
         </Txt>
       </El>
       <El x={P[0].x} y={P[0].y + 415} at={0} kind="instant" w={880} z={5}>
