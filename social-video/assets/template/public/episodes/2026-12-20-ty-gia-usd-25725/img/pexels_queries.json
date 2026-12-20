@@ -1,0 +1,74 @@
+[
+  {
+    "id": "c01",
+    "queries": [
+      "stack of us dollar bills money closeup studio",
+      "bundle of hundred dollar banknotes cash"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c02",
+    "queries": [
+      "neoclassical bank building facade columns architecture",
+      "historic bank building pillars front view"
+    ],
+    "orientation": "portrait",
+    "pick": 1
+  },
+  {
+    "id": "c03",
+    "queries": [
+      "vintage brass balance scale weighing",
+      "antique metal justice scale isolated"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c04",
+    "queries": [
+      "white marble neoclassical columns government building",
+      "federal reserve bank columns architecture"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c05",
+    "queries": [
+      "vintage analog pressure gauge dial metal",
+      "industrial pressure meter dial closeup"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c06",
+    "queries": [
+      "bank vault steel safe door heavy metal",
+      "round metal bank vault door lock"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c07",
+    "queries": [
+      "container cargo ship sea freight vessel",
+      "shipping container vessel ocean logistics"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c08",
+    "queries": [
+      "asian businessman holding folder suit studio portrait",
+      "business man wearing suit holding tablet studio"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  }
+]

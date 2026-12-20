@@ -1,0 +1,88 @@
+{
+  "episode_id": "2026-12-20-ty-gia-usd-25725",
+  "title": "Tỷ giá USD đỉnh 25.725 đồng: Vì sao lãi suất qua đêm rơi về 2,16%?",
+  "structure": "so",
+  "thesis": "Đỉnh tỷ giá 25.725 đồng không phản ánh tình trạng khan hiếm USD trong nước, mà cho thấy nhà điều hành đang chủ động dùng hoán đổi ngoại tệ để giữ thanh khoản tiền đồng trước thềm năm 2027 khi Fed, ECB vẫn siết lãi suất.",
+  "lines": [
+    {
+      "id": "n1",
+      "chapter": "hook",
+      "station": 0,
+      "text_display": "Sáng 20/12, tỷ giá trung tâm neo ở đỉnh lịch sử 25.725 đồng mỗi đô la — tăng 604 đồng so với cuối năm ngoái. Nhưng điều khó hiểu nhất là lãi suất qua đêm giữa các ngân hàng lại rơi thẳng về 2,16%.",
+      "text_tts": "Sáng hai mươi tháng mười hai, tỷ giá trung tâm neo ở đỉnh lịch sử hai mươi lăm nghìn bảy trăm hai mươi lăm đồng mỗi đô la, tăng sáu trăm linh bốn đồng so với cuối năm ngoái. Nhưng điều khó hiểu nhất là lãi suất qua đêm giữa các ngân hàng lại rơi thẳng về hai phẩy mười sáu phần trăm.",
+      "visual": "Cutout c01 xấp tiền USD và két sắt (SEPIA, fill dâng % màu cam) + số lớn 25.725 + tag +604 ĐỒNG + highlight đỏ 2,16%"
+    },
+    {
+      "id": "n2",
+      "chapter": "band",
+      "station": 1,
+      "text_display": "Tại Sở Giao dịch Ngân hàng Nhà nước, giá bán đô la lên tới 26.961 đồng, sát trần biên độ 27.011 đồng. Trong khi đó, Vietcombank chốt tuần bán ra 26.250 đồng, vẫn thấp hơn trần 761 đồng.",
+      "text_tts": "Tại Sở Giao dịch Ngân hàng Nhà nước, giá bán đô la lên tới hai mươi sáu nghìn chín trăm sáu mươi mốt đồng, sát trần biên độ hai mươi bảy nghìn không trăm mười một đồng. Trong khi đó, Việt com banh chốt tuần bán ra hai mươi sáu nghìn hai trăm năm mươi đồng, vẫn thấp hơn trần bảy trăm sáu mươi mốt đồng.",
+      "visual": "Cutout c02 mặt tiền ngân hàng cổ điển (SEPIA) + thanh thang đo biên độ ±5% (25.500 -> 26.250 -> 26.961 -> trần 27.011)"
+    },
+    {
+      "id": "n3",
+      "chapter": "spread",
+      "station": 2,
+      "text_display": "Đáng chú ý hơn, giá đô la tự do chỉ quanh 26.250 đến 26.290 đồng, chênh chiều bán với ngân hàng vỏn vẹn 40 đồng. Nhớ lại tháng 11 năm ngoái, mức chênh từng vọt lên tới 1.421 đồng.",
+      "text_tts": "Đáng chú ý hơn, giá đô la tự do chỉ quanh hai mươi sáu nghìn hai trăm năm mươi đến hai mươi sáu nghìn hai trăm chín mươi đồng, chênh chiều bán với ngân hàng vỏn vẹn bốn mươi đồng. Nhớ lại tháng mười một năm ngoái, mức chênh từng vọt lên tới một nghìn bốn trăm hai mươi mốt đồng.",
+      "visual": "Cutout c03 cân đồng cổ (SEPIA, dán Tape) + so sánh cột ngang chênh lệch chợ đen vs ngân hàng: 1.421 đ (11/2025) vs 40 đ (12/2026)"
+    },
+    {
+      "id": "n4",
+      "chapter": "global",
+      "station": 3,
+      "text_display": "Sức ép thật sự đến từ bên ngoài. Chỉ số DXY tăng 8 tuần liên tiếp, vượt 106 điểm — cao nhất 21 tháng. Tháng 12 này, Fed nâng lãi suất lên 4 đến 4,25%, còn ngân hàng trung ương châu Âu cũng tăng lần thứ ba lên 2,75%.",
+      "text_tts": "Sức ép thật sự đến từ bên ngoài. Chỉ số Đê ích y tăng tám tuần liên tiếp, vượt một trăm linh sáu điểm, cao nhất hai mươi mốt tháng. Tháng mười hai này, Phét nâng lãi suất lên bốn đến bốn phẩy hai mươi lăm phần trăm, còn ngân hàng trung ương châu Âu cũng tăng lần thứ ba lên hai phẩy bảy mươi lăm phần trăm.",
+      "visual": "Cutout c04 trụ sở ngân hàng trung ương đá cẩm thạch (SEPIA) + vòng tròn DXY 106,3 / 8 TUẦN + thẻ Fed 4-4,25% & ECB 2,75%"
+    },
+    {
+      "id": "n5",
+      "chapter": "paradox",
+      "station": 4,
+      "text_display": "Giữa sóng đô la mạnh, trong nước lại xuất hiện nghịch lý. Ba tuần qua, Ngân hàng Nhà nước hút ròng 51.527 tỷ đồng qua thị trường mở. Ấy vậy mà lãi suất qua đêm vẫn giảm gần 3 điểm phần trăm, xuống 2,16% một năm.",
+      "text_tts": "Giữa sóng đô la mạnh, trong nước lại xuất hiện nghịch lý. Ba tuần qua, Ngân hàng Nhà nước hút ròng năm mươi mốt nghìn năm trăm hai mươi bảy tỷ đồng qua thị trường mở. Ấy vậy mà lãi suất qua đêm vẫn giảm gần ba điểm phần trăm, xuống hai phẩy mười sáu phần trăm một năm.",
+      "visual": "Cutout c05 đồng hồ áp suất (SEPIA) + đối nghịch 2 khối: Hút ròng OMO -51.527 tỷ vs Qua đêm rơi xuống 2,16% (-2,95 điểm %)"
+    },
+    {
+      "id": "n6",
+      "chapter": "fx_swap",
+      "station": 5,
+      "text_display": "Chìa khóa nằm ở 3 đợt hoán đổi ngoại tệ liên tiếp. Hai phiên 2 tỷ đô kỳ hạn 180 và 182 ngày đã bơm 97.694 tỷ đồng. Ngày 16/12, nhà điều hành chào tiếp 1 tỷ đô kỳ hạn 63 ngày xuyên Tết, tương đương gần 24.500 tỷ nữa — chi phí giảm còn 2,01%.",
+      "text_tts": "Chìa khóa nằm ở ba đợt hoán đổi ngoại tệ liên tiếp. Hai phiên hai tỷ đô kỳ hạn một trăm tám mươi và một trăm tám mươi hai ngày đã bơm chín mươi bảy nghìn sáu trăm chín mươi tư tỷ đồng. Ngày mười sáu tháng mười hai, nhà điều hành chào tiếp một tỷ đô kỳ hạn sáu mươi ba ngày xuyên Tết, tương đương gần hai mươi bốn nghìn năm trăm tỷ nữa, chi phí giảm còn hai phẩy không một phần trăm.",
+      "visual": "Cutout c06 cửa két sắt thép (SEPIA, dán Tape) + 3 thẻ xếp tầng FX Swap: 2 tỷ (182 ngày), 2 tỷ (180 ngày) = 97.694 tỷ, 1 tỷ (63 ngày) ≈ 24.465 tỷ"
+    },
+    {
+      "id": "n7",
+      "chapter": "buffer",
+      "station": 6,
+      "text_display": "Việt Nam làm được điều này nhờ bộ đệm ngoại tệ dày. Giải ngân FDI 10 tháng đạt 24,08 tỷ đô la, cao nhất 5 năm. Cùng với đó, các ngân hàng Việt huy động hơn 6 tỷ đô vốn quốc tế trong năm 2026.",
+      "text_tts": "Việt Nam làm được điều này nhờ bộ đệm ngoại tệ dày. Giải ngân Ép đê i mười tháng đạt hai mươi bốn phẩy không tám tỷ đô la, cao nhất năm năm. Cùng với đó, các ngân hàng Việt huy động hơn sáu tỷ đô vốn quốc tế trong năm hai nghìn không trăm hai mươi sáu.",
+      "visual": "Cutout c07 tàu container chở hàng (SEPIA, fill dâng % màu xanh ngọc) + số lớn 24,08 TỶ USD FDI (+13,1%) + thẻ >6 TỶ USD vốn ngoại"
+    },
+    {
+      "id": "n8",
+      "chapter": "term_gap",
+      "station": 7,
+      "text_display": "Nhưng tiền rẻ chỉ ở kỳ hạn rất ngắn. Trong khi vay qua đêm còn 2,16%, kỳ hạn 1 tháng vẫn neo 7,46 đến 8%, còn 3 tháng tới 8,17%. Đó là bài toán lớn khi tín dụng năm 2027 dự báo tăng thêm khoảng 3 triệu tỷ đồng.",
+      "text_tts": "Nhưng tiền rẻ chỉ ở kỳ hạn rất ngắn. Trong khi vay qua đêm còn hai phẩy mười sáu phần trăm, kỳ hạn một tháng vẫn neo bảy phẩy bốn mươi sáu đến tám phần trăm, còn ba tháng tới tám phẩy mười bảy phần trăm. Đó là bài toán lớn khi tín dụng năm hai nghìn không trăm hai mươi bảy dự báo tăng thêm khoảng ba triệu tỷ đồng.",
+      "visual": "Cutout c08 chuyên gia tài chính cầm hồ sơ (BW, không tô màu dâng) + biểu đồ cột 3 kỳ hạn (Qua đêm 2,16% / 1 tháng 7,46-8% / 3 tháng 8,17%) + tag +3 triệu tỷ (2027)"
+    },
+    {
+      "id": "mk",
+      "chapter": "mat_khac",
+      "station": 8,
+      "text_display": "Mặt khác, đừng chủ quan với ba rủi ro lớn. Một là biểu đồ dự báo của Fed đang nghiêng về hai lần tăng lãi suất nữa năm 2027, có thể đẩy tỷ giá tiếp tục neo cao — UOB dự báo 26.700 đồng cuối năm sau. Hai là lãi suất vốn trung hạn vẫn quanh 8%, khiến doanh nghiệp khó tiếp cận vốn rẻ. Ba là khối ngân hàng vay hơn 6 tỷ đô cũng làm tăng chi phí phòng vệ tỷ giá.",
+      "text_tts": "Mặt khác, đừng chủ quan với ba rủi ro lớn. Một là biểu đồ dự báo của Phét đang nghiêng về hai lần tăng lãi suất nữa năm hai nghìn không trăm hai mươi bảy, có thể đẩy tỷ giá tiếp tục neo cao. U ô bê dự báo hai mươi sáu nghìn bảy trăm đồng cuối năm sau. Hai là lãi suất vốn trung hạn vẫn quanh tám phần trăm, khiến doanh nghiệp khó tiếp cận vốn rẻ. Ba là khối ngân hàng vay hơn sáu tỷ đô cũng làm tăng chi phí phòng vệ tỷ giá.",
+      "visual": "Nền đỏ đô #2e0f0f + chữ dọc MẶT KHÁC + 3 thẻ rủi ro: Fed dự báo +2 lần (UOB 26.700 đ), Kỳ hạn 1-3 tháng neo ~8%, Rủi ro hedging 6,2 tỷ USD"
+    },
+    {
+      "id": "n9",
+      "chapter": "closing",
+      "station": 9,
+      "text_display": "Theo bạn, bước sang năm 2027, sức ép tỷ giá và lãi suất sẽ đè nặng lên doanh nghiệp nhập khẩu hay người vay tiền đồng hơn? Bình luận bên dưới và theo dõi Góc Nhìn Đa Chiều lúc 08:00 và 19:00 mỗi ngày nhé.",
+      "text_tts": "Theo bạn, bước sang năm hai nghìn không trăm hai mươi bảy, sức ép tỷ giá và lãi suất sẽ đè nặng lên doanh nghiệp nhập khẩu hay người vay tiền đồng hơn? Bình luận bên dưới và theo dõi Góc Nhìn Đa Chiều lúc tám giờ và mười chín giờ mỗi ngày nhé.",
+      "visual": "Câu hỏi kết nhấn màu cam/kem + thẻ tóm tắt 3 dòng (25.725 đ / 2,16% / +3 triệu tỷ) + badge 08:00 & 19:00 + disclaimer chữ nhỏ + outro logo chính thức"
+    }
+  ]
+}

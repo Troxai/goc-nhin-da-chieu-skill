@@ -1,0 +1,172 @@
+{
+  "episode_id": "2026-12-20-ty-gia-usd-25725",
+  "date": "2026-12-20",
+  "slot": "evening",
+  "channel": "Góc Nhìn Đa Chiều",
+  "topic": "vĩ mô",
+  "title": "Tỷ giá USD lập đỉnh lịch sử 25.725 đồng: Nghịch lý lãi suất qua đêm rơi sát 2%",
+  "angle": "Tỷ giá trung tâm neo đỉnh lịch sử giữa sóng USD mạnh toàn cầu nhưng lãi suất qua đêm trong nước lại giảm sâu nhờ nghiệp vụ hoán đổi ngoại tệ (FX Swap) và bộ đệm ngoại tệ dày.",
+  "thesis": "Đỉnh tỷ giá 25.725 đồng không phản ánh tình trạng khan hiếm USD trong nước, mà cho thấy nhà điều hành đang chủ động dùng hoán đổi ngoại tệ để giữ thanh khoản tiền đồng trước thềm năm 2027 khi Fed, ECB vẫn siết lãi suất.",
+  "facts": [
+    {
+      "id": "f1",
+      "claim": "Tỷ giá trung tâm do NHNN công bố neo ở mức 25.725 đồng/USD trong 3 ngày 18–20/12/2026, mức cao nhất lịch sử",
+      "value": 25725,
+      "unit": "VND/USD",
+      "period": "18-20/12/2026",
+      "basis": "NHNN công bố",
+      "source_urls": [
+        "https://thanhnien.vn/vi-sao-ty-gia-tang-nhanh-185261218204816025.htm",
+        "https://thoibaotaichinhvietnam.vn/ty-gia-usd-hom-nay-19-12-ty-gia-trung-tam-neo-vung-cao-dxy-vuot-106-diem-truoc-them-cong-bo-pce-my-208736.html",
+        "https://vov.vn/thi-truong/ty-gia-usd-hom-nay-1912-ty-gia-trung-tam-o-muc-25725-dongusd-post1359520.vov"
+      ],
+      "checked_at": "2026-12-20T18:05+07:00"
+    },
+    {
+      "id": "f2",
+      "claim": "So với cuối năm trước, tỷ giá trung tâm tăng 604 đồng/USD (~2,4%), tăng 125 đồng trong 1 tháng và tăng 36 đồng trong tuần",
+      "value": 604,
+      "unit": "VND/USD",
+      "period": "so với cuối năm 2025",
+      "basis": "chênh lệch công bố",
+      "source_urls": [
+        "https://thanhnien.vn/vi-sao-ty-gia-tang-nhanh-185261218204816025.htm",
+        "https://thoibaotaichinhvietnam.vn/ty-gia-usd-hom-nay-19-12-ty-gia-trung-tam-neo-vung-cao-dxy-vuot-106-diem-truoc-them-cong-bo-pce-my-208736.html",
+        "https://thoibaonganhang.vn/ty-gia-tang-cao-vnd-van-duy-tri-su-on-dinh-tuong-doi-192358.html"
+      ],
+      "checked_at": "2026-12-20T18:05+07:00"
+    },
+    {
+      "id": "f3",
+      "claim": "Sở Giao dịch NHNN niêm yết mua 25.500 – bán 26.961 đồng/USD; trần biên độ +5% là 27.011 đồng/USD",
+      "value": 26961,
+      "unit": "VND/USD",
+      "period": "18-20/12/2026",
+      "basis": "giá tham khảo NHNN",
+      "source_urls": [
+        "https://thanhnien.vn/vi-sao-ty-gia-tang-nhanh-185261218204816025.htm",
+        "https://thoibaotaichinhvietnam.vn/ty-gia-usd-hom-nay-19-12-ty-gia-trung-tam-neo-vung-cao-dxy-vuot-106-diem-truoc-them-cong-bo-pce-my-208736.html"
+      ],
+      "checked_at": "2026-12-20T18:05+07:00"
+    },
+    {
+      "id": "f4",
+      "claim": "Vietcombank chốt tuần 19–20/12 mua tiền mặt 25.840 đồng, bán ra 26.250 đồng/USD (thấp hơn trần 761 đồng)",
+      "value": 26250,
+      "unit": "VND/USD",
+      "period": "19-20/12/2026",
+      "basis": "niêm yết Vietcombank",
+      "source_urls": [
+        "https://thoibaotaichinhvietnam.vn/ty-gia-usd-hom-nay-19-12-ty-gia-trung-tam-neo-vung-cao-dxy-vuot-106-diem-truoc-them-cong-bo-pce-my-208736.html",
+        "https://tapchikinhtetaichinh.vn/dong-tien-tuan-qua-ngan-hang-chuan-bi-von-cho-nam-2027-175910.html",
+        "https://vov.vn/thi-truong/ty-gia-usd-hom-nay-1912-ty-gia-trung-tam-o-muc-25725-dongusd-post1359520.vov"
+      ],
+      "checked_at": "2026-12-20T18:05+07:00"
+    },
+    {
+      "id": "f5",
+      "claim": "USD tự do giao dịch 26.250–26.290 đồng/USD, chênh chiều bán khoảng 40 đồng so với Vietcombank (thu hẹp mạnh từ mức 1.421 đồng tháng 11/2025)",
+      "value": 40,
+      "unit": "VND/USD",
+      "period": "19-20/12/2026",
+      "basis": "derived từ 26.290 - 26.250; mốc 1.421 theo Dân Trí",
+      "derived": true,
+      "source_urls": [
+        "https://thoibaotaichinhvietnam.vn/ty-gia-usd-hom-nay-19-12-ty-gia-trung-tam-neo-vung-cao-dxy-vuot-106-diem-truoc-them-cong-bo-pce-my-208736.html",
+        "https://dantri.com.vn/kinh-doanh/dong-do-la-my-len-dinh-21-thang-gia-usd-tu-do-tai-viet-nam-lai-nguoc-dong-20261220111304173.htm"
+      ],
+      "checked_at": "2026-12-20T18:05+07:00"
+    },
+    {
+      "id": "f6",
+      "claim": "Chỉ số DXY tăng 8 tuần liên tiếp, vượt 106 điểm (106,29–106,4), cao nhất 21 tháng",
+      "value": 106.29,
+      "unit": "điểm",
+      "period": "tuần kết thúc 19/12/2026",
+      "basis": "giá quốc tế",
+      "source_urls": [
+        "https://thoibaotaichinhvietnam.vn/ty-gia-usd-hom-nay-19-12-ty-gia-trung-tam-neo-vung-cao-dxy-vuot-106-diem-truoc-them-cong-bo-pce-my-208736.html",
+        "https://tapchikinhtetaichinh.vn/dong-tien-tuan-qua-ngan-hang-chuan-bi-von-cho-nam-2027-175910.html",
+        "https://dantri.com.vn/kinh-doanh/dong-do-la-my-len-dinh-21-thang-gia-usd-tu-do-tai-viet-nam-lai-nguoc-dong-20261220111304173.htm"
+      ],
+      "checked_at": "2026-12-20T18:05+07:00"
+    },
+    {
+      "id": "f7",
+      "claim": "Fed tăng lãi suất tham chiếu ngày 9/12 lên 4–4,25%/năm; ECB tăng lần 3 trong năm ngày 17/12 lên 2,75%/năm",
+      "value": 4.25,
+      "unit": "%/năm",
+      "period": "tháng 12/2026",
+      "basis": "lãi suất điều hành",
+      "source_urls": [
+        "https://vnexpress.net/fed-tang-lai-suat-5154410.html",
+        "https://vnexpress.net/lan-song-tang-lai-suat-tren-toan-cau-5156350.html",
+        "https://thoibaotaichinhvietnam.vn/ty-gia-usd-hom-nay-19-12-ty-gia-trung-tam-neo-vung-cao-dxy-vuot-106-diem-truoc-them-cong-bo-pce-my-208736.html"
+      ],
+      "checked_at": "2026-12-20T18:05+07:00"
+    },
+    {
+      "id": "f8",
+      "claim": "Lãi suất VND qua đêm liên ngân hàng giảm 2,95 điểm % xuống 2,16%/năm (chốt 17/12), dù NHNN hút ròng 51.527 tỷ đồng qua 3 tuần OMO",
+      "value": 2.16,
+      "unit": "%/năm",
+      "period": "17/12/2026",
+      "basis": "liên ngân hàng",
+      "source_urls": [
+        "https://thoibaonganhang.vn/lai-suat-lien-ngan-hang-giam-manh-them-nhieu-ngan-hang-ha-lai-suat-huy-dong-192444.html",
+        "https://thoibaotaichinhvietnam.vn/thi-truong-tien-te-tuan-14-18-12-lai-suat-qua-dem-ve-sat-2-du-hut-rong-hon-51-000-ty-dong-tiep-tuc-hoan-doi-1-ty-usd-208735.html",
+        "https://doanhnghiepkinhtexanh.vn/ty-gia-usd-hom-nay-20122026-vietcombank-giu-gia-ban-26250-dong-a57798.html"
+      ],
+      "checked_at": "2026-12-20T18:05+07:00"
+    },
+    {
+      "id": "f9",
+      "claim": "NHNN thực hiện 3 đợt hoán đổi ngoại tệ (FX Swap): 2 đợt 2 tỷ USD (182 và 180 ngày) bơm 97.694 tỷ đồng, và đợt 16/12 chào tối đa 1 tỷ USD (63 ngày xuyên Tết, ~24.465 tỷ đồng), chi phí giảm từ 2,25% xuống 2,01%/năm",
+      "value": 97694,
+      "unit": "tỷ đồng",
+      "period": "06/11–16/12/2026",
+      "basis": "nghiệp vụ FX Swap NHNN",
+      "source_urls": [
+        "https://tapchikinhtetaichinh.vn/dong-tien-tuan-qua-ngan-hang-chuan-bi-von-cho-nam-2027-175910.html",
+        "https://cafef.vn/nong-ngan-hang-nha-nuoc-tiep-tuc-hoan-doi-them-1-ty-usd-phien-16-12-mo-rong-doi-tuong-tham-gia-188261216130758208.chn"
+      ],
+      "checked_at": "2026-12-20T18:05+07:00"
+    },
+    {
+      "id": "f10",
+      "claim": "FDI giải ngân 10T/2026 đạt 24,08 tỷ USD (+13,1%, cao nhất 5 năm); ngân hàng & DN huy động vốn quốc tế vượt 6 tỷ USD (MBS: 6,2 tỷ USD)",
+      "value": 24.08,
+      "unit": "tỷ USD",
+      "period": "10T/2026",
+      "basis": "giải ngân thực hiện",
+      "source_urls": [
+        "https://vneconomy.vn/10-thang-nam-2026-von-fdi-dang-ky-vao-viet-nam-lap-dinh-cao-nhat-17-nam-nay.htm",
+        "https://nhandan.vn/von-dau-tu-cong-va-thu-hut-dau-tu-nuoc-ngoai-tang-truong-manh-10-thang-qua-post1000427.html",
+        "https://thanhnien.vn/vi-sao-ty-gia-tang-nhanh-185261218204816025.htm",
+        "https://tapchikinhtetaichinh.vn/dong-tien-tuan-qua-ngan-hang-chuan-bi-von-cho-nam-2027-175910.html"
+      ],
+      "checked_at": "2026-12-20T18:05+07:00"
+    },
+    {
+      "id": "f11",
+      "claim": "Lãi suất liên ngân hàng kỳ hạn 1 tháng neo 7,46%–8%/năm, kỳ hạn 3 tháng 8,17%/năm; tín dụng 2027 dự báo (MBS) tăng thêm ~3 triệu tỷ đồng (+15%)",
+      "value": 3,
+      "unit": "triệu tỷ đồng",
+      "period": "dự báo 2027",
+      "basis": "dự báo MBS / số liệu 15-17/12/2026",
+      "source_urls": [
+        "https://tapchikinhtetaichinh.vn/dong-tien-tuan-qua-ngan-hang-chuan-bi-von-cho-nam-2027-175910.html",
+        "https://vietnamfinance.vn/lai-suat-kho-giam-manh-trong-nam-2027-dn-tim-von-re-o-dau-d155396.html",
+        "https://doanhnghiepkinhtexanh.vn/ty-gia-usd-hom-nay-20122026-vietcombank-giu-gia-ban-26250-dong-a57798.html"
+      ],
+      "checked_at": "2026-12-20T18:05+07:00"
+    }
+  ],
+  "counterpoints": [
+    "Biểu đồ dự báo (dot plot) của Fed nghiêng về thêm 2 lần tăng lãi suất trong năm 2027; UOB dự báo tỷ giá USD/VND đạt 26.300 (Q1/2027) và 26.700 đồng cuối năm 2027 (Thanh Niên, Thời báo Tài chính VN).",
+    "Lãi suất qua đêm giảm mạnh về 2,16%, nhưng kỳ hạn 1–3 tháng vẫn neo 7,46%–8,17%/năm, khiến chi phí vốn trung hạn khó giảm mạnh trong năm 2027 (VietnamFinance, Doanh nghiệp Kinh tế Xanh, Tạp chí Kinh tế - Tài chính).",
+    "Các ngân hàng Việt huy động khoảng 6,2 tỷ USD vốn quốc tế trong năm 2026 làm tăng nhu cầu phòng vệ rủi ro tỷ giá khi đồng USD neo cao (MBS qua Tạp chí Kinh tế - Tài chính, VietnamFinance)."
+  ],
+  "closing_question": "Bước sang năm 2027, sức ép tỷ giá và lãi suất sẽ đè nặng lên doanh nghiệp nhập khẩu hay người vay tiền đồng hơn?",
+  "disclaimer": "Nội dung mang tính thông tin, không phải khuyến nghị đầu tư."
+}
