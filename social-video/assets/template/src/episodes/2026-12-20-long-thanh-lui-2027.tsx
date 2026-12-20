@@ -443,9 +443,9 @@ const Material: React.FC = () => (
         </div>
       </React.Fragment>
     ))}
-    {/* Tape on 2 cutouts: c02 (TP3 crane) and c06 (balance scale) */}
-    <Tape x={P[1].x - 205} y={P[1].y - 340} r={-7} w={155} />
-    <Tape x={P[5].x - 190} y={P[5].y - 300} r={6} w={150} />
+    {/* Tape on 2 cutouts: c02 (TP3 excavator) and c06 (balance scale) */}
+    <Tape x={P[1].x - 210} y={P[1].y - 455} r={-7} w={155} />
+    <Tape x={P[5].x - 225} y={P[5].y - 260} r={6} w={150} />
   </>
 );
 
@@ -618,41 +618,41 @@ const World: React.FC = () => {
       </El>
 
       {/* ===== 1 (n2) — Quy mô 5.000 ha / 16 tỷ USD & 7/16 gói thầu TP3 ===== */}
-      <El x={P[1].x - 205} y={P[1].y - 10} at={T(1, 0.05)} kind="fade" z={2}>
-        <Cut src={`${DIR}/img/_cutout/c02.png`} w={430} h={680} tone={SEPIA} />
+      <El x={P[1].x - 220} y={P[1].y - 310} at={T(1, 0.05)} kind="fade" z={2}>
+        <Cut src={`${DIR}/img/_cutout/c02.png`} w={420} h={300} tone={SEPIA} />
       </El>
-      <El x={P[1].x + 175} y={P[1].y - 440} at={T(1, 0.12)} kind="left" z={4}>
-        <Txt s={36} w={800} c={C.mute} ls={3}>
+      <El x={P[1].x + 205} y={P[1].y - 425} at={T(1, 0.12)} kind="left" z={4}>
+        <Txt s={30} w={800} c={C.mute} ls={3}>
           DỰ ÁN THÀNH PHẦN 3
         </Txt>
       </El>
-      <El x={P[1].x + 175} y={P[1].y - 315} at={T(1, 0.25)} kind="pop" z={5}>
-        <Txt s={118} it c={C.cream} ls={-4}>
+      <El x={P[1].x + 205} y={P[1].y - 315} at={T(1, 0.25)} kind="pop" z={5}>
+        <Txt s={96} it c={C.cream} ls={-4}>
           <Count to={99000} at={T(1, 0.25)} />+ TỶ
         </Txt>
       </El>
-      <El x={P[1].x + 175} y={P[1].y - 205} at={Tf(1, 0.18)} kind="up" z={4}>
-        <div style={{display: 'flex', gap: 18}}>
-          <Tag bg="rgba(239,226,196,.16)" c={C.cream} s={28}>
+      <El x={P[1].x + 205} y={P[1].y - 210} at={Tf(1, 0.18)} kind="up" z={4}>
+        <div style={{display: 'flex', gap: 14}}>
+          <Tag bg="rgba(239,226,196,.16)" c={C.cream} s={26}>
             5.000 HA
           </Tag>
-          <Tag bg="rgba(242,138,30,.22)" c={C.gold} s={28}>
+          <Tag bg="rgba(242,138,30,.22)" c={C.gold} s={26}>
             ~16 TỶ USD
           </Tag>
         </div>
       </El>
 
-      <El x={P[1].x + 185} y={P[1].y + 40} at={Tf(1, 0.34)} kind="up" w={520} z={4}>
-        <div style={{width: '100%', background: 'rgba(18,16,14,.84)', border: '2px solid rgba(239,226,196,.2)', padding: '24px 26px'}}>
-          <Txt s={30} w={800} c={C.orange} align="left">
+      <El x={P[1].x} y={P[1].y + 70} at={Tf(1, 0.34)} kind="up" w={820} z={4}>
+        <div style={{width: '100%', background: 'rgba(18,16,14,.86)', border: '2px solid rgba(239,226,196,.22)', padding: '28px 32px'}}>
+          <Txt s={34} w={800} c={C.orange} align="left">
             TIẾN ĐỘ 16 GÓI THẦU TP3
           </Txt>
-          <div style={{display: 'flex', width: '100%', height: 42, marginTop: 18, overflow: 'hidden', gap: 6}}>
+          <div style={{display: 'flex', width: '100%', height: 48, marginTop: 20, overflow: 'hidden', gap: 8}}>
             <div style={{width: `${(4 / 16) * 100}%`, background: C.green, transform: `scaleX(${ramp(f, Tf(1, 0.36), 14)})`, transformOrigin: 'left'}} />
             <div style={{width: `${(5 / 16) * 100}%`, background: C.orange, transform: `scaleX(${ramp(f, Tf(1, 0.42), 14)})`, transformOrigin: 'left'}} />
             <div style={{width: `${(7 / 16) * 100}%`, background: C.red, transform: `scaleX(${ramp(f, Tf(1, 0.48), 16)})`, transformOrigin: 'left'}} />
           </div>
-          <div style={{display: 'flex', justifyContent: 'space-between', marginTop: 14, fontFamily: font, fontSize: 22, fontWeight: 700, color: C.cream}}>
+          <div style={{display: 'flex', justifyContent: 'space-between', marginTop: 16, fontFamily: font, fontSize: 28, fontWeight: 700, color: C.cream}}>
             <span style={{color: C.green}}>4 xong</span>
             <span style={{color: C.orange}}>5 xong 2026</span>
             <span style={{color: C.red}}>7 sang 2027</span>
@@ -660,19 +660,19 @@ const World: React.FC = () => {
         </div>
       </El>
 
-      <El x={P[1].x + 150} y={P[1].y + 390} at={Tf(1, 0.62)} kind="pop" w={560} z={5}>
-        <div style={{width: '100%', background: 'rgba(20,18,16,.88)', borderLeft: `8px solid ${C.red}`, padding: '22px 26px'}}>
-          <Txt s={28} w={700} c={C.mute} up={false} align="left">
-            Công suất nhà ga cuối năm 2026
-          </Txt>
-          <div style={{display: 'flex', alignItems: 'baseline', gap: 18, marginTop: 6}}>
-            <Txt s={108} it c={C.gold}>
-              60%
+      <El x={P[1].x} y={P[1].y + 390} at={Tf(1, 0.62)} kind="pop" w={820} z={5}>
+        <div style={{width: '100%', background: 'rgba(20,18,16,.88)', borderLeft: `10px solid ${C.red}`, padding: '24px 32px', display: 'flex', alignItems: 'center', justifyContent: 'space-between'}}>
+          <div>
+            <Txt s={30} w={700} c={C.mute} up={false} align="left">
+              Công suất nhà ga cuối năm 2026
             </Txt>
-            <Txt s={32} w={800} c={C.cream} up={false}>
-              15 / 25 triệu khách
+            <Txt s={38} w={800} c={C.cream} up={false} align="left">
+              15 / 25 triệu khách mỗi năm
             </Txt>
           </div>
+          <Txt s={116} it c={C.gold}>
+            60%
+          </Txt>
         </div>
       </El>
 
@@ -714,8 +714,8 @@ const World: React.FC = () => {
       </El>
 
       {/* ===== 3 (n4) — Chạy thử ORAT: 3 tháng vs 6-12 tháng ===== */}
-      <El x={P[3].x - 210} y={P[3].y - 160} at={T(3, 0.08)} kind="fade" z={2}>
-        <Cut src={`${DIR}/img/_cutout/c04.png`} w={420} h={520} tone={SEPIA} />
+      <El x={P[3].x - 235} y={P[3].y - 205} at={T(3, 0.08)} kind="fade" z={2}>
+        <Cut src={`${DIR}/img/_cutout/c04.png`} w={360} h={360} tone={SEPIA} />
       </El>
       <El x={P[3].x + 205} y={P[3].y - 310} at={T(3, 0.16)} kind="pop" z={5}>
         <Tag bg={C.orange} c={C.dark} s={38}>
@@ -764,14 +764,48 @@ const World: React.FC = () => {
         </Txt>
       </El>
       <El x={P[4].x} y={P[4].y + 85} at={T(4, 0.1)} kind="fade" z={2}>
-        <Cut
-          src={`${DIR}/img/_cutout/c05.png`}
-          w={620}
-          h={580}
-          tone={SEPIA}
-          fill={0.78 * ramp(f, Tf(4, 0.25), 34)}
-          fillColor={C.green}
-        />
+        <div
+          style={{
+            position: 'relative',
+            width: 780,
+            height: 520,
+            border: '4px solid rgba(239,226,196,.42)',
+            boxShadow: '0 22px 60px rgba(0,0,0,.62)',
+            overflow: 'hidden',
+            background: '#141210',
+          }}
+        >
+          <Img
+            src={staticFile(`${DIR}/img/_cutout/c05.png`)}
+            style={{width: '100%', height: '100%', objectFit: 'cover', filter: SEPIA}}
+          />
+          <div
+            style={{
+              position: 'absolute',
+              inset: 0,
+              background: C.green,
+              opacity: 0.34,
+              mixBlendMode: 'hard-light',
+              clipPath: `inset(${(1 - 0.78 * ramp(f, Tf(4, 0.25), 34)) * 100}% 0 0 0)`,
+            }}
+          />
+          <div
+            style={{
+              position: 'absolute',
+              top: 16,
+              left: 16,
+              background: 'rgba(16,20,18,.82)',
+              padding: '6px 14px',
+              fontFamily: font,
+              fontSize: 20,
+              fontWeight: 800,
+              letterSpacing: 2,
+              color: C.green,
+            }}
+          >
+            KẾT NỐI ĐƯỜNG BỘ · MINH HỌA
+          </div>
+        </div>
       </El>
       <El x={P[4].x} y={P[4].y + 425} at={Tf(4, 0.45)} kind="up" w={820} z={4}>
         <div
@@ -800,17 +834,17 @@ const World: React.FC = () => {
       </El>
 
       {/* ===== 5 (n6) — Phân vai dài hạn 80/20 & 10/90 ===== */}
-      <El x={P[5].x - 190} y={P[5].y - 10} at={T(5, 0.08)} kind="fade" z={2}>
-        <Cut src={`${DIR}/img/_cutout/c06.png`} w={420} h={580} tone={SEPIA} />
+      <El x={P[5].x - 225} y={P[5].y - 10} at={T(5, 0.08)} kind="fade" z={2}>
+        <Cut src={`${DIR}/img/_cutout/c06.png`} w={360} h={520} tone={SEPIA} />
       </El>
-      <El x={P[5].x + 190} y={P[5].y - 360} at={T(5, 0.14)} kind="left" z={4}>
+      <El x={P[5].x + 195} y={P[5].y - 360} at={T(5, 0.14)} kind="left" z={4}>
         <Txt s={58} it c={C.gold} wrap>
           PHÂN VAI
           <br />
           HAI SÂN BAY
         </Txt>
       </El>
-      <El x={P[5].x + 185} y={P[5].y - 40} at={Tf(5, 0.3)} kind="up" w={520} z={4}>
+      <El x={P[5].x + 195} y={P[5].y - 40} at={Tf(5, 0.3)} kind="up" w={470} z={4}>
         <div style={{width: '100%', background: 'rgba(20,18,16,.86)', border: '2px solid rgba(239,226,196,.2)', padding: '26px'}}>
           <Txt s={28} w={800} c={C.orange} align="left">
             QUỐC TẾ (≥ 1.000 KM)
@@ -854,17 +888,17 @@ const World: React.FC = () => {
       </El>
 
       {/* ===== 6 (n7) — Hành khách (BW cutout, KHÔNG tô màu dâng lên người!) ===== */}
-      <El x={P[6].x - 210} y={P[6].y + 60} at={T(6, 0.06)} kind="fade" z={2}>
-        <Cut src={`${DIR}/img/_cutout/c07.png`} w={430} h={840} tone={BW} />
+      <El x={P[6].x - 240} y={P[6].y + 50} at={T(6, 0.06)} kind="fade" z={2}>
+        <Cut src={`${DIR}/img/_cutout/c07.png`} w={385} h={760} tone={BW} />
       </El>
-      <El x={P[6].x + 205} y={P[6].y - 340} at={T(6, 0.14)} kind="left" z={4}>
+      <El x={P[6].x + 210} y={P[6].y - 340} at={T(6, 0.14)} kind="left" z={4}>
         <Txt s={58} it c={C.cream} wrap>
           GÓC NHÌN
           <br />
           HÀNH KHÁCH
         </Txt>
       </El>
-      <El x={P[6].x + 205} y={P[6].y - 60} at={Tf(6, 0.28)} kind="up" w={470} z={4}>
+      <El x={P[6].x + 210} y={P[6].y - 60} at={Tf(6, 0.28)} kind="up" w={445} z={4}>
         <div style={{width: '100%', background: 'rgba(14,30,22,.88)', border: `3px solid ${C.green}`, padding: '24px'}}>
           <Txt s={26} w={900} c={C.green} align="left">
             ĐIỂM CỘNG
@@ -874,7 +908,7 @@ const World: React.FC = () => {
           </div>
         </div>
       </El>
-      <El x={P[6].x + 205} y={P[6].y + 245} at={Tf(6, 0.56)} kind="up" w={470} z={4}>
+      <El x={P[6].x + 210} y={P[6].y + 245} at={Tf(6, 0.56)} kind="up" w={445} z={4}>
         <div style={{width: '100%', background: 'rgba(30,22,14,.88)', border: `3px dashed ${C.orange}`, padding: '24px'}}>
           <Txt s={26} w={900} c={C.orange} align="left">
             BĂN KHOĂN
