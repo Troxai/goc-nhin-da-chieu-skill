@@ -1,0 +1,28 @@
+{
+  "episode_id": "2026-12-20-ty-gia-usd-25725",
+  "branch": "ep/2026-12-20-ty-gia-usd-25725",
+  "published_at": "2026-12-20T19:01:50+07:00",
+  "drive_folder": {
+    "name": "2026-12-20_Ty-Gia-USD-Dinh-25725",
+    "id": "1xBlOSAF65-b_2cvypmbQxs-nxPLSSvW1",
+    "url": "https://drive.google.com/drive/folders/1xBlOSAF65-b_2cvypmbQxs-nxPLSSvW1",
+    "mp4_url": "https://drive.google.com/file/d/1Ef1we2P1gQovwq5tl2vOqieN3RMaxte1/view"
+  },
+  "platforms": [
+    {
+      "platform": "youtube",
+      "id": "MAbagZ9kxWQ",
+      "url": "https://youtube.com/shorts/MAbagZ9kxWQ",
+      "privacy": "public",
+      "thumbnail_uploaded": true,
+      "run_id": 50622383114
+    },
+    {
+      "platform": "facebook",
+      "id": "1488590576752372",
+      "url": "https://facebook.com/reel/1488590576752372/",
+      "thumbnail_uploaded": true,
+      "run_id": 50622385741
+    }
+  ]
+}
