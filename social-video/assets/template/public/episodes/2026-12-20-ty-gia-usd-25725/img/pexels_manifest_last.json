@@ -1,82 +1,42 @@
 [
   {
-    "id": "c01",
-    "pexels_id": 6266512,
-    "query": "stack of us dollar bills money closeup studio",
-    "url": "https://www.pexels.com/photo/close-up-shot-of-a-rolled-us-dollar-money-with-rubber-band-6266512/",
-    "photographer": "Tima Miroshnichenko",
-    "alt": "Close-up image of a rolled US dollar bill secured with a rubber band, creating an abstract financial concept.",
-    "width": 3575,
-    "height": 5362
-  },
-  {
     "id": "c02",
-    "pexels_id": 35076215,
-    "query": "neoclassical bank building facade columns architecture",
-    "url": "https://www.pexels.com/photo/classic-bank-building-with-corinthian-columns-35076215/",
-    "photographer": "Stephen Leonardi",
-    "alt": "A detailed view of a classic bank building facade with ornate Corinthian columns.",
-    "width": 3694,
-    "height": 5541
-  },
-  {
-    "id": "c03",
-    "pexels_id": 35908971,
-    "query": "vintage brass balance scale weighing",
-    "url": "https://www.pexels.com/photo/bronze-statue-with-vintage-weighing-scales-35908971/",
-    "photographer": "Alena Evseenko",
-    "alt": "Bronze statue head beside vintage weighing scales, indoors with artistic ambiance.",
-    "width": 3024,
-    "height": 4032
-  },
-  {
-    "id": "c04",
-    "pexels_id": 27771919,
-    "query": "white marble neoclassical columns government building",
-    "url": "https://www.pexels.com/photo/the-land-of-legends-27771919/",
-    "photographer": "İbrahim Güneş",
-    "alt": "Elegant neoclassical architecture with columns in Antalya, Türkiye on a sunny day.",
-    "width": 3839,
-    "height": 5114
-  },
-  {
-    "id": "c05",
-    "pexels_id": 34637294,
-    "query": "vintage analog pressure gauge dial metal",
-    "url": "https://www.pexels.com/photo/rusty-vintage-thermometer-close-up-in-industrial-setting-34637294/",
-    "photographer": "Ady Escobar",
-    "alt": "Close-up of a rusted industrial thermometer showing wear and age in a gritty environment.",
-    "width": 3024,
-    "height": 4032
-  },
-  {
-    "id": "c06",
-    "pexels_id": 12651886,
-    "query": "bank vault steel safe door heavy metal",
-    "url": "https://www.pexels.com/photo/door-to-the-vault-in-the-centro-cultural-banco-do-brasil-sao-paulo-12651886/",
-    "photographer": "Özge  Taşkıran",
-    "alt": "Close-up of a vintage safe door with a brass handle and dark green surface.",
+    "pexels_id": 18415771,
+    "query": "classic stone bank building architecture blue sky",
+    "url": "https://www.pexels.com/photo/credit-suisse-building-in-zurich-switzerland-18415771/",
+    "photographer": "Adrien Olichon",
+    "alt": "Facade of the Swiss National Bank building in Zurich under a blue sky.",
     "width": 4000,
     "height": 6000
   },
   {
-    "id": "c07",
-    "pexels_id": 17835642,
-    "query": "container cargo ship sea freight vessel",
-    "url": "https://www.pexels.com/photo/container-ship-at-night-17835642/",
-    "photographer": "Kordanalev",
-    "alt": "A large container ship sailing on the ocean at night, illuminated by lights.",
-    "width": 3448,
-    "height": 5168
+    "id": "c03",
+    "pexels_id": 5980867,
+    "query": "stack of gold coins money closeup",
+    "url": "https://www.pexels.com/photo/close-up-of-coins-on-a-keyboard-5980867/",
+    "photographer": "kaboompics",
+    "alt": "Close-up of gold Bitcoin coins stacked on a laptop keyboard with a digital chart reflection.",
+    "width": 4394,
+    "height": 6591
   },
   {
-    "id": "c08",
-    "pexels_id": 7845221,
-    "query": "asian businessman holding folder suit studio portrait",
-    "url": "https://www.pexels.com/photo/man-in-business-attire-wearing-eyeglasses-7845221/",
-    "photographer": "RDNE Stock project",
-    "alt": "Portrait of a confident businessman in formal attire holding a pink folder.",
-    "width": 4033,
-    "height": 6049
+    "id": "c04",
+    "pexels_id": 8828394,
+    "query": "vintage world globe desk studio isolated",
+    "url": "https://www.pexels.com/photo/globes-on-wooden-table-8828394/",
+    "photographer": "Lara Jameson",
+    "alt": "Aesthetic photo of vintage world globes placed on a wooden table indoors.",
+    "width": 3360,
+    "height": 5040
+  },
+  {
+    "id": "c07",
+    "pexels_id": 262353,
+    "query": "cargo ship containers daytime side view sea",
+    "url": "https://www.pexels.com/photo/boat-in-body-of-water-262353/",
+    "photographer": "Pixabay",
+    "alt": "A colossal cargo ship loaded with containers navigates through calm waters against a vibrant sunset sky.",
+    "width": 5098,
+    "height": 3399
   }
 ]
