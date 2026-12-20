@@ -1,0 +1,100 @@
+{
+ "fonts": {
+  "title": "Oswald-Bold.ttf",
+  "hand": "Caveat-Bold.ttf"
+ },
+ "items": [
+  {
+   "id": "a1",
+   "text": "SỔ ĐỎ THẬT",
+   "font": "title",
+   "size": 110
+  },
+  {
+   "id": "a2",
+   "text": "5 ĐIỀU KIỆN",
+   "font": "title",
+   "size": 118
+  },
+  {
+   "id": "a3",
+   "text": "soát trước khi xuống tiền!",
+   "font": "hand",
+   "size": 66
+  },
+  {
+   "id": "b1",
+   "text": "CÓ GIẤY CHỨNG NHẬN",
+   "font": "title",
+   "size": 70
+  },
+  {
+   "id": "b2",
+   "text": "sổ đỏ / sổ hồng",
+   "font": "hand",
+   "size": 62
+  },
+  {
+   "id": "b3",
+   "text": "GIẤY TAY",
+   "font": "title",
+   "size": 40,
+   "track": 0.04
+  },
+  {
+   "id": "b4",
+   "text": "chưa có sổ = chưa được bán",
+   "font": "hand",
+   "size": 64
+  },
+  {
+   "id": "c1",
+   "text": "KHÔNG TRANH CHẤP",
+   "font": "title",
+   "size": 74
+  },
+  {
+   "id": "c2",
+   "text": "Hỏi UBND xã, phường",
+   "font": "hand",
+   "size": 68
+  },
+  {
+   "id": "d1",
+   "text": "KÊ BIÊN",
+   "font": "title",
+   "size": 70
+  },
+  {
+   "id": "d2",
+   "text": "TÒA CHẶN",
+   "font": "title",
+   "size": 70
+  },
+  {
+   "id": "d3",
+   "text": "sổ thật vẫn có thể bị chặn!",
+   "font": "hand",
+   "size": 64
+  },
+  {
+   "id": "e1",
+   "text": "CÒN THỜI HẠN",
+   "font": "title",
+   "size": 78
+  },
+  {
+   "id": "e2",
+   "text": "ĐĂNG KÝ",
+   "font": "title",
+   "size": 26,
+   "track": 0.06
+  },
+  {
+   "id": "e3",
+   "text": "đăng ký xong mới có hiệu lực",
+   "font": "hand",
+   "size": 62
+  }
+ ]
+}

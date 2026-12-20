@@ -1,0 +1,111 @@
+{
+ "so": 99,
+ "slug": "bang-mau",
+ "nhom": "KIẾN THỨC",
+ "tieu_de": "Bảng mẫu đạo cụ",
+ "bia": [
+  "Bảng mẫu"
+ ],
+ "chuong": {
+  "A": {
+   "nhan": "Ô A",
+   "tua": "Đạo cụ"
+  },
+  "B": {
+   "nhan": "Ô B",
+   "tua": "Đạo cụ"
+  },
+  "C": {
+   "nhan": "Ô C",
+   "tua": "Đạo cụ"
+  },
+  "D": {
+   "nhan": "Ô D",
+   "tua": "Đạo cụ"
+  },
+  "E": {
+   "nhan": "Ô E",
+   "tua": "Đạo cụ"
+  },
+  "F": {
+   "nhan": "Ô F",
+   "tua": "Đạo cụ"
+  },
+  "G": {
+   "nhan": "Ô G",
+   "tua": "Đạo cụ"
+  },
+  "H": {
+   "nhan": "Ô H",
+   "tua": "Đạo cụ"
+  },
+  "I": {
+   "nhan": "Ô I",
+   "tua": "Đạo cụ"
+  }
+ },
+ "ket": {
+  "nhan": "",
+  "tua": "Hết"
+ },
+ "nguon": "-",
+ "nhip": {
+  "cuoi": 2
+ },
+ "sentences": [
+  {
+   "id": "s01",
+   "canh": "A",
+   "text": "Câu mẫu dài vừa đủ để vẽ hết các đạo cụ trong ô này, chậm rãi và rõ ràng từng nét một nhé.",
+   "tts": ""
+  },
+  {
+   "id": "s02",
+   "canh": "B",
+   "text": "Câu mẫu dài vừa đủ để vẽ hết các đạo cụ trong ô này, chậm rãi và rõ ràng từng nét một nhé.",
+   "tts": ""
+  },
+  {
+   "id": "s03",
+   "canh": "C",
+   "text": "Câu mẫu dài vừa đủ để vẽ hết các đạo cụ trong ô này, chậm rãi và rõ ràng từng nét một nhé.",
+   "tts": ""
+  },
+  {
+   "id": "s04",
+   "canh": "D",
+   "text": "Câu mẫu dài vừa đủ để vẽ hết các đạo cụ trong ô này, chậm rãi và rõ ràng từng nét một nhé.",
+   "tts": ""
+  },
+  {
+   "id": "s05",
+   "canh": "E",
+   "text": "Câu mẫu dài vừa đủ để vẽ hết các đạo cụ trong ô này, chậm rãi và rõ ràng từng nét một nhé.",
+   "tts": ""
+  },
+  {
+   "id": "s06",
+   "canh": "F",
+   "text": "Câu mẫu dài vừa đủ để vẽ hết các đạo cụ trong ô này, chậm rãi và rõ ràng từng nét một nhé.",
+   "tts": ""
+  },
+  {
+   "id": "s07",
+   "canh": "G",
+   "text": "Câu mẫu dài vừa đủ để vẽ hết các đạo cụ trong ô này, chậm rãi và rõ ràng từng nét một nhé.",
+   "tts": ""
+  },
+  {
+   "id": "s08",
+   "canh": "H",
+   "text": "Câu mẫu dài vừa đủ để vẽ hết các đạo cụ trong ô này, chậm rãi và rõ ràng từng nét một nhé.",
+   "tts": ""
+  },
+  {
+   "id": "s09",
+   "canh": "I",
+   "text": "Câu mẫu dài vừa đủ để vẽ hết các đạo cụ trong ô này, chậm rãi và rõ ràng từng nét một nhé.",
+   "tts": ""
+  }
+ ]
+}

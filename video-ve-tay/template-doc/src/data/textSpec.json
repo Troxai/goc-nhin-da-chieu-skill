@@ -1,0 +1,151 @@
+{
+ "fonts": {
+  "title": "Oswald-Bold.ttf",
+  "hand": "Caveat-Bold.ttf"
+ },
+ "items": [
+  {
+   "id": "n1",
+   "text": "1",
+   "font": "title",
+   "size": 86
+  },
+  {
+   "id": "n2",
+   "text": "2",
+   "font": "title",
+   "size": 86
+  },
+  {
+   "id": "n3",
+   "text": "3",
+   "font": "title",
+   "size": 86
+  },
+  {
+   "id": "n4",
+   "text": "4",
+   "font": "title",
+   "size": 86
+  },
+  {
+   "id": "q",
+   "text": "?",
+   "font": "title",
+   "size": 150
+  },
+  {
+   "id": "gcn1",
+   "text": "GIẤY CHỨNG NHẬN",
+   "font": "title",
+   "size": 31,
+   "track": 0.03
+  },
+  {
+   "id": "gcn2",
+   "text": "QUYỀN SỬ DỤNG ĐẤT",
+   "font": "title",
+   "size": 23,
+   "track": 0.04
+  },
+  {
+   "id": "hd",
+   "text": "HỢP ĐỒNG",
+   "font": "title",
+   "size": 46,
+   "track": 0.04
+  },
+  {
+   "id": "kyten",
+   "text": "Ký tên:",
+   "font": "hand",
+   "size": 46
+  },
+  {
+   "id": "cong",
+   "text": "CÔNG CHỨNG",
+   "font": "title",
+   "size": 24,
+   "track": 0.04
+  },
+  {
+   "id": "d1",
+   "text": "1",
+   "font": "title",
+   "size": 60
+  },
+  {
+   "id": "d2",
+   "text": "2",
+   "font": "title",
+   "size": 60
+  },
+  {
+   "id": "d3",
+   "text": "3",
+   "font": "title",
+   "size": 60
+  },
+  {
+   "id": "ex",
+   "text": "!",
+   "font": "title",
+   "size": 120
+  },
+  {
+   "id": "ex2",
+   "text": "!",
+   "font": "title",
+   "size": 64
+  },
+  {
+   "id": "qs2",
+   "text": "?",
+   "font": "title",
+   "size": 64
+  },
+  {
+   "id": "cta_luu",
+   "text": "LƯU LẠI",
+   "font": "title",
+   "size": 124
+  },
+  {
+   "id": "cta_follow",
+   "text": "FOLLOW",
+   "font": "title",
+   "size": 86,
+   "track": 0.04
+  },
+  {
+   "id": "cta_ten",
+   "text": "Vũ Trọng Khải",
+   "font": "hand",
+   "size": 92
+  },
+  {
+   "id": "cta_kenh",
+   "text": "kênh",
+   "font": "hand",
+   "size": 62
+  },
+  {
+   "id": "cta_plus",
+   "text": "+",
+   "font": "title",
+   "size": 90
+  },
+  {
+   "id": "n5",
+   "text": "5",
+   "font": "title",
+   "size": 86
+  },
+  {
+   "id": "n6",
+   "text": "6",
+   "font": "title",
+   "size": 86
+  }
+ ]
+}

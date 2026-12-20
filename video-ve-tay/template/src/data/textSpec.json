@@ -1,0 +1,548 @@
+{
+ "fonts": {
+  "title": "Oswald-Bold.ttf",
+  "hand": "Caveat-Bold.ttf"
+ },
+ "items": [
+  {
+   "id": "n1",
+   "text": "1",
+   "font": "title",
+   "size": 86
+  },
+  {
+   "id": "n2",
+   "text": "2",
+   "font": "title",
+   "size": 86
+  },
+  {
+   "id": "n3",
+   "text": "3",
+   "font": "title",
+   "size": 86
+  },
+  {
+   "id": "n4",
+   "text": "4",
+   "font": "title",
+   "size": 86
+  },
+  {
+   "id": "q",
+   "text": "?",
+   "font": "title",
+   "size": 150
+  },
+  {
+   "id": "gcn1",
+   "text": "GIẤY CHỨNG NHẬN",
+   "font": "title",
+   "size": 31,
+   "track": 0.03
+  },
+  {
+   "id": "gcn2",
+   "text": "QUYỀN SỬ DỤNG ĐẤT",
+   "font": "title",
+   "size": 23,
+   "track": 0.04
+  },
+  {
+   "id": "hd",
+   "text": "HỢP ĐỒNG",
+   "font": "title",
+   "size": 46,
+   "track": 0.04
+  },
+  {
+   "id": "kyten",
+   "text": "Ký tên:",
+   "font": "hand",
+   "size": 46
+  },
+  {
+   "id": "a_coso",
+   "text": "CÓ SỔ ĐỎ",
+   "font": "title",
+   "size": 64,
+   "track": 0.02
+  },
+  {
+   "id": "a_vanmat",
+   "text": "VẪN MẤT CỌC",
+   "font": "title",
+   "size": 64,
+   "track": 0.02
+  },
+  {
+   "id": "a_l1",
+   "text": "Có giấy cọc",
+   "font": "hand",
+   "size": 72
+  },
+  {
+   "id": "a_l2",
+   "text": "Có chữ ký",
+   "font": "hand",
+   "size": 72
+  },
+  {
+   "id": "a_l3",
+   "text": "Có người làm chứng",
+   "font": "hand",
+   "size": 72
+  },
+  {
+   "id": "a_visao",
+   "text": "VÌ SAO?",
+   "font": "title",
+   "size": 140,
+   "track": 0.01
+  },
+  {
+   "id": "b_gia",
+   "text": "GIÁ TỐT",
+   "font": "title",
+   "size": 52,
+   "track": 0.03
+  },
+  {
+   "id": "b_homnay",
+   "text": "Cọc ngay hôm nay!",
+   "font": "hand",
+   "size": 66
+  },
+  {
+   "id": "b_tien",
+   "text": "tiền đi trước",
+   "font": "hand",
+   "size": 54
+  },
+  {
+   "id": "b_ccsau",
+   "text": "công chứng sau",
+   "font": "hand",
+   "size": 54
+  },
+  {
+   "id": "cong",
+   "text": "CÔNG CHỨNG",
+   "font": "title",
+   "size": 24,
+   "track": 0.04
+  },
+  {
+   "id": "d1",
+   "text": "1",
+   "font": "title",
+   "size": 60
+  },
+  {
+   "id": "d2",
+   "text": "2",
+   "font": "title",
+   "size": 60
+  },
+  {
+   "id": "d3",
+   "text": "3",
+   "font": "title",
+   "size": 60
+  },
+  {
+   "id": "b_thutu",
+   "text": "thứ tự các bước",
+   "font": "hand",
+   "size": 62
+  },
+  {
+   "id": "b_4",
+   "text": "4",
+   "font": "title",
+   "size": 170
+  },
+  {
+   "id": "b_cho",
+   "text": "CHỖ HAY LÀM NGƯỢC",
+   "font": "title",
+   "size": 100,
+   "track": 0.01
+  },
+  {
+   "id": "ex",
+   "text": "!",
+   "font": "title",
+   "size": 120
+  },
+  {
+   "id": "ex2",
+   "text": "!",
+   "font": "title",
+   "size": 64
+  },
+  {
+   "id": "qs2",
+   "text": "?",
+   "font": "title",
+   "size": 64
+  },
+  {
+   "id": "c_h",
+   "text": "Xem sổ qua ảnh chụp",
+   "font": "title",
+   "size": 80
+  },
+  {
+   "id": "c_anh",
+   "text": "ảnh chụp",
+   "font": "hand",
+   "size": 50
+  },
+  {
+   "id": "c_photo",
+   "text": "bản photo",
+   "font": "hand",
+   "size": 50
+  },
+  {
+   "id": "c_thechap",
+   "text": "thế chấp?",
+   "font": "hand",
+   "size": 62
+  },
+  {
+   "id": "c_tranhchap",
+   "text": "tranh chấp?",
+   "font": "hand",
+   "size": 62
+  },
+  {
+   "id": "c_nh",
+   "text": "NGÂN HÀNG",
+   "font": "title",
+   "size": 22,
+   "track": 0.05
+  },
+  {
+   "id": "c_vp1",
+   "text": "VĂN PHÒNG",
+   "font": "title",
+   "size": 24,
+   "track": 0.05
+  },
+  {
+   "id": "c_vp2",
+   "text": "ĐĂNG KÝ ĐẤT ĐAI",
+   "font": "title",
+   "size": 24,
+   "track": 0.04
+  },
+  {
+   "id": "c_bangoc",
+   "text": "bản gốc",
+   "font": "hand",
+   "size": 52
+  },
+  {
+   "id": "c_qh",
+   "text": "quy hoạch",
+   "font": "hand",
+   "size": 58
+  },
+  {
+   "id": "c_note",
+   "text": "Kiểm tra trước khi cọc!",
+   "font": "hand",
+   "size": 76
+  },
+  {
+   "id": "d_h",
+   "text": "Giấy cọc viết vội",
+   "font": "title",
+   "size": 80
+  },
+  {
+   "id": "d_giay",
+   "text": "Giấy cọc",
+   "font": "hand",
+   "size": 58
+  },
+  {
+   "id": "d_l1",
+   "text": "BỘ LUẬT",
+   "font": "title",
+   "size": 26,
+   "track": 0.06
+  },
+  {
+   "id": "d_l2",
+   "text": "DÂN SỰ",
+   "font": "title",
+   "size": 38,
+   "track": 0.04
+  },
+  {
+   "id": "d_l3",
+   "text": "2015",
+   "font": "title",
+   "size": 30,
+   "track": 0.04
+  },
+  {
+   "id": "d_dieu",
+   "text": "Điều 328",
+   "font": "hand",
+   "size": 64
+  },
+  {
+   "id": "d_tra",
+   "text": "trả cọc + phạt cọc",
+   "font": "hand",
+   "size": 52
+  },
+  {
+   "id": "d_tru",
+   "text": "(trừ khi thỏa thuận khác)",
+   "font": "hand",
+   "size": 40
+  },
+  {
+   "id": "d_100",
+   "text": "100 TR",
+   "font": "title",
+   "size": 28,
+   "track": 0.02
+  },
+  {
+   "id": "d_doiy",
+   "text": "bên bán đổi ý",
+   "font": "hand",
+   "size": 50
+  },
+  {
+   "id": "d_200",
+   "text": "= 200 TRIỆU",
+   "font": "title",
+   "size": 70,
+   "track": 0.01
+  },
+  {
+   "id": "d_can",
+   "text": "Cần ghi rõ:",
+   "font": "hand",
+   "size": 52
+  },
+  {
+   "id": "d_c1",
+   "text": "mức phạt",
+   "font": "hand",
+   "size": 52
+  },
+  {
+   "id": "d_c2",
+   "text": "thời hạn",
+   "font": "hand",
+   "size": 52
+  },
+  {
+   "id": "d_c3",
+   "text": "điều kiện trả tiền",
+   "font": "hand",
+   "size": 52
+  },
+  {
+   "id": "d_q",
+   "text": "Sổ thật + cọc chặt = an toàn?",
+   "font": "hand",
+   "size": 64
+  },
+  {
+   "id": "f_dt",
+   "text": "NGƯỜI ĐỨNG TÊN",
+   "font": "title",
+   "size": 40,
+   "track": 0.02
+  },
+  {
+   "id": "f_qb",
+   "text": "NGƯỜI CÓ QUYỀN BÁN",
+   "font": "title",
+   "size": 40,
+   "track": 0.02
+  },
+  {
+   "id": "f_tsc",
+   "text": "tài sản chung",
+   "font": "hand",
+   "size": 58
+  },
+  {
+   "id": "f_luat",
+   "text": "Luật HN&GĐ 2014",
+   "font": "hand",
+   "size": 56
+  },
+  {
+   "id": "f_tt",
+   "text": "THỎA THUẬN",
+   "font": "title",
+   "size": 34,
+   "track": 0.04
+  },
+  {
+   "id": "f_chong",
+   "text": "Chồng:",
+   "font": "hand",
+   "size": 46
+  },
+  {
+   "id": "f_vo",
+   "text": "Vợ:",
+   "font": "hand",
+   "size": 46
+  },
+  {
+   "id": "f_vh",
+   "text": "VÔ HIỆU",
+   "font": "title",
+   "size": 62,
+   "track": 0.04
+  },
+  {
+   "id": "f_h",
+   "text": "Chỉ ký với người đứng tên",
+   "font": "title",
+   "size": 76
+  },
+  {
+   "id": "h_q",
+   "text": "Giao hết cho công chứng?",
+   "font": "hand",
+   "size": 74
+  },
+  {
+   "id": "h_cong",
+   "text": "CÔNG CHỨNG",
+   "font": "title",
+   "size": 30,
+   "track": 0.04
+  },
+  {
+   "id": "h_cuoi",
+   "text": "lớp bảo vệ cuối,",
+   "font": "hand",
+   "size": 54
+  },
+  {
+   "id": "h_dn",
+   "text": "không phải duy nhất",
+   "font": "hand",
+   "size": 54
+  },
+  {
+   "id": "h_k1",
+   "text": "giấy tờ",
+   "font": "hand",
+   "size": 56
+  },
+  {
+   "id": "h_k2",
+   "text": "người ký",
+   "font": "hand",
+   "size": 56
+  },
+  {
+   "id": "h_k3",
+   "text": "hợp đồng",
+   "font": "hand",
+   "size": 56
+  },
+  {
+   "id": "h_ai",
+   "text": "Ai đang ở?",
+   "font": "hand",
+   "size": 64
+  },
+  {
+   "id": "h_xem",
+   "text": "Tự đến xem nhà!",
+   "font": "hand",
+   "size": 60
+  },
+  {
+   "id": "i_h",
+   "text": "Chuyển tiền trước công chứng",
+   "font": "title",
+   "size": 74
+  },
+  {
+   "id": "i_title",
+   "text": "THỨ TỰ AN TOÀN",
+   "font": "title",
+   "size": 56,
+   "track": 0.03
+  },
+  {
+   "id": "i_1",
+   "text": "Tra sổ gốc tại VP đăng ký đất đai",
+   "font": "hand",
+   "size": 52
+  },
+  {
+   "id": "i_2",
+   "text": "Giấy cọc ghi rõ điều khoản phạt",
+   "font": "hand",
+   "size": 52
+  },
+  {
+   "id": "i_3",
+   "text": "Đủ chữ ký mọi người đồng sở hữu",
+   "font": "hand",
+   "size": 52
+  },
+  {
+   "id": "i_4",
+   "text": "Công chứng, chuyển khoản đúng tên",
+   "font": "hand",
+   "size": 52
+  },
+  {
+   "id": "j_ngay",
+   "text": "vài ngày kiểm tra",
+   "font": "hand",
+   "size": 50
+  },
+  {
+   "id": "j_nam",
+   "text": "nhiều năm theo kiện",
+   "font": "hand",
+   "size": 50
+  },
+  {
+   "id": "j_q",
+   "text": "Bạn từng bị giục cọc gấp?",
+   "font": "hand",
+   "size": 70
+  },
+  {
+   "id": "k_bl",
+   "text": "Bình luận",
+   "font": "hand",
+   "size": 62
+  },
+  {
+   "id": "k_coc",
+   "text": "CỌC",
+   "font": "title",
+   "size": 96,
+   "track": 0.02
+  },
+  {
+   "id": "k_nhan",
+   "text": "nhận bảng kiểm 4 bước",
+   "font": "hand",
+   "size": 54
+  }
+ ]
+}

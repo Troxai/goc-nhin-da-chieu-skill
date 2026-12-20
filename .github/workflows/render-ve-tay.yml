@@ -1,0 +1,77 @@
+name: Render Video Ve Tay (Whiteboard Remotion)
+
+on:
+  workflow_dispatch:
+    inputs:
+      template:
+        description: "Template: template-doc (dọc 9:16) hoặc template (ngang 16:9)"
+        required: true
+        default: "template-doc"
+        type: choice
+        options:
+          - template-doc
+          - template
+      composition:
+        description: "Composition ID (vd: V01 cho dọc, VideoVeTay cho ngang)"
+        required: true
+        default: "V01"
+      scale:
+        description: "Scale render (0.5 = nháp nhanh, 1 = Full HD)"
+        required: true
+        default: "0.5"
+      frames:
+        description: "Khoảng frame (để trống = render cả bài, vd: 0-150 để test nhanh)"
+        required: false
+        default: ""
+      render_cover:
+        description: "Xuất thêm ảnh bìa BIA-<comp>.jpg? (chỉ cho template-doc)"
+        required: false
+        default: "true"
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install system deps (ffmpeg)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Install Remotion dependencies
+        working-directory: video-ve-tay/${{ github.event.inputs.template }}
+        run: npm ci
+
+      - name: Render video
+        working-directory: video-ve-tay/${{ github.event.inputs.template }}
+        run: |
+          mkdir -p out
+          FRAMES_ARG=""
+          if [ -n "${{ github.event.inputs.frames }}" ]; then
+            FRAMES_ARG="--frames=${{ github.event.inputs.frames }}"
+          fi
+          npx remotion render src/index.ts "${{ github.event.inputs.composition }}" "out/${{ github.event.inputs.composition }}.mp4" \
+            --gl=swangle \
+            --scale="${{ github.event.inputs.scale }}" \
+            $FRAMES_ARG
+
+      - name: Render cover image (template-doc)
+        if: ${{ github.event.inputs.template == 'template-doc' && github.event.inputs.render_cover == 'true' }}
+        working-directory: video-ve-tay/template-doc
+        run: |
+          npx remotion still src/index.ts "BIA-${{ github.event.inputs.composition }}" "out/BIA-${{ github.event.inputs.composition }}.jpg" \
+            --image-format=jpeg \
+            --jpeg-quality=92 \
+            --gl=swangle
+
+      - name: Upload rendered artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ve-tay-${{ github.event.inputs.composition }}
+          path: video-ve-tay/${{ github.event.inputs.template }}/out/
+          retention-days: 7

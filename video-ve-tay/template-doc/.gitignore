@@ -1,0 +1,7 @@
+node_modules/
+.tam/
+out/
+.env.tts
+public/v*/voice.wav
+tts/v*/
+tts/_chung/*.wav

@@ -1,0 +1,18 @@
+{
+ "so": 0,
+ "slug": "chung",
+ "sentences": [
+  {
+   "id": "k1",
+   "canh": "Z",
+   "text": "Nếu thấy có ích, hãy *lưu lại video này* để khi cần thì mở ra xem.",
+   "tts": "Nếu thấy có ích, hãy lưu lại video này để khi cần thì mở ra xem."
+  },
+  {
+   "id": "k2",
+   "canh": "Z",
+   "text": "Và *follow* kênh *Vũ Trọng Khải* để xem thêm kiến thức nhà đất nhé.",
+   "tts": "Và follow kênh Vũ Trọng Khải để xem thêm kiến thức nhà đất nhé."
+  }
+ ]
+}

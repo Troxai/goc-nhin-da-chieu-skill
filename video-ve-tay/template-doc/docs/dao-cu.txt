@@ -1,0 +1,76 @@
+# Đạo cụ có sẵn (src/parts.ts, src/parts2.ts, src/doc/kit.ts) — chữ ký hàm
+
+## src/parts.ts
+50: local = (A: Art, pts: Pt[]): Pt[] 
+56: at = (A: Art, dx: number, dy: number, fn: () => void, s = 1) 
+67: say = (A: Art, t: Txt, x: number, y: number, paint: Paint, o: TOpts = {}) => A.text(t, x, y, { paint, ...o });
+69: sayC = (A: Art, t: Txt, cx: number, y: number, paint: Paint, o: TOpts = {}) => A.text(t, cx - t.width / 2, y, { paint, ...o });
+71: sayRot = (A: Art, t: Txt, cx: number, cy: number, deg: number, paint: Paint, o: TOpts = {}) 
+84: underline = (A: Art, x0: number, x1: number, y: number, color: string, w = 5) =>
+95: tick = (A: Art, x: number, y: number, s = 44, color = GREEN, dark = '#17602F') 
+115: crossX = (A: Art, c: Pt, r: number, w = 24) 
+138: heading = (A: Art, num: Txt, t: Txt, x: number, y: number) 
+155: checkbox = (A: Art, x: number, y: number, s = 44) =>
+164: notEqual = (A: Art, cx: number, cy: number, s = 56) 
+191: dogEar = (x: number, y: number, w: number, h: number, e = 40) => ({
+207: sheet = (A: Art, poly: Pt[], ear?: Pt[], paint: Paint = lin('#FFFFFF', '#EAE3D6', 60)) 
+222: scrawl = (A: Art, x: number, y: number, widths: number[], gap: number, color = '#5A6B85', seed = 3, o: LineOpts = {}) 
+244: signature = (A: Art, x: number, y: number, w: number, color = '#1F3F8F', o: LineOpts = {}) =>
+264: sticky = (A: Art, cx: number, cy: number, w: number, h: number, deg: number) 
+283: book = (A: Art, x: number, y: number, w: number, h: number, o: { cover: Paint; edge: string; frame?: string }) 
+353: redBook = (A: Art, x: number, y: number, s = 1) => at(A, x, y, () => at(A, -2390, -560, () => redBookAt(A)), s);
+703: miniBook = (A: Art, x: number, y: number, w: number, h: number, deg = 0, own = false) 
+724: magnifier = (A: Art, cx: number, cy: number, s = 1, q = false) => at(A, cx, cy, () => magnifierAt(A, q), s);
+796: cash = (A: Art, o: Pt, w: number, h: number, D: Pt, label?: Txt, seed = 8) 
+877: flyingBill = (A: Art, cx: number, cy: number, deg: number, wings = true) 
+968: speedLines = (A: Art, p: Pt, dir: Pt, n = 3, len = 70) 
+997: person = (
+1094: house = (A: Art, x: number, y: number, s = 1, inWindow = false) =>
+1330: bank = (A: Art, cx: number, base: number, w: number, label?: Txt) 
+1375: office = (A: Art, x: number, base: number, w: number, h: number, l1: Txt, l2: Txt) 
+1473: phone = (
+1521: photocopy = (A: Art, cx: number, cy: number, w: number, h: number, deg: number) 
+1585: bubble = (A: Art, x: number, y: number, w: number, h: number, tail: Pt, tailX: number, paint: Paint) 
+1594: priceTag = (A: Art, cx: number, cy: number, deg: number, label: Txt) 
+1642: alarmClock = (A: Art, cx: number, cy: number, R: number) 
+1723: stampMark = (A: Art, cx: number, cy: number, R: number, label: Txt, color = '#CF2A2A') 
+1761: stampTool = (A: Art, cx: number, base: number) 
+1818: stamping = (tool: ReturnType<typeof stampTool>, mark: Action[], c: Pt) 
+1844: shield = (A: Art, cx: number, cy: number, w: number, h: number) 
+1886: clipboard = (A: Art, x: number, y: number, w: number, h: number) 
+1916: calendar = (A: Art, x: number, y: number, w: number, h: number) 
+1961: fileStack = (A: Art, x: number, base: number, w: number, n: number) 
+1992: rings = (A: Art, cx: number, cy: number, r = 32) 
+2038: roofOver = (A: Art, cx: number, y: number, w: number, h: number) 
+2053: balance = (A: Art, cx: number, base: number, tilt: number) 
+2121: commentBox = (A: Art, x: number, y: number, w: number, h: number, word: Txt) 
+2162: parcelMap = (A: Art, cx: number, cy: number, w: number, h: number, deg: number): Pt 
+2216: miniChecklist = (A: Art, x: number, y: number, w: number, h: number) 
+2238: rectStamp = (A: Art, cx: number, cy: number, deg: number, label: Txt, color = '#D32F2F') 
+2268: tornNote = (A: Art, x: number, y: number, w: number, h: number, deg: number) 
+2304: angry = (A: Art, cx: number, cy: number, s: number, color = RED) 
+2318: lawBook = (A: Art, x: number, y: number, w: number, h: number, lines: [Txt, number][]) 
+2346: stepBox = (A: Art, x: number, y: number, s: number, num: Txt, c: [string, string, string]) 
+2364: hands = (A: Art, at: Pt[], r = 15) 
+
+## src/parts2.ts
+14: warnSign = (A: Art, cx: number, cy: number, s = 1) =>
+42: qrCode = (A: Art, cx: number, cy: number, size: number, seed = 7) =>
+78: padlock = (A: Art, cx: number, cy: number, s = 1) =>
+105: keyProp = (A: Art, cx: number, cy: number, s = 1, deg = -20) =>
+136: tower = (A: Art, cx: number, base: number, w: number, h: number, floors = 8, lit = true) =>
+156: crane = (A: Art, x: number, base: number, h: number, jib = 300) =>
+190: coins = (A: Art, cx: number, base: number, n = 4, r = 70) =>
+210: chartUp = (A: Art, x: number, y: number, w: number, h: number, color = '#D32F2F') =>
+246: gavel = (A: Art, cx: number, cy: number, s = 1, deg = -30) =>
+264: pin = (A: Art, cx: number, cy: number, s = 1) =>
+293: calculator = (A: Art, x: number, y: number, w: number, h: number) =>
+311: docSheet = (
+340: bar = (A: Art, x: number, y: number, w: number, h: number, p: number, paint: Paint) =>
+351: noSign = (A: Art, cx: number, cy: number, r: number) =>
+
+## src/doc/kit.ts
+15: title = (A: Art, t: Txt, cx: number, y: number, tone: 'navy' | 'red' | 'green' = 'navy') =>
+21: point = (A: Art, n: 1 | 2 | 3 | 4 | 5 | 6, t: Txt, cx: number, y: number, tone: 'navy' | 'red' | 'green' = 'navy') 
+33: bookmark = (A: Art, cx: number, cy: number, s = 1) =>
+52: ctaCell = (A: Art, cue: Cue, save: string, follow: string) 

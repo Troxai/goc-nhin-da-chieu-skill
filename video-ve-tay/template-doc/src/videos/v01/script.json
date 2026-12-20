@@ -1,0 +1,156 @@
+{
+  "so": 1,
+  "slug": "5-dieu-kien-sang-ten-so-do",
+  "nhom": "PHÁP LÝ",
+  "tieu_de": "5 điều kiện để sổ đỏ được *sang tên*",
+  "bia": [
+    "Sổ thật",
+    "*không bán*",
+    "*được*?"
+  ],
+  "chuong": {
+    "A": {
+      "nhan": "LUẬT ĐẤT ĐAI 2024",
+      "tua": "Sổ thật vẫn *không bán được*?"
+    },
+    "B": {
+      "nhan": "ĐIỀU KIỆN 1",
+      "tua": "Có *Giấy chứng nhận*"
+    },
+    "C": {
+      "nhan": "ĐIỀU KIỆN 2",
+      "tua": "*Không* có tranh chấp"
+    },
+    "D": {
+      "nhan": "ĐIỀU KIỆN 3 VÀ 4",
+      "tua": "Không bị *kê biên*, ngăn chặn"
+    },
+    "E": {
+      "nhan": "ĐIỀU KIỆN 5",
+      "tua": "Còn *thời hạn* sử dụng"
+    },
+    "F": {
+      "nhan": "TRƯỚC KHI LƯỚT",
+      "tua": "Lưu lại · *Follow*"
+    }
+  },
+  "ket": {
+    "nhan": "ĐỪNG QUÊN",
+    "tua": "Lưu video · Follow *Vũ Trọng Khải*"
+  },
+  "nguon": "Luật Đất đai 2024, Điều 45 khoản 1 · Bộ luật Dân sự 2015, Điều 503",
+  "nhip": {
+    "cuoi": 2.8
+  },
+  "sentences": [
+    {
+      "id": "s01",
+      "canh": "A",
+      "text": "Cầm *sổ đỏ thật* trong tay, chưa chắc bạn đã *bán được* đất.",
+      "tts": "Cầm sổ đỏ thật trong tay, chưa chắc bạn đã bán được đất."
+    },
+    {
+      "id": "s02",
+      "canh": "A",
+      "text": "Luật Đất đai 2024 đặt ra *5 điều kiện*, thiếu một là *không sang tên* được.",
+      "tts": "Luật Đất đai hai nghìn không trăm hai mươi tư đặt ra năm điều kiện, thiếu một là không sang tên được."
+    },
+    {
+      "id": "s03",
+      "canh": "A",
+      "text": "Người mua nên soát đủ *5 điều* này trước khi *xuống tiền*.",
+      "tts": "Người mua nên soát đủ năm điều này trước khi xuống tiền."
+    },
+    {
+      "id": "s04",
+      "canh": "B",
+      "text": "Thứ nhất: đất phải có *Giấy chứng nhận*, tức là sổ đỏ hoặc sổ hồng.",
+      "tts": "Thứ nhất: đất phải có Giấy chứng nhận, tức là sổ đỏ hoặc sổ hồng."
+    },
+    {
+      "id": "s05",
+      "canh": "B",
+      "text": "Trừ vài trường hợp như *thừa kế*, đất chưa có sổ thì *chưa được* chuyển nhượng.",
+      "tts": "Trừ vài trường hợp như thừa kế, đất chưa có sổ thì chưa được chuyển nhượng."
+    },
+    {
+      "id": "s06",
+      "canh": "C",
+      "text": "Thứ hai: đất *không có tranh chấp*, hoặc tranh chấp đã được giải quyết xong.",
+      "tts": "Thứ hai: đất không có tranh chấp, hoặc tranh chấp đã được giải quyết xong."
+    },
+    {
+      "id": "s07",
+      "canh": "C",
+      "text": "Hãy hỏi *ủy ban xã, phường* nơi có đất xem có đơn tranh chấp hay không.",
+      "tts": "Hãy hỏi ủy ban xã, phường nơi có đất xem có đơn tranh chấp hay không."
+    },
+    {
+      "id": "s08",
+      "canh": "D",
+      "text": "Thứ ba: quyền sử dụng đất *không bị kê biên* để bảo đảm thi hành án.",
+      "tts": "Thứ ba: quyền sử dụng đất không bị kê biên để bảo đảm thi hành án."
+    },
+    {
+      "id": "s09",
+      "canh": "D",
+      "text": "Thứ tư: không bị tòa áp dụng *biện pháp khẩn cấp tạm thời*.",
+      "tts": "Thứ tư: không bị tòa áp dụng biện pháp khẩn cấp tạm thời."
+    },
+    {
+      "id": "s10",
+      "canh": "D",
+      "text": "Người bán đang nợ nần thì sổ vẫn thật, nhưng đất có thể đã *bị chặn giao dịch*.",
+      "tts": "Người bán đang nợ nần thì sổ vẫn thật, nhưng đất có thể đã bị chặn giao dịch."
+    },
+    {
+      "id": "s11",
+      "canh": "E",
+      "text": "Thứ năm: đất phải còn *trong thời hạn* sử dụng.",
+      "tts": "Thứ năm: đất phải còn trong thời hạn sử dụng."
+    },
+    {
+      "id": "s12",
+      "canh": "E",
+      "text": "Và nhớ: chuyển nhượng chỉ *có hiệu lực* khi đã *đăng ký vào sổ địa chính*.",
+      "tts": "Và nhớ: chuyển nhượng chỉ có hiệu lực khi đã đăng ký vào sổ địa chính."
+    },
+    {
+      "id": "k1",
+      "canh": "F",
+      "text": "Nếu thấy có ích, hãy *lưu lại video này* để khi cần thì mở ra xem.",
+      "tts": "Nếu thấy có ích, hãy lưu lại video này để khi cần thì mở ra xem."
+    },
+    {
+      "id": "k2",
+      "canh": "F",
+      "text": "Và *follow* kênh *Vũ Trọng Khải* để xem thêm kiến thức nhà đất nhé.",
+      "tts": "Và follow kênh Vũ Trọng Khải để xem thêm kiến thức nhà đất nhé."
+    }
+  ],
+  "seo": {
+    "tu_khoa": "điều kiện sang tên sổ đỏ",
+    "tu_khoa_phu": [
+      "điều kiện chuyển nhượng quyền sử dụng đất",
+      "Luật Đất đai 2024 Điều 45",
+      "kiểm tra sổ đỏ trước khi mua",
+      "đất bị kê biên",
+      "đất đang tranh chấp",
+      "mua bán đất"
+    ],
+    "tieu_de": "Sổ đỏ thật vẫn không bán được? 5 điều kiện sang tên theo Luật Đất đai 2024",
+    "mo_ta": "Có sổ đỏ chưa chắc đã sang tên được. Luật Đất đai 2024, Điều 45 đặt ra 5 điều kiện, người mua nên soát đủ trước khi xuống tiền.",
+    "y": [
+      "Đất phải có Giấy chứng nhận (trừ vài trường hợp như thừa kế)",
+      "Không có tranh chấp, hoặc tranh chấp đã giải quyết xong",
+      "Không bị kê biên để thi hành án",
+      "Không bị tòa áp dụng biện pháp khẩn cấp tạm thời",
+      "Còn thời hạn sử dụng đất; chuyển nhượng có hiệu lực khi đăng ký vào sổ địa chính"
+    ],
+    "hashtag": [
+      "#SoDo",
+      "#MuaBanDat",
+      "#LuatDatDai2024"
+    ]
+  }
+}

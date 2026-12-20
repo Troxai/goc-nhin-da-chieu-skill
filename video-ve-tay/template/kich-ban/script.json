@@ -1,0 +1,363 @@
+{
+ "tieu_de": "Cầm sổ đỏ vẫn mất cọc: lỗi nằm ở thứ tự các bước",
+ "tu_khoa": "CỌC",
+ "muc_luc": {
+  "A": "Cầm sổ đỏ vẫn mất cọc",
+  "B": "Lỗi nằm ở thứ tự các bước",
+  "C": "Chỗ 1: Xem sổ qua ảnh chụp",
+  "D": "Chỗ 2: Giấy cọc viết vội",
+  "F": "Chỗ 3: Chỉ ký với người đứng tên",
+  "H": "Công chứng là lớp bảo vệ cuối",
+  "I": "Chỗ 4: Chuyển tiền trước công chứng",
+  "J": "Chậm vài ngày vẫn rẻ hơn theo kiện",
+  "K": "Nhận bảng kiểm 4 bước"
+ },
+ "voice": {
+  "provider": "vieneu-tts",
+  "voice": "Thanh Bình",
+  "lexicon": {
+   "2015": "hai nghìn không trăm mười lăm",
+   "2014": "hai nghìn không trăm mười bốn",
+   "100 triệu": "một trăm triệu",
+   "200 triệu": "hai trăm triệu",
+   "CỌC": "cọc"
+  }
+ },
+ "nhip": {
+  "canh": {
+   "B": 0.25,
+   "C": 0.35,
+   "D": 0.35,
+   "F": 0.2,
+   "H": 0.25,
+   "I": 0.25,
+   "J": 0.3,
+   "K": 0.6
+  },
+  "cau": {}
+ },
+ "sentences": [
+  {
+   "id": "s01",
+   "canh": "A",
+   "chuong": 1,
+   "text": "Cầm sổ đỏ trong tay, vẫn có người mất trắng tiền cọc.",
+   "tts": "Cầm sổ đỏ trong tay, vẫn có người mất trắng tiền cọc.",
+   "fact_refs": []
+  },
+  {
+   "id": "s02",
+   "canh": "A",
+   "chuong": 1,
+   "text": "Họ không hề cẩu thả: có giấy cọc, có chữ ký, có cả người làm chứng.",
+   "tts": "Họ không hề cẩu thả: có giấy cọc, có chữ ký, có cả người làm chứng.",
+   "fact_refs": []
+  },
+  {
+   "id": "s03",
+   "canh": "A",
+   "chuong": 1,
+   "text": "Vậy vì sao giấy tờ đủ cả mà tiền vẫn đi mất?",
+   "tts": "Vậy vì sao giấy tờ đủ cả mà tiền vẫn đi mất?",
+   "fact_refs": []
+  },
+  {
+   "id": "s04",
+   "canh": "B",
+   "chuong": 2,
+   "text": "Câu chuyện thường bắt đầu bằng một mức giá tốt và một lời giục cọc ngay trong ngày.",
+   "tts": "Câu chuyện thường bắt đầu bằng một mức giá tốt và một lời giục cọc ngay trong ngày.",
+   "fact_refs": []
+  },
+  {
+   "id": "s05",
+   "canh": "B",
+   "chuong": 2,
+   "text": "Tiền chuyển đi trước, đến lúc ra công chứng mới lộ ra vấn đề.",
+   "tts": "Tiền chuyển đi trước, đến lúc ra công chứng mới lộ ra vấn đề.",
+   "fact_refs": []
+  },
+  {
+   "id": "s06",
+   "canh": "B",
+   "chuong": 2,
+   "text": "Lỗi không nằm ở một tờ giấy, mà nằm ở thứ tự các bước.",
+   "tts": "Lỗi không nằm ở một tờ giấy, mà nằm ở thứ tự các bước.",
+   "fact_refs": []
+  },
+  {
+   "id": "s07",
+   "canh": "B",
+   "chuong": 2,
+   "text": "Có bốn chỗ người mua hay làm ngược.",
+   "tts": "Có bốn chỗ người mua hay làm ngược.",
+   "fact_refs": []
+  },
+  {
+   "id": "s08",
+   "canh": "C",
+   "chuong": 3,
+   "text": "Chỗ thứ nhất: xem sổ đỏ qua ảnh chụp hoặc bản photo.",
+   "tts": "Chỗ thứ nhất: xem sổ đỏ qua ảnh chụp hoặc bản photo.",
+   "fact_refs": []
+  },
+  {
+   "id": "s09",
+   "canh": "C",
+   "chuong": 3,
+   "text": "Một tờ giấy không cho biết mảnh đất đang thế chấp ngân hàng hay đang tranh chấp.",
+   "tts": "Một tờ giấy không cho biết mảnh đất đang thế chấp ngân hàng hay đang tranh chấp.",
+   "fact_refs": []
+  },
+  {
+   "id": "s10",
+   "canh": "C",
+   "chuong": 3,
+   "text": "Hãy cùng người bán mang bản gốc đến văn phòng đăng ký đất đai để kiểm tra.",
+   "tts": "Hãy cùng người bán mang bản gốc đến văn phòng đăng ký đất đai để kiểm tra.",
+   "fact_refs": []
+  },
+  {
+   "id": "s11",
+   "canh": "C",
+   "chuong": 3,
+   "text": "Xem luôn quy hoạch của thửa đất, trước khi đặt bất kỳ đồng cọc nào.",
+   "tts": "Xem luôn quy hoạch của thửa đất, trước khi đặt bất kỳ đồng cọc nào.",
+   "fact_refs": []
+  },
+  {
+   "id": "s12",
+   "canh": "D",
+   "chuong": 3,
+   "text": "Thứ hai: tờ giấy cọc viết tay vài dòng cho xong.",
+   "tts": "Thứ hai: tờ giấy cọc viết tay vài dòng cho xong.",
+   "fact_refs": []
+  },
+  {
+   "id": "s13",
+   "canh": "D",
+   "chuong": 3,
+   "text": "Theo Bộ luật Dân sự 2015, bên nhận cọc từ chối bán thì phải trả lại tiền cọc.",
+   "tts": "Theo Bộ luật Dân sự hai nghìn không trăm mười lăm, bên nhận cọc từ chối bán thì phải trả lại tiền cọc.",
+   "fact_refs": [
+    "f-coc"
+   ]
+  },
+  {
+   "id": "s14",
+   "canh": "D",
+   "chuong": 3,
+   "text": "Kèm thêm một khoản tương đương, trừ khi hai bên thỏa thuận khác.",
+   "tts": "Kèm thêm một khoản tương đương, trừ khi hai bên thỏa thuận khác.",
+   "fact_refs": [
+    "f-coc"
+   ]
+  },
+  {
+   "id": "s15",
+   "canh": "D",
+   "chuong": 3,
+   "text": "Tức là cọc 100 triệu, người bán đổi ý thì phải trả lại 200 triệu.",
+   "tts": "Tức là cọc một trăm triệu, người bán đổi ý thì phải trả lại hai trăm triệu.",
+   "fact_refs": [
+    "f-coc"
+   ]
+  },
+  {
+   "id": "s16",
+   "canh": "D",
+   "chuong": 3,
+   "text": "Vì thế, giấy cọc cần ghi rõ mức phạt, thời hạn và điều kiện trả lại tiền.",
+   "tts": "Vì thế, giấy cọc cần ghi rõ mức phạt, thời hạn và điều kiện trả lại tiền.",
+   "fact_refs": []
+  },
+  {
+   "id": "s17",
+   "canh": "D",
+   "chuong": 3,
+   "text": "Câu hỏi đặt ra là: sổ thật, cọc chặt, đã đủ an toàn chưa?",
+   "tts": "Câu hỏi đặt ra là: sổ thật, cọc chặt, đã đủ an toàn chưa?",
+   "fact_refs": []
+  },
+  {
+   "id": "s18",
+   "canh": "F",
+   "chuong": 4,
+   "text": "Ở đây có hai nhóm người hay bị gộp làm một.",
+   "tts": "Ở đây có hai nhóm người hay bị gộp làm một.",
+   "fact_refs": []
+  },
+  {
+   "id": "s19",
+   "canh": "F",
+   "chuong": 4,
+   "text": "Một bên là người đứng tên trên sổ.",
+   "tts": "Một bên là người đứng tên trên sổ.",
+   "fact_refs": []
+  },
+  {
+   "id": "s20",
+   "canh": "F",
+   "chuong": 4,
+   "text": "Bên kia là những người có quyền quyết định bán căn nhà.",
+   "tts": "Bên kia là những người có quyền quyết định bán căn nhà.",
+   "fact_refs": []
+  },
+  {
+   "id": "s21",
+   "canh": "F",
+   "chuong": 4,
+   "text": "Nhà đất có được trong thời kỳ hôn nhân thường là tài sản chung của vợ chồng.",
+   "tts": "Nhà đất có được trong thời kỳ hôn nhân thường là tài sản chung của vợ chồng.",
+   "fact_refs": [
+    "f-tsc"
+   ]
+  },
+  {
+   "id": "s22",
+   "canh": "F",
+   "chuong": 4,
+   "text": "Theo Luật Hôn nhân và gia đình 2014, bán nhà đất chung cần văn bản thỏa thuận của cả hai vợ chồng.",
+   "tts": "Theo Luật Hôn nhân và gia đình hai nghìn không trăm mười bốn, bán nhà đất chung cần văn bản thỏa thuận của cả hai vợ chồng.",
+   "fact_refs": [
+    "f-vc"
+   ]
+  },
+  {
+   "id": "s23",
+   "canh": "F",
+   "chuong": 4,
+   "text": "Thiếu một chữ ký, giao dịch có thể bị yêu cầu tuyên vô hiệu.",
+   "tts": "Thiếu một chữ ký, giao dịch có thể bị yêu cầu tuyên vô hiệu.",
+   "fact_refs": [
+    "f-vc"
+   ]
+  },
+  {
+   "id": "s24",
+   "canh": "F",
+   "chuong": 4,
+   "text": "Vì thế, chỗ thứ ba là chỉ gặp và ký với một người đứng tên.",
+   "tts": "Vì thế, chỗ thứ ba là chỉ gặp và ký với một người đứng tên.",
+   "fact_refs": []
+  },
+  {
+   "id": "s25",
+   "canh": "H",
+   "chuong": 5,
+   "text": "Vậy sao không giao hết cho văn phòng công chứng là xong?",
+   "tts": "Vậy sao không giao hết cho văn phòng công chứng là xong?",
+   "fact_refs": []
+  },
+  {
+   "id": "s26",
+   "canh": "H",
+   "chuong": 5,
+   "text": "Nhưng nhìn từ phía ngược lại, công chứng là lớp bảo vệ cuối, không phải lớp duy nhất.",
+   "tts": "Nhưng nhìn từ phía ngược lại, công chứng là lớp bảo vệ cuối, không phải lớp duy nhất.",
+   "fact_refs": []
+  },
+  {
+   "id": "s27",
+   "canh": "H",
+   "chuong": 5,
+   "text": "Công chứng viên kiểm tra giấy tờ, người ký và nội dung hợp đồng tại thời điểm ký.",
+   "tts": "Công chứng viên kiểm tra giấy tờ, người ký và nội dung hợp đồng tại thời điểm ký.",
+   "fact_refs": []
+  },
+  {
+   "id": "s28",
+   "canh": "H",
+   "chuong": 5,
+   "text": "Còn hiện trạng căn nhà, ai đang ở trong đó, chỉ người mua tự đến xem mới biết.",
+   "tts": "Còn hiện trạng căn nhà, ai đang ở trong đó, chỉ người mua tự đến xem mới biết.",
+   "fact_refs": []
+  },
+  {
+   "id": "s29",
+   "canh": "I",
+   "chuong": 5,
+   "text": "Và chỗ thứ tư là chuyển hết tiền trước khi ra công chứng.",
+   "tts": "Và chỗ thứ tư là chuyển hết tiền trước khi ra công chứng.",
+   "fact_refs": []
+  },
+  {
+   "id": "s30",
+   "canh": "I",
+   "chuong": 6,
+   "text": "Thứ tự an toàn vì thế gồm bốn bước.",
+   "tts": "Thứ tự an toàn vì thế gồm bốn bước.",
+   "fact_refs": [],
+   "liet_ke": true
+  },
+  {
+   "id": "s31",
+   "canh": "I",
+   "chuong": 6,
+   "text": "Một, tra sổ gốc tại văn phòng đăng ký đất đai.",
+   "tts": "Một, tra sổ gốc tại văn phòng đăng ký đất đai.",
+   "fact_refs": [],
+   "liet_ke": true
+  },
+  {
+   "id": "s32",
+   "canh": "I",
+   "chuong": 6,
+   "text": "Hai, giấy cọc ghi rõ điều khoản phạt cọc.",
+   "tts": "Hai, giấy cọc ghi rõ điều khoản phạt cọc.",
+   "fact_refs": [],
+   "liet_ke": true
+  },
+  {
+   "id": "s33",
+   "canh": "I",
+   "chuong": 6,
+   "text": "Ba, đủ chữ ký của mọi người đồng sở hữu.",
+   "tts": "Ba, đủ chữ ký của mọi người đồng sở hữu.",
+   "fact_refs": [],
+   "liet_ke": true
+  },
+  {
+   "id": "s34",
+   "canh": "I",
+   "chuong": 6,
+   "text": "Bốn, ký công chứng, thanh toán bằng chuyển khoản đúng tên người bán.",
+   "tts": "Bốn, ký công chứng, thanh toán bằng chuyển khoản đúng tên người bán.",
+   "fact_refs": [],
+   "liet_ke": true
+  },
+  {
+   "id": "s35",
+   "canh": "J",
+   "chuong": 7,
+   "text": "Chậm vài ngày để kiểm tra vẫn rẻ hơn nhiều năm theo kiện.",
+   "tts": "Chậm vài ngày để kiểm tra vẫn rẻ hơn nhiều năm theo kiện.",
+   "fact_refs": []
+  },
+  {
+   "id": "s36",
+   "canh": "J",
+   "chuong": 7,
+   "text": "Bạn đã từng bị giục cọc gấp bao giờ chưa?",
+   "tts": "Bạn đã từng bị giục cọc gấp bao giờ chưa?",
+   "fact_refs": []
+  },
+  {
+   "id": "s37",
+   "canh": "K",
+   "chuong": 7,
+   "text": "Bình luận chữ CỌC để nhận bảng kiểm bốn bước này.",
+   "tts": "Bình luận chữ cọc để nhận bảng kiểm bốn bước này.",
+   "fact_refs": []
+  },
+  {
+   "id": "s38",
+   "canh": "K",
+   "chuong": 7,
+   "text": "Đây là thông tin tham khảo, không phải khuyến nghị đầu tư hay tư vấn pháp lý.",
+   "tts": "Đây là thông tin tham khảo, không phải khuyến nghị đầu tư hay tư vấn pháp lý.",
+   "fact_refs": []
+  }
+ ],
+ "_canh": "Mỗi cảnh là một khung hình trên bảng vẽ; camera trôi giữa các cảnh theo thứ tự A B C D F H I J K."
+}

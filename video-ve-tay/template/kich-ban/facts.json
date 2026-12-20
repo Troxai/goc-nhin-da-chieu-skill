@@ -1,0 +1,85 @@
+{
+ "_ghi_chu": "Phiếu nguồn cho kịch bản. Kiểm ngày 16/12/2026. Câu về công chứng chỉ khuyên làm, không khẳng định bắt buộc, vì luật đang sửa.",
+ "facts": [
+  {
+   "id": "f-coc",
+   "value": "trả lại tài sản đặt cọc và một khoản tiền tương đương, trừ thỏa thuận khác",
+   "unit": "quy định",
+   "period": "BLDS 2015, hiệu lực 01/01/2017",
+   "goc": "Bộ luật Dân sự 2015 (91/2015/QH13), Điều 328 khoản 2",
+   "sources": [
+    {
+     "url": "https://tapchitoaan.vn/bai-viet/nghien-cuu/mot-so-vuong-mac-trong-quy-dinh-dat-coc-o-bo-luat-dan-su-20155860.html",
+     "label": "Tạp chí Tòa án"
+    },
+    {
+     "url": "https://accgroup.vn/dieu-328-bo-luat-dan-su-2015",
+     "label": "ACC Group, nguyên văn Điều 328"
+    }
+   ],
+   "derived": {
+    "text": "cọc 100 triệu → bên nhận cọc bội ước trả 200 triệu",
+    "label": "tính từ khoản 2 Điều 328, ví dụ minh họa"
+   }
+  },
+  {
+   "id": "f-tsc",
+   "value": "tài sản có trong thời kỳ hôn nhân là tài sản chung, trừ tài sản riêng",
+   "unit": "quy định",
+   "period": "Luật HN&GĐ 2014",
+   "goc": "Luật Hôn nhân và gia đình 2014 (52/2014/QH13), Điều 33",
+   "sources": [
+    {
+     "url": "https://thuviennhadat.vn/phap-ly-nha-dat/chong-co-duoc-tu-y-ban-dat-la-tai-san-chung-hay-khong-626272.html",
+     "label": "Thư viện nhà đất"
+    },
+    {
+     "url": "https://www.moj.gov.vn/vbpq/Lists/Vn bn php lut/Attachments/29058/VanBanGoc_52.2014.QH13.pdf",
+     "label": "Bộ Tư pháp, văn bản gốc",
+     "goc": true
+    }
+   ]
+  },
+  {
+   "id": "f-vc",
+   "value": "định đoạt bất động sản chung phải có thỏa thuận bằng văn bản của vợ chồng; vi phạm thì bên kia có quyền yêu cầu Tòa tuyên vô hiệu",
+   "unit": "quy định",
+   "period": "Luật HN&GĐ 2014; Nghị định 126/2014/NĐ-CP",
+   "goc": "Luật HN&GĐ 2014 Điều 35 khoản 2; Nghị định 126/2014/NĐ-CP Điều 13 khoản 2",
+   "sources": [
+    {
+     "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/chuyen-nhuong-bat-dong-san-sau-khi-ly-hon-292918.html",
+     "label": "Thư Viện Pháp Luật"
+    },
+    {
+     "url": "https://luatminhkhue.vn/nhung-giao-dich-dan-su-phai-co-su-dong-y-cua-ca-hai-vo-chong.aspx",
+     "label": "Luật Minh Khuê"
+    },
+    {
+     "url": "https://hethongphapluat.com/nghi-dinh-126-2014-nd-cp-huong-dan-thi-hanh-luat-hon-nhan-va-gia-dinh/khoan-2-dieu-13",
+     "label": "Hệ thống pháp luật, NĐ 126/2014 Điều 13"
+    }
+   ]
+  },
+  {
+   "id": "f-cong-chung",
+   "value": "hợp đồng chuyển nhượng QSDĐ phải công chứng hoặc chứng thực (Luật Đất đai 2024 Điều 27 khoản 3) — áp dụng đến hết 30/6/2027; luật sửa đổi 47/2026/QH16 (hiệu lực 01/7/2027 theo một nguồn) chưa xác nhận giữ hay bỏ",
+   "unit": "bối cảnh, KHÔNG đọc thành câu khẳng định",
+   "period": "12/2026",
+   "sources": [
+    {
+     "url": "https://luatvietnam.vn/tin-van-ban-moi/du-thao-luat-dat-dai-sua-doi-bo-cong-chung-bat-buoc-khi-chuyen-nhuong-quyen-su-dung-dat-de-xuat-186-110776-article.html",
+     "label": "LuatVietnam, dự thảo 2026"
+    },
+    {
+     "url": "https://tienphong.vn/chinh-phu-giu-quy-dinh-bat-buoc-cong-chung-giao-dich-dat-dai-post1877962.tpo",
+     "label": "Tiền Phong, Chính phủ giữ công chứng"
+    },
+    {
+     "url": "https://luatdatdai.com.vn/luat-dat-dai-sua-doi-2026/",
+     "label": "luatdatdai.com.vn, Luật 47/2026/QH16 (một nguồn)"
+    }
+   ]
+  }
+ ]
+}
