@@ -15,9 +15,9 @@ import {AbsoluteFill, Audio, Img, Sequence, interpolate, staticFile, useCurrentF
    ========================================================================= */
 
 export const FPS = 30;
-// Placeholder durations in seconds — replaced with exact timing.json after VieNeu-TTS.
+// Exact VieNeu-TTS 'Thanh Bình' durations + 0.25s breath (total audio 149.75s -> 152.25s + 1.8s outro = 154.05s).
 // Order: n1..n8, mk (Mặt khác), n9 (Câu hỏi kết + CTA 08:00 & 19:00)
-export const LINES = [11.5, 11.0, 10.5, 12.0, 11.0, 14.0, 10.5, 12.0, 18.0, 11.5];
+export const LINES = [15.5, 14.99, 13.35, 15.45, 13.18, 18.18, 12.73, 15.3, 21.88, 11.69];
 export const VOICE = ['n1', 'n2', 'n3', 'n4', 'n5', 'n6', 'n7', 'n8', 'mk', 'n9'];
 const EP = 'episodes/2026-12-20-ty-gia-usd-25725';
 const NL = LINES.length;
@@ -1031,7 +1031,7 @@ export const TyGiaUsd25725Board: React.FC = () => {
         <Logo size={1} />
       </div>
       <Outro />
-      <Audio src={staticFile('board-music.m4a')} volume={0.18} />
+      <Audio src={staticFile('board-music.m4a')} volume={0.18} loop />
       {VOICE.map((v, i) => (
         <Sequence key={v} from={T(i)}>
           <Audio src={staticFile(`${EP}/voice/${v}.wav`)} />
