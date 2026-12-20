@@ -1,0 +1,21 @@
+[
+  {
+    "id": "c03",
+    "queries": [
+      "vintage analog calculator desk buttons closeup",
+      "antique brass padlock steel isolated"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c07",
+    "queries": [
+      "red steel shipping container cargo",
+      "cargo ship aerial sea freight"
+    ],
+    "orientation": "landscape",
+    "pick": 0,
+    "skip_rembg": true
+  }
+]
