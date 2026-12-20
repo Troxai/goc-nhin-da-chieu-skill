@@ -455,7 +455,7 @@ const Material: React.FC = () => (
       </React.Fragment>
     ))}
     {/* Tape pinned on 2 stations only: c03 (station 2) & c06 (station 5) */}
-    <Tape x={P[2].x - 210} y={P[2].y - 310} r={-8} w={155} />
+    <Tape x={P[2].x - 210} y={P[2].y - 108} r={-8} w={155} />
     <Tape x={P[5].x + 225} y={P[5].y - 295} r={6} w={155} />
   </>
 );
@@ -738,16 +738,24 @@ const World: React.FC = () => {
       <El x={p[6].x} y={p[6].y - 530} at={T(6, 0.15)} kind="left">
         <Txt s={48} w={900} c={C.green}>BỘ ĐỆM NGOẠI TỆ DÀY</Txt>
       </El>
-      <El x={p[6].x - 155} y={p[6].y + 10} at={T(6, 0.05)} kind="fade">
-        {/* Object cutout SEPIA + rising teal/green fill */}
-        <Cut
-          src={`${EP}/img/_cutout/c07.png`}
-          w={470}
-          h={650}
-          tone={SEPIA}
-          fill={ramp(f, Sf(6, 0.28), 36)}
-          fillColor={C.green}
-        />
+      <El x={p[6].x - 165} y={p[6].y + 15} at={T(6, 0.05)} kind="fade">
+        {/* Object photo SEPIA + rising green fill inside clean editorial frame */}
+        <div
+          style={{
+            border: '3px solid rgba(239,226,196,.28)',
+            borderRadius: 10,
+            overflow: 'hidden',
+            boxShadow: '0 18px 34px rgba(0,0,0,.55)',
+          }}>
+          <Cut
+            src={`${EP}/img/_cutout/c07.png`}
+            w={460}
+            h={308}
+            tone={SEPIA}
+            fill={ramp(f, Sf(6, 0.28), 36)}
+            fillColor={C.green}
+          />
+        </div>
       </El>
       <El x={p[6].x + 195} y={p[6].y - 190} at={Sf(6, 0.26)} kind="pop">
         <div style={{textAlign: 'left', width: 420}}>
