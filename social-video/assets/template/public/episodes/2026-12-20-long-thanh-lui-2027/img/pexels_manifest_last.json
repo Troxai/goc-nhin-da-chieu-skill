@@ -1,0 +1,42 @@
+[
+  {
+    "id": "c02",
+    "pexels_id": 18812420,
+    "query": "yellow excavator construction machine isolated",
+    "url": "https://www.pexels.com/photo/yellow-bulldozer-over-soil-18812420/",
+    "photographer": "mehmetakifarts",
+    "alt": "A yellow excavator at a rural construction site, ready for operation.",
+    "width": 5643,
+    "height": 3762
+  },
+  {
+    "id": "c05",
+    "pexels_id": 13178602,
+    "query": "aerial highway interchange roundabout expressway",
+    "url": "https://www.pexels.com/photo/drone-shot-of-vehicles-on-roads-13178602/",
+    "photographer": "Lio Voo",
+    "alt": "Top-down aerial view showcasing highways and roundabouts intertwined with greenery.",
+    "width": 4000,
+    "height": 3000
+  },
+  {
+    "id": "c06",
+    "pexels_id": 6077961,
+    "query": "brass scales of justice balance isolated",
+    "url": "https://www.pexels.com/photo/brass-colored-balance-scale-on-a-lawyer-s-table-6077961/",
+    "photographer": "KATRIN  BOLOVTSOVA",
+    "alt": "A professional lawyer working at his desk with scales of justice symbolizing fairness and law competence.",
+    "width": 3648,
+    "height": 5472
+  },
+  {
+    "id": "c07",
+    "pexels_id": 7820732,
+    "query": "businesswoman walking with suitcase airport",
+    "url": "https://www.pexels.com/photo/a-woman-in-yellow-coat-holding-a-yellow-suitcase-7820732/",
+    "photographer": "Mikhail Nilov",
+    "alt": "Stylish woman in a yellow coat with suitcase wearing a face mask indoors, checking the time.",
+    "width": 4000,
+    "height": 6000
+  }
+]
