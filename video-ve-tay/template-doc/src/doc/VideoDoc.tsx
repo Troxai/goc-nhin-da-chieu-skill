@@ -14,27 +14,20 @@ import { DocVideo, Heading } from './types';
 const ease = Easing.bezier(0.22, 1, 0.36, 1);
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 
-/** Vertical 9:16 short: hook and headings on top, the whiteboard in a square card, subtitles and channel below. */
+const FULL_BOX: Box = { x: 0, y: 0, w: FRAME.w, h: FRAME.h, r: 0 };
+/** Shift camera center slightly upward so main drawing stays above TikTok/Reels bottom UI safe zone. */
+const SAFE_Y_OFFSET = 80;
+
+/** Full-screen 9:16 whiteboard (Web5Ngay style): clean paper, real hand drawing, no subtitles or extra UI chrome. */
 export const VideoDoc: React.FC<{ id: string }> = ({ id }) => {
   const v = VIDEOS[id];
   const plan = planOf(v);
   const frame = useCurrentFrame();
-  const chunks = useMemo(() => allChunks(v), [v]);
-  const intro = interpolate(frame, [0, 8], [0, 1], { ...clamp, easing: ease });
   return (
-    <AbsoluteFill style={{ backgroundColor: C.bg0, overflow: 'hidden', fontFamily: SANS }}>
+    <AbsoluteFill style={{ backgroundColor: '#EFE8DB', overflow: 'hidden', fontFamily: SANS }}>
       <Audio src={staticFile(`${id}/mix.wav`)} />
-      <Backdrop />
-      <TopBadge v={v} />
-      <Headings v={v} plan={plan} frame={frame} />
-      <div style={{ position: 'absolute', left: 0, top: 0, width: FRAME.w, height: FRAME.h, scale: String(0.97 + 0.03 * intro), opacity: 0.4 + 0.6 * intro }}>
-        <BoardCard v={v} plan={plan} frame={frame} />
-        <PenHand plan={plan} frame={frame} />
-      </div>
-      <Progress v={v} plan={plan} frame={frame} />
-      <Subtitle chunks={chunks} frame={frame} />
-      <ChannelStrip frame={frame} endAt={plan.outAt} />
-      <Sources text={v.script.nguon} />
+      <BoardCard v={v} plan={plan} frame={frame} box={FULL_BOX} fullScreen yOffset={SAFE_Y_OFFSET} />
+      <PenHand plan={plan} frame={frame} box={FULL_BOX} yOffset={SAFE_Y_OFFSET} />
     </AbsoluteFill>
   );
 };
@@ -231,9 +224,17 @@ const HeadingView: React.FC<{ h: Heading; op: number; dy: number }> = ({ h, op, 
   );
 };
 
-/** The whiteboard seen through the square card. */
+/** The whiteboard seen through the card (or full-screen when fullScreen=true). */
 type Box = { x: number; y: number; w: number; h: number; r: number };
-const BoardCard: React.FC<{ v: DocVideo; plan: Plan; frame: number; look?: { x: number; y: number; z: number }; box?: Box }> = ({ v, plan, frame, look, box = CARD }) => {
+const BoardCard: React.FC<{
+  v: DocVideo;
+  plan: Plan;
+  frame: number;
+  look?: { x: number; y: number; z: number };
+  box?: Box;
+  fullScreen?: boolean;
+  yOffset?: number;
+}> = ({ v, plan, frame, look, box = CARD, fullScreen = false, yOffset = 0 }) => {
   const cam = look ?? cameraAt(plan.cam, frame);
   const P = v.board.paper;
   const world = { w: P.x + P.w, h: P.y + P.h };
@@ -245,10 +246,10 @@ const BoardCard: React.FC<{ v: DocVideo; plan: Plan; frame: number; look?: { x: 
         top: box.y,
         width: box.w,
         height: box.h,
-        borderRadius: box.r,
+        borderRadius: fullScreen ? 0 : box.r,
         overflow: 'hidden',
         background: '#EFE8DB',
-        boxShadow: '0 34px 70px rgba(0,0,0,0.5), 0 0 0 3px rgba(255,246,229,0.55)',
+        boxShadow: fullScreen ? 'none' : '0 34px 70px rgba(0,0,0,0.5), 0 0 0 3px rgba(255,246,229,0.55)',
         isolation: 'isolate',
       }}
     >
@@ -260,7 +261,7 @@ const BoardCard: React.FC<{ v: DocVideo; plan: Plan; frame: number; look?: { x: 
           width: world.w,
           height: world.h,
           transformOrigin: '0 0',
-          translate: `${box.w / 2 - cam.x * cam.z}px ${box.h / 2 - cam.y * cam.z}px`,
+          translate: `${box.w / 2 - cam.x * cam.z}px ${box.h / 2 - yOffset - cam.y * cam.z}px`,
           scale: String(cam.z),
         }}
       >
@@ -269,8 +270,10 @@ const BoardCard: React.FC<{ v: DocVideo; plan: Plan; frame: number; look?: { x: 
           <Board order={plan.order} fx={plan.fx} frame={frame} width={world.w} height={world.h} />
         </div>
       </div>
-      <AbsoluteFill style={{ background: 'radial-gradient(ellipse 80% 80% at 50% 48%, rgba(0,0,0,0) 62%, rgba(70,48,25,0.15) 100%)' }} />
-      <div style={{ position: 'absolute', left: 0, right: 0, top: 0, height: 9, background: `linear-gradient(90deg, #E9852B, ${C.gold}, ${C.gold2})` }} />
+      <AbsoluteFill style={{ background: 'radial-gradient(ellipse 80% 80% at 50% 48%, rgba(0,0,0,0) 62%, rgba(70,48,25,0.12) 100%)' }} />
+      {fullScreen ? null : (
+        <div style={{ position: 'absolute', left: 0, right: 0, top: 0, height: 9, background: `linear-gradient(90deg, #E9852B, ${C.gold}, ${C.gold2})` }} />
+      )}
     </div>
   );
 };
@@ -409,15 +412,15 @@ const Sources: React.FC<{ text: string }> = ({ text }) => (
 
 /** The pen hand (see HAND_DOC): a pen low in the card shows the hand cut by the card's edge, a pen high in the card a
  * hand and short forearm that fades out. The fade and the shadow are baked into the image, so no CSS filter or mask. */
-const PenHand: React.FC<{ plan: Plan; frame: number }> = ({ plan, frame }) => {
-  const pen = handAt(plan.pens, plan.cam, frame, CARD.w, CARD.h);
+const PenHand: React.FC<{ plan: Plan; frame: number; box?: Box; yOffset?: number }> = ({ plan, frame, box = CARD, yOffset = 0 }) => {
+  const pen = handAt(plan.pens, plan.cam, frame, box.w, box.h);
   if (!pen) return null;
   const s = HAND_SCALE / HAND_DOC.k;
   return (
-    <div style={{ position: 'absolute', left: CARD.x, top: CARD.y, width: CARD.w, height: CARD.h, borderRadius: CARD.r, overflow: 'hidden' }}>
+    <div style={{ position: 'absolute', left: box.x, top: box.y, width: box.w, height: box.h, borderRadius: box.r, overflow: 'hidden' }}>
       <Img
         src={staticFile(HAND_DOC.src)}
-        style={{ position: 'absolute', left: pen[0] - HAND_DOC.tipX * s, top: pen[1] - HAND_DOC.tipY * s, width: HAND_DOC.w * s, height: HAND_DOC.h * s }}
+        style={{ position: 'absolute', left: pen[0] - HAND_DOC.tipX * s, top: pen[1] - yOffset - HAND_DOC.tipY * s, width: HAND_DOC.w * s, height: HAND_DOC.h * s }}
       />
     </div>
   );
