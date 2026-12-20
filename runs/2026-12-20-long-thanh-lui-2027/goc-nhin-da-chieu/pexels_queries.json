@@ -1,0 +1,82 @@
+[
+  {
+    "id": "c01",
+    "queries": [
+      "modern international airport terminal building glass roof architecture",
+      "futuristic airport terminal architecture exterior",
+      "airport terminal glass canopy structure"
+    ],
+    "orientation": "landscape",
+    "pick": 0
+  },
+  {
+    "id": "c02",
+    "queries": [
+      "construction tower crane concrete building site",
+      "tower crane skyscraper construction vertical",
+      "building crane construction site steel"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c03",
+    "queries": [
+      "commercial passenger airplane jet flying isolated sky",
+      "white commercial airliner jet takeoff",
+      "passenger airplane flying front angle"
+    ],
+    "orientation": "landscape",
+    "pick": 0
+  },
+  {
+    "id": "c04",
+    "queries": [
+      "silver metal stopwatch timer isolated",
+      "analog stopwatch clock close up studio",
+      "chronograph stopwatch timer minimal"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c05",
+    "queries": [
+      "highway overpass interchange aerial view",
+      "elevated expressway junction top view",
+      "curved highway bridge interchange architecture"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c06",
+    "queries": [
+      "vintage brass balance scale isolated",
+      "antique weighing scale studio background",
+      "gold balance scale justice minimal"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c07",
+    "queries": [
+      "asian woman traveler rolling suitcase full body studio",
+      "asian traveler luggage airport walking vertical",
+      "young asian woman travel suitcase standing"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c08",
+    "queries": [
+      "cargo freighter airplane tarmac airport",
+      "cargo plane loading shipping airport",
+      "air freight commercial jet runway"
+    ],
+    "orientation": "landscape",
+    "pick": 0
+  }
+]

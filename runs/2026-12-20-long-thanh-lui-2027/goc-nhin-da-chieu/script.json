@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-20",
+  "channel": "goc-nhin-da-chieu",
+  "slug": "2026-12-20-long-thanh-lui-2027",
+  "style": "infinite-board",
+  "structure": "timeline",
+  "lines": [
+    {
+      "id": "n1",
+      "chapter": "hook",
+      "station": 0,
+      "text_display": "Chỉ còn vài ngày nữa đến lịch mở cửa dự kiến 24/12/2026, siêu sân bay Long Thành vừa được đề xuất lùi sang tháng 10/2027 — chậm thêm gần 10 tháng.",
+      "text_tts": "Chỉ còn vài ngày nữa đến lịch mở cửa dự kiến hai mươi tư tháng mười hai năm hai nghìn không trăm hai mươi sáu, siêu sân bay Long Thành vừa được đề xuất lùi sang tháng mười năm hai nghìn không trăm hai mươi bảy, chậm thêm gần mười tháng.",
+      "visual": "Cutout c01 nhà ga sân bay quốc tế (SEPIA, fill dâng % màu cam) + số lớn 10/2027 + badge +10 THÁNG"
+    },
+    {
+      "id": "n2",
+      "chapter": "tp3_progress",
+      "station": 1,
+      "text_display": "Long Thành rộng khoảng 5.000 ha, tổng vốn gần 16 tỷ USD cho 3 giai đoạn. Ở dự án thành phần 3 hơn 99.000 tỷ đồng, vẫn còn 7 trên 16 gói thầu chưa xong toàn bộ năm nay — nhà ga cuối 2026 mới đạt 60% công suất thiết kế, tức 15 triệu khách mỗi năm.",
+      "text_tts": "Long Thành rộng khoảng năm nghìn héc ta, tổng vốn gần mười sáu tỷ đô la cho ba giai đoạn. Ở dự án thành phần ba hơn chín mươi chín nghìn tỷ đồng, vẫn còn bảy trên mười sáu gói thầu chưa xong toàn bộ năm nay. Nhà ga cuối năm hai nghìn không trăm hai mươi sáu mới đạt sáu mươi phần trăm công suất thiết kế, tức mười lăm triệu khách mỗi năm.",
+      "visual": "Cutout c02 cẩu tháp công trường (SEPIA, Tape góc) + thanh 16 gói thầu (4 xong, 5 xong 2026, 7 sang 2027) + 60% công suất (15/25 triệu khách)"
+    },
+    {
+      "id": "n3",
+      "chapter": "airlines",
+      "station": 2,
+      "text_display": "Đáng chú ý, không chỉ chủ đầu tư đề xuất lùi lịch. Cả 3 hãng nội địa gồm Vietnam Airlines, Vietjet, Vietravel Airlines cùng 34 hãng quốc tế đều kiến nghị dời sang sau năm 2026 — trong đó 24 hãng chọn mùa đông 2027 trở đi, 10 hãng chờ sang năm 2028.",
+      "text_tts": "Đáng chú ý, không chỉ chủ đầu tư đề xuất lùi lịch. Cả ba hãng nội địa gồm Việt Nam E lai, Việt dét, Việt ra vồ E lai cùng ba mươi tư hãng quốc tế đều kiến nghị dời sang sau năm hai nghìn không trăm hai mươi sáu. Trong đó hai mươi tư hãng chọn mùa đông hai nghìn không trăm hai mươi bảy trở đi, mười hãng chờ sang năm hai nghìn không trăm hai mươi tám.",
+      "visual": "Cutout c03 máy bay thương mại (SEPIA) + con số 37 HÃNG BAY + chia thanh 3 nội địa / 24 mùa đông 2027 / 10 sang 2028"
+    },
+    {
+      "id": "n4",
+      "chapter": "orat",
+      "station": 3,
+      "text_display": "Tại sao gần 40 hãng bay cùng thận trọng? Theo thông lệ quốc tế, chạy thử và chuyển giao vận hành cần 6 đến 12 tháng — riêng vận tải hàng hóa khoảng 12 tháng. Nếu mở ngay tháng 12, thử nghiệm 55 kịch bản chỉ gọn trong 3 tháng và chưa có chuyến bay thực tế.",
+      "text_tts": "Tại sao gần bốn mươi hãng bay cùng thận trọng? Theo thông lệ quốc tế, chạy thử và chuyển giao vận hành cần sáu đến mười hai tháng, riêng vận tải hàng hóa khoảng mười hai tháng. Nếu mở ngay tháng mười hai, thử nghiệm năm mươi lăm kịch bản chỉ gọn trong ba tháng và chưa có chuyến bay thực tế.",
+      "visual": "Cutout c04 đồng hồ bấm giờ (SEPIA) + so sánh thanh ngang: Thực tế 3 tháng vs Thông lệ 6-12 tháng + tag 55 KỊCH BẢN"
+    },
+    {
+      "id": "n5",
+      "chapter": "connectivity",
+      "station": 4,
+      "text_display": "Nút thắt tiếp theo nằm ngoài hàng rào sân bay. Long Thành cách trung tâm TP.HCM khoảng 40 đến 50 km, hiện phụ thuộc hoàn toàn vào đường bộ. Các tuyến cao tốc và nút giao An Phú dự kiến đến đầu quý 2 năm 2027 mới cơ bản hoàn thành.",
+      "text_tts": "Nút thắt tiếp theo nằm ngoài hàng rào sân bay. Long Thành cách trung tâm thành phố Hồ Chí Minh khoảng bốn mươi đến năm mươi ki lô mét, hiện phụ thuộc hoàn toàn vào đường bộ. Các tuyến cao tốc và nút giao An Phú dự kiến đến đầu quý hai năm hai nghìn không trăm hai mươi bảy mới cơ bản hoàn thành.",
+      "visual": "Cutout c05 nút giao cao tốc trên cao (SEPIA, fill dâng % màu xanh lá) + số lớn 40-50 KM + mốc Q2/2027"
+    },
+    {
+      "id": "n6",
+      "chapter": "split_role",
+      "station": 5,
+      "text_display": "Về dài hạn, quy hoạch đã chia vai rõ cho hai sân bay. Long Thành đảm nhận 80% chuyến bay quốc tế từ 1.000 km trở lên và 10% nội địa. Tân Sơn Nhất giữ 90% nội địa cùng 20% quốc tế ngắn — và tỷ lệ này sẽ được xem lại sau 5 năm.",
+      "text_tts": "Về dài hạn, quy hoạch đã chia vai rõ cho hai sân bay. Long Thành đảm nhận tám mươi phần trăm chuyến bay quốc tế từ một nghìn ki lô mét trở lên và mười phần trăm nội địa. Tân Sơn Nhất giữ chín mươi phần trăm nội địa cùng hai mươi phần trăm quốc tế ngắn, và tỷ lệ này sẽ được xem lại sau năm năm.",
+      "visual": "Cutout c06 cán cân đồng (SEPIA, Tape góc) + biểu đồ phân vai 80/20 Quốc tế & 10/90 Nội địa + tag XEM LẠI SAU 5 NĂM"
+    },
+    {
+      "id": "n7",
+      "chapter": "passengers",
+      "station": 6,
+      "text_display": "Với hành khách, lùi ngày mở cửa giúp tránh cảnh vừa khai thác vừa thi công dang dở, nhất là nhà để xe và băng chuyền hành lý đến tháng 6/2027 mới chạy thử xong. Đổi lại, nhiều người vẫn băn khoăn thời gian và chi phí di chuyển 40 đến 50 km khi chưa có đường sắt.",
+      "text_tts": "Với hành khách, lùi ngày mở cửa giúp tránh cảnh vừa khai thác vừa thi công dang dở, nhất là nhà để xe và băng chuyền hành lý đến tháng sáu năm hai nghìn không trăm hai mươi bảy mới chạy thử xong. Đổi lại, nhiều người vẫn băn khoăn thời gian và chi phí di chuyển bốn mươi đến năm mươi ki lô mét khi chưa có đường sắt.",
+      "visual": "Cutout c07 hành khách kéo vali (BW, không tô màu dâng) + thẻ 06/2027 hoàn tất chạy thử + câu hỏi 40-50 KM?"
+    },
+    {
+      "id": "n8",
+      "chapter": "ecosystem",
+      "station": 7,
+      "text_display": "Ở phía vận tải và dịch vụ, giai đoạn 1 thiết kế cho 25 triệu khách và 1,2 triệu tấn hàng hóa mỗi năm. Bộ Xây dựng nhấn mạnh thêm thời gian đến cuối 2027 sẽ giúp hoàn thiện hệ sinh thái đi kèm như khách sạn quá cảnh từ 4 sao và dịch vụ y tế chất lượng cao.",
+      "text_tts": "Ở phía vận tải và dịch vụ, giai đoạn một thiết kế cho hai mươi lăm triệu khách và một phẩy hai triệu tấn hàng hóa mỗi năm. Bộ Xây dựng nhấn mạnh thêm thời gian đến cuối hai nghìn không trăm hai mươi bảy sẽ giúp hoàn thiện hệ sinh thái đi kèm như khách sạn quá cảnh từ bốn sao và dịch vụ y tế chất lượng cao.",
+      "visual": "Cutout c08 máy bay hàng hóa cargo (SEPIA) + số lớn 25 TRIỆU KHÁCH & 1,2 TRIỆU TẤN HÀNG + thẻ khách sạn 4 sao & y tế"
+    },
+    {
+      "id": "mk",
+      "chapter": "mat_khac",
+      "station": 8,
+      "text_display": "Mặt khác, chậm gần 10 tháng đồng nghĩa Tân Sơn Nhất phải tiếp tục gánh tải — theo báo cáo TCBS, sân bay này đã chạy khoảng 92% công suất. Thêm vào đó, Bộ Xây dựng lưu ý phương án ACV chưa rõ mốc chuyển dịch và tỷ lệ phân bổ chuyến bay quốc tế. Ngoài ra, phí khách quốc tế 25 USD mỗi lượt chưa thuế, cao hơn Tân Sơn Nhất 5 USD, cũng là bài toán cạnh tranh chi phí.",
+      "text_tts": "Mặt khác, chậm gần mười tháng đồng nghĩa Tân Sơn Nhất phải tiếp tục gánh tải. Theo báo cáo Tê xê bê ét, sân bay này đã chạy khoảng chín mươi hai phần trăm công suất. Thêm vào đó, Bộ Xây dựng lưu ý phương án A xê vê chưa rõ mốc chuyển dịch và tỷ lệ phân bổ chuyến bay quốc tế. Ngoài ra, phí khách quốc tế hai mươi lăm đô la mỗi lượt chưa thuế, cao hơn Tân Sơn Nhất năm đô la, cũng là bài toán cạnh tranh chi phí.",
+      "visual": "Nền đỏ đô #2e0f0f + chữ dọc MẶT KHÁC + 3 thẻ rủi ro: TSN 92% công suất, Chưa rõ mốc chuyển quốc tế, Phí 25 USD (+5 USD so TSN)"
+    },
+    {
+      "id": "n9",
+      "chapter": "closing",
+      "station": 9,
+      "text_display": "Theo bạn, lùi sân bay Long Thành sang tháng 10/2027 là bước đi thận trọng cần thiết hay làm tăng thêm áp lực cho Tân Sơn Nhất? Bình luận bên dưới và theo dõi Góc Nhìn Đa Chiều lúc 8 giờ và 19 giờ mỗi ngày nhé.",
+      "text_tts": "Theo bạn, lùi sân bay Long Thành sang tháng mười năm hai nghìn không trăm hai mươi bảy là bước đi thận trọng cần thiết hay làm tăng thêm áp lực cho Tân Sơn Nhất? Bình luận bên dưới và theo dõi Góc Nhìn Đa Chiều lúc tám giờ và mười chín giờ mỗi ngày nhé.",
+      "visual": "Câu hỏi kết khoanh từ khóa + thẻ tóm tắt 3 dòng + badge 08:00 & 19:00 + outro logo chính thức"
+    }
+  ]
+}

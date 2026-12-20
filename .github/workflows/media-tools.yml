@@ -14,10 +14,10 @@ on:
           - tts
           - whisper
       target_path:
-        description: "Thư mục ảnh (chroma/rembg), file script.json (tts), hoặc thư mục voice/ (whisper)"
+        description: "Thư mục ảnh (chroma/rembg), file script.json (tts), thư mục voice/ (whisper), hoặc run_id (fetch_mp4:)"
         required: true
       out_dir:
-        description: "Thư mục đầu ra (cho tts)"
+        description: "Thư mục đầu ra (hoặc pexels:<queries.json> | thumbs:<out_dir>|<title>|<badge>|<eyebrow> | fetch_mp4:<dest.mp4>)"
         required: false
         default: "out_media"
       commit_back:
@@ -30,6 +30,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      actions: read
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -42,8 +43,35 @@ jobs:
       - name: Install ffmpeg
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
 
+      - name: Fetch and compress rendered MP4
+        if: ${{ startsWith(github.event.inputs.out_dir, 'fetch_mp4:') }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_ID: ${{ github.event.inputs.target_path }}
+          OUT_PATH: ${{ github.event.inputs.out_dir }}
+        run: |
+          DEST="${OUT_PATH#fetch_mp4:}"
+          mkdir -p /tmp/art "$(dirname "$DEST")"
+          gh run download "$RUN_ID" -D /tmp/art
+          MP4=$(find /tmp/art -name "*.mp4" | head -1)
+          ls -lh "$MP4"
+          ffmpeg -y -i "$MP4" -c:v libx264 -preset fast -crf 23 -movflags +faststart -c:a aac -b:a 128k "$DEST"
+          ls -lh "$DEST"
+
+      - name: Build editorial Vietnamese thumbnails
+        if: ${{ startsWith(github.event.inputs.out_dir, 'thumbs:') }}
+        env:
+          IN_DIR: ${{ github.event.inputs.target_path }}
+          OUT_OPT: ${{ github.event.inputs.out_dir }}
+        run: |
+          sudo apt-get install -y -qq fonts-noto-core || true
+          pip install -q pillow
+          SPEC="${OUT_OPT#thumbs:}"
+          IFS='§' read -r OUT_DIR TITLE_STR BADGE_STR EYEBROW_STR <<< "$SPEC"
+          python3 social-video/scripts/make_episode_thumbs.py "$IN_DIR/_cutout/c01.png" "$IN_DIR/c01_bg.jpg" "$OUT_DIR" "$TITLE_STR" "$BADGE_STR" "$EYEBROW_STR"
+
       - name: Run chroma_key cutout
-        if: ${{ github.event.inputs.task == 'chroma' }}
+        if: ${{ github.event.inputs.task == 'chroma' && !startsWith(github.event.inputs.out_dir, 'fetch_mp4:') && !startsWith(github.event.inputs.out_dir, 'thumbs:') }}
         env:
           IN_DIR: ${{ github.event.inputs.target_path }}
         run: |
@@ -56,27 +84,49 @@ jobs:
           done
 
       - name: Cache rembg models
-        if: ${{ github.event.inputs.task == 'rembg' }}
+        if: ${{ github.event.inputs.task == 'rembg' && !startsWith(github.event.inputs.out_dir, 'fetch_mp4:') && !startsWith(github.event.inputs.out_dir, 'thumbs:') }}
         uses: actions/cache@v4
         with:
           path: ~/.u2net
           key: rembg-u2net-v1
 
       - name: Run rembg cutout
-        if: ${{ github.event.inputs.task == 'rembg' }}
+        if: ${{ github.event.inputs.task == 'rembg' && !startsWith(github.event.inputs.out_dir, 'fetch_mp4:') && !startsWith(github.event.inputs.out_dir, 'thumbs:') }}
         env:
           IN_DIR: ${{ github.event.inputs.target_path }}
+          OUT_OPT: ${{ github.event.inputs.out_dir }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: |
-          pip install -q "rembg[cli]" pillow numpy
+          pip install -q "rembg[cli]" pillow numpy onnxruntime
           mkdir -p "$IN_DIR/_cutout"
-          for img in "$IN_DIR"/*.png "$IN_DIR"/*.jpg "$IN_DIR"/*.jpeg; do
+          SRC_DIR="$IN_DIR"
+          if [[ "$OUT_OPT" == pexels:* ]]; then
+            QFILE="${OUT_OPT#pexels:}"
+            SRC_DIR="/tmp/pexels_raw"
+            python3 social-video/scripts/fetch_pexels_cutouts.py "$QFILE" "$SRC_DIR"
+            cp "$SRC_DIR/pexels_manifest.json" "$IN_DIR/pexels_manifest.json"
+            if [ -f "$SRC_DIR/c01.jpg" ]; then
+              cp "$SRC_DIR/c01.jpg" "$IN_DIR/c01_bg.jpg"
+            fi
+          fi
+          for img in "$SRC_DIR"/*.png "$SRC_DIR"/*.jpg "$SRC_DIR"/*.jpeg; do
             [ -f "$img" ] || continue
             base="$(basename "${img%.*}")"
-            rembg i -m u2net "$img" "$IN_DIR/_cutout/${base}.png"
+            out="$IN_DIR/_cutout/${base}.png"
+            rembg i -m u2net "$img" "$out"
+            python3 -c "
+          from PIL import Image
+          im = Image.open('$out').convert('RGBA')
+          bb = im.getbbox()
+          if bb:
+              im = im.crop(bb)
+              im.save('$out')
+          print('$out', im.size)
+          "
           done
 
       - name: Run VieNeu-TTS API
-        if: ${{ github.event.inputs.task == 'tts' }}
+        if: ${{ github.event.inputs.task == 'tts' && !startsWith(github.event.inputs.out_dir, 'fetch_mp4:') && !startsWith(github.event.inputs.out_dir, 'thumbs:') }}
         env:
           VNTTS_API_KEY: ${{ secrets.VNTTS_API_KEY }}
           VNTTS_BASE_URL: ${{ secrets.VNTTS_BASE_URL }}
@@ -85,10 +135,17 @@ jobs:
           OUT_DIR: ${{ github.event.inputs.out_dir }}
         run: |
           pip install -q numpy edge-tts
-          python3 social-video/scripts/tts_batch.py "$SCRIPT_JSON" "$OUT_DIR" --voice "Thanh Bình"
+          mkdir -p "$OUT_DIR"
+          if ! python3 social-video/scripts/tts_batch.py "$SCRIPT_JSON" "$OUT_DIR" --voice "Thanh Bình" > "$OUT_DIR/tts_run.log" 2>&1; then
+            echo "=== First TTS attempt failed; retrying once ===" >> "$OUT_DIR/tts_run.log"
+            sleep 5
+            python3 social-video/scripts/tts_batch.py "$SCRIPT_JSON" "$OUT_DIR" --voice "Thanh Bình" >> "$OUT_DIR/tts_run.log" 2>&1 || true
+          fi
+          cat "$OUT_DIR/tts_run.log"
+          test -f "$OUT_DIR/timing.json"
 
       - name: Run faster-whisper word timestamps
-        if: ${{ github.event.inputs.task == 'whisper' }}
+        if: ${{ github.event.inputs.task == 'whisper' && !startsWith(github.event.inputs.out_dir, 'fetch_mp4:') && !startsWith(github.event.inputs.out_dir, 'thumbs:') }}
         env:
           VOICE_DIR: ${{ github.event.inputs.target_path }}
         run: |

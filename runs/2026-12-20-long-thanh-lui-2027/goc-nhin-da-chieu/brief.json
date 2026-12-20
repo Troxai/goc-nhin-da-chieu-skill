@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-20",
+  "channel": "goc-nhin-da-chieu",
+  "slug": "2026-12-20-long-thanh-lui-2027",
+  "topic": "ha tang",
+  "title": "Đề xuất lùi khai thác sân bay Long Thành sang tháng 10/2027: Chậm gần 10 tháng để tránh rủi ro?",
+  "angle": "Chỉ còn vài ngày đến mốc khai thác 24/12/2026, cả ACV, 3 hãng nội địa và 34 hãng quốc tế đều kiến nghị lùi sang tháng 10/2027 vì công trình, chạy thử ORAT và hạ tầng kết nối đường bộ chưa đồng bộ — đổi lại Tân Sơn Nhất phải tiếp tục gánh 92% công suất.",
+  "thesis": "Lùi ngày mở cửa sân bay Long Thành sang tháng 10/2027 không chỉ do thi công chậm, mà vì một siêu sân bay không thể vận hành an toàn khi nhà ga, hệ thống chạy thử, đường kết nối và 37 hãng bay chưa cùng sẵn sàng.",
+  "checked_at": "2026-12-20 07:15 GMT+7",
+  "sources": [
+    "https://vnexpress.net/de-xuat-khai-thac-san-bay-long-thanh-tu-thang-10-2027-5157750.html",
+    "https://www.vietnamplus.vn/lui-moc-khai-thac-san-bay-long-thanh-sang-2027-se-phu-hop-nhu-cau-hang-bay-post1155458.vnp",
+    "https://dantri.com.vn/kinh-doanh/san-bay-long-thanh-lui-ngay-khai-thac-cham-mot-nhip-de-tranh-rui-ro-20261219100613306.htm",
+    "https://dantri.com.vn/thoi-su/bo-xay-dung-neu-loi-ich-khi-lui-moc-khai-thac-san-bay-long-thanh-sang-2027-20261217150910851.htm",
+    "https://dantri.com.vn/thoi-su/7-goi-thau-san-bay-long-thanh-khong-the-xong-toan-bo-trong-nam-nay-20261211164912055.htm",
+    "https://tuoitre.vn/ly-do-de-xuat-lui-khai-thac-san-bay-long-thanh-den-thang-10-nam-sau-100261218200707846.htm",
+    "https://thanhnien.vn/chinh-thuc-bao-cao-chinh-phu-viec-lui-khai-thac-san-bay-long-thanh-gan-1-nam-185261218164124297.htm",
+    "https://nhandan.vn/hang-bay-deu-thong-nhat-lui-thoi-gian-khai-thac-san-bay-long-thanh-post1006951.html",
+    "https://vnexpress.net/khach-bay-quoc-te-tu-long-thanh-se-tra-phi-phuc-vu-25-usd-moi-nguoi-5126390.html",
+    "https://vov.vn/xa-hoi/gia-dich-vu-san-bay-long-thanh-khach-noi-dia-khoang-4-usd-khach-quoc-te-25-usd-post1337293.vov"
+  ],
+  "numbers": [
+    {
+      "label": "Mốc khai thác ban đầu vs đề xuất mới",
+      "value": "24/12/2026 -> 10/2027",
+      "unit": "thời gian (~10 tháng)",
+      "period": "18-19/12/2026",
+      "source_urls": [
+        "https://vnexpress.net/de-xuat-khai-thac-san-bay-long-thanh-tu-thang-10-2027-5157750.html",
+        "https://www.vietnamplus.vn/lui-moc-khai-thac-san-bay-long-thanh-sang-2027-se-phu-hop-nhu-cau-hang-bay-post1155458.vnp"
+      ]
+    },
+    {
+      "label": "Tổng diện tích & tổng vốn 3 giai đoạn",
+      "value": "5.000 ha / ~16 tỷ USD",
+      "unit": "ha / tỷ USD",
+      "period": "12/2026",
+      "source_urls": [
+        "https://vnexpress.net/de-xuat-khai-thac-san-bay-long-thanh-tu-thang-10-2027-5157750.html",
+        "https://khoahocdoisong.vn/acv-de-xuat-dieu-chinh-thoi-diem-van-hanh-san-bay-long-thanh-post2149137772.html"
+      ]
+    },
+    {
+      "label": "Công suất thiết kế giai đoạn 1",
+      "value": "25 triệu khách / 1,2 triệu tấn hàng",
+      "unit": "lượt khách & tấn hàng hóa / năm",
+      "period": "Giai đoạn 1",
+      "source_urls": [
+        "https://vnexpress.net/de-xuat-khai-thac-san-bay-long-thanh-tu-thang-10-2027-5157750.html",
+        "https://vov.vn/xa-hoi/gia-dich-vu-san-bay-long-thanh-khach-noi-dia-khoang-4-usd-khach-quoc-te-25-usd-post1337293.vov"
+      ]
+    },
+    {
+      "label": "Dự án thành phần 3 — tổng mức đầu tư",
+      "value": 99000,
+      "unit": "tỷ đồng (hơn)",
+      "period": "12/2026",
+      "source_urls": [
+        "https://vnexpress.net/de-xuat-khai-thac-san-bay-long-thanh-tu-thang-10-2027-5157750.html",
+        "https://khoahocdoisong.vn/acv-de-xuat-dieu-chinh-thoi-diem-van-hanh-san-bay-long-thanh-post2149137772.html"
+      ]
+    },
+    {
+      "label": "Gói thầu TP3 chưa xong trong năm 2026",
+      "value": "7 / 16",
+      "unit": "gói thầu (4 xong, 5 xong 2026, 7 sang 2027)",
+      "period": "12/2026",
+      "source_urls": [
+        "https://dantri.com.vn/thoi-su/7-goi-thau-san-bay-long-thanh-khong-the-xong-toan-bo-trong-nam-nay-20261211164912055.htm",
+        "https://kevesko.vn/20261219/san-bay-long-thanh-dam-nhan-80-so-chuyen-bay-quoc-te-de-xuat-khai-thac-tu-thang-102027--45519285.html"
+      ]
+    },
+    {
+      "label": "Công suất nhà ga dự kiến cuối 2026",
+      "value": 15,
+      "unit": "triệu khách/năm (60% thiết kế GĐ1)",
+      "period": "12/2026",
+      "source_urls": [
+        "https://dantri.com.vn/thoi-su/7-goi-thau-san-bay-long-thanh-khong-the-xong-toan-bo-trong-nam-nay-20261211164912055.htm",
+        "https://kevesko.vn/20261219/san-bay-long-thanh-dam-nhan-80-so-chuyen-bay-quoc-te-de-xuat-khai-thac-tu-thang-102027--45519285.html"
+      ]
+    },
+    {
+      "label": "Hãng bay đồng thuận lùi lịch",
+      "value": "3 nội địa + 34 quốc tế (24 mùa đông 2027+, 10 sang 2028)",
+      "unit": "hãng hàng không",
+      "period": "12/2026",
+      "source_urls": [
+        "https://nhandan.vn/hang-bay-deu-thong-nhat-lui-thoi-gian-khai-thac-san-bay-long-thanh-post1006951.html",
+        "https://dantri.com.vn/kinh-doanh/san-bay-long-thanh-lui-ngay-khai-thac-cham-mot-nhip-de-tranh-rui-ro-20261219100613306.htm"
+      ]
+    },
+    {
+      "label": "Thời gian chạy thử ORAT (55 kịch bản)",
+      "value": "3 tháng thực tế vs 6-12 tháng thông lệ",
+      "unit": "tháng",
+      "period": "9-12/2026",
+      "source_urls": [
+        "https://dantri.com.vn/thoi-su/bo-xay-dung-neu-loi-ich-khi-lui-moc-khai-thac-san-bay-long-thanh-sang-2027-20261217150910851.htm",
+        "https://kevesko.vn/20261219/san-bay-long-thanh-dam-nhan-80-so-chuyen-bay-quoc-te-de-xuat-khai-thac-tu-thang-102027--45519285.html"
+      ]
+    },
+    {
+      "label": "Khoảng cách tới trung tâm TP.HCM & mốc đường bộ",
+      "value": "40-50 km; cao tốc & nút giao An Phú đầu Q2/2027",
+      "unit": "km",
+      "period": "12/2026",
+      "source_urls": [
+        "https://dantri.com.vn/kinh-doanh/san-bay-long-thanh-lui-ngay-khai-thac-cham-mot-nhip-de-tranh-rui-ro-20261219100613306.htm",
+        "https://vovgiaothong.vn/newsaudio/lui-khai-thac-san-bay-long-thanh-gan-1-nam-cho-dong-bo-ha-tang-va-dich-vu-d57810.html"
+      ]
+    },
+    {
+      "label": "Phân vai dài hạn Long Thành vs Tân Sơn Nhất",
+      "value": "80% quốc tế / 10% nội địa vs 20% quốc tế / 90% nội địa",
+      "unit": "tỷ lệ chuyến bay (xem xét lại sau 5 năm)",
+      "period": "Quy hoạch dài hạn",
+      "source_urls": [
+        "https://tuoitre.vn/ly-do-de-xuat-lui-khai-thac-san-bay-long-thanh-den-thang-10-nam-sau-100261218200707846.htm",
+        "https://dantri.com.vn/kinh-doanh/san-bay-long-thanh-lui-ngay-khai-thac-cham-mot-nhip-de-tranh-rui-ro-20261219100613306.htm"
+      ]
+    },
+    {
+      "label": "Công suất khai thác hiện tại của Tân Sơn Nhất",
+      "value": 92,
+      "unit": "% (theo báo cáo TCBS qua Dân Trí)",
+      "period": "12/2026",
+      "source_urls": [
+        "https://dantri.com.vn/kinh-doanh/san-bay-long-thanh-lui-ngay-khai-thac-cham-mot-nhip-de-tranh-rui-ro-20261219100613306.htm"
+      ]
+    },
+    {
+      "label": "Phí phục vụ hành khách quốc tế tại Long Thành",
+      "value": 25,
+      "unit": "USD/khách (chưa VAT, cao hơn Tân Sơn Nhất 5 USD)",
+      "period": "Từ 01/10/2026",
+      "source_urls": [
+        "https://vnexpress.net/khach-bay-quoc-te-tu-long-thanh-se-tra-phi-phuc-vu-25-usd-moi-nguoi-5126390.html",
+        "https://vov.vn/xa-hoi/gia-dich-vu-san-bay-long-thanh-khach-noi-dia-khoang-4-usd-khach-quoc-te-25-usd-post1337293.vov"
+      ]
+    }
+  ],
+  "mat_khac": [
+    "Tân Sơn Nhất phải tiếp tục gánh tải lớn thêm gần 10 tháng khi đã vận hành khoảng 92% công suất (theo báo cáo TCBS qua Dân Trí).",
+    "Bộ Xây dựng lưu ý đề xuất của ACV chưa làm rõ mốc chuyển dịch, tỷ lệ phân bổ và thời điểm hoàn tất chuyển các chuyến bay quốc tế; các hãng ngoại chưa bắt buộc chuyển ngay.",
+    "Phí phục vụ khách quốc tế dự kiến 25 USD/khách (chưa VAT), cao hơn Tân Sơn Nhất 5 USD, cộng thêm chi phí di chuyển 40-50 km khi chưa có đường sắt kết nối."
+  ],
+  "open_question": "Theo bạn, lùi sân bay Long Thành sang tháng 10/2027 là bước đi thận trọng cần thiết hay làm tăng thêm áp lực cho Tân Sơn Nhất?"
+}
