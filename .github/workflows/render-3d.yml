@@ -1,0 +1,77 @@
+name: Render 3D Explainer Video (Three.js - 132 Styles)
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "Style ID (vd: finance-diorama-3d, fern-3d-crime-room, realdata-3d-columns) hoặc đường dẫn file .html"
+        required: true
+        default: "finance-diorama-3d"
+      aspect:
+        description: "Tỷ lệ khung hình (9:16 = dọc Shorts/TikTok/Reels, 16:9 = ngang YouTube)"
+        required: true
+        default: "9:16"
+        type: choice
+        options:
+          - "9:16"
+          - "16:9"
+      scale:
+        description: "Scale render (0.5 = nháp nhanh, 1 = Full HD)"
+        required: true
+        default: "0.5"
+      duration:
+        description: "Thời lượng giây (để trống = mặc định của scene, vd: 6 để test nhanh)"
+        required: false
+        default: ""
+      audio:
+        description: "Đường dẫn file audio .wav/.mp3 (tuỳ chọn, tương đối trong explainer-video/)"
+        required: false
+        default: ""
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install system deps (ffmpeg)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Install dependencies & Chromium
+        working-directory: explainer-video
+        run: |
+          npm ci
+          npx playwright-core install chromium --with-deps
+
+      - name: Render 3D video
+        working-directory: explainer-video
+        run: |
+          mkdir -p out
+          SAFE_NAME="$(echo "${{ github.event.inputs.target }}" | sed 's/[^a-zA-Z0-9._-]/_/g')"
+          DUR_ARG=""
+          if [ -n "${{ github.event.inputs.duration }}" ]; then
+            DUR_ARG="--duration ${{ github.event.inputs.duration }}"
+          fi
+          AUDIO_ARG=""
+          if [ -n "${{ github.event.inputs.audio }}" ]; then
+            AUDIO_ARG="--audio ${{ github.event.inputs.audio }}"
+          fi
+          node core/render/render-video.mjs "${{ github.event.inputs.target }}" \
+            --aspect "${{ github.event.inputs.aspect }}" \
+            --scale "${{ github.event.inputs.scale }}" \
+            $DUR_ARG \
+            $AUDIO_ARG \
+            --out "out/${SAFE_NAME}.mp4"
+
+      - name: Upload rendered MP4
+        uses: actions/upload-artifact@v4
+        with:
+          name: explainer-3d-${{ github.run_id }}
+          path: explainer-video/out/*.mp4
+          retention-days: 7
