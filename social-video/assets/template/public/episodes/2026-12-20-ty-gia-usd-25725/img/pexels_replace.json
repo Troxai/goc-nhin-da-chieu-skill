@@ -1,0 +1,38 @@
+[
+  {
+    "id": "c02",
+    "queries": [
+      "classic stone bank building architecture blue sky",
+      "modern glass financial skyscraper tower blue sky"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c03",
+    "queries": [
+      "stack of gold coins money closeup",
+      "vintage brass weighing scale isolated dark background"
+    ],
+    "orientation": "portrait",
+    "pick": 1
+  },
+  {
+    "id": "c04",
+    "queries": [
+      "vintage world globe desk studio isolated",
+      "antique brass globe dark background"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c07",
+    "queries": [
+      "cargo ship containers daytime side view sea",
+      "colorful shipping containers stack port"
+    ],
+    "orientation": "landscape",
+    "pick": 2
+  }
+]
