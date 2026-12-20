@@ -104,15 +104,28 @@ jobs:
             QFILE="${OUT_OPT#pexels:}"
             SRC_DIR="/tmp/pexels_raw"
             python3 social-video/scripts/fetch_pexels_cutouts.py "$QFILE" "$SRC_DIR"
-            cp "$SRC_DIR/pexels_manifest.json" "$IN_DIR/pexels_manifest.json"
+            cp "$SRC_DIR/pexels_manifest.json" "$IN_DIR/pexels_manifest_last.json"
             if [ -f "$SRC_DIR/c01.jpg" ]; then
               cp "$SRC_DIR/c01.jpg" "$IN_DIR/c01_bg.jpg"
             fi
+            SKIP_LIST=$(python3 -c "import json; print(' '.join(x['id'] for x in json.load(open('$QFILE')) if x.get('skip_rembg')))")
+          else
+            SKIP_LIST=""
           fi
           for img in "$SRC_DIR"/*.png "$SRC_DIR"/*.jpg "$SRC_DIR"/*.jpeg; do
             [ -f "$img" ] || continue
             base="$(basename "${img%.*}")"
             out="$IN_DIR/_cutout/${base}.png"
+            if echo " $SKIP_LIST " | grep -q " $base "; then
+              python3 -c "
+          from PIL import Image
+          im = Image.open('$img').convert('RGBA')
+          im.thumbnail((1280, 1280), Image.LANCZOS)
+          im.save('$out')
+          print('skip_rembg:', '$out', im.size)
+          "
+              continue
+            fi
             rembg i -m u2net "$img" "$out"
             python3 -c "
           from PIL import Image

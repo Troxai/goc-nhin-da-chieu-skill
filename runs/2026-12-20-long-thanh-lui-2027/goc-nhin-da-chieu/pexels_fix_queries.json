@@ -1,0 +1,43 @@
+[
+  {
+    "id": "c02",
+    "queries": [
+      "yellow excavator construction machine isolated",
+      "excavator bulldozer construction site",
+      "construction safety helmet blueprint plans"
+    ],
+    "orientation": "landscape",
+    "pick": 0
+  },
+  {
+    "id": "c05",
+    "queries": [
+      "aerial highway interchange roundabout expressway",
+      "highway overpass junction aerial night",
+      "modern highway cloverleaf interchange"
+    ],
+    "orientation": "landscape",
+    "pick": 0,
+    "skip_rembg": true
+  },
+  {
+    "id": "c06",
+    "queries": [
+      "brass scales of justice balance isolated",
+      "gold justice scale legal symbol",
+      "antique balance scale weights"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c07",
+    "queries": [
+      "businesswoman walking with suitcase airport",
+      "businessman pulling rolling luggage walking",
+      "asian businessman suitcase walking"
+    ],
+    "orientation": "portrait",
+    "pick": 1
+  }
+]
