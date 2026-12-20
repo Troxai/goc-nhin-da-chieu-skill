@@ -416,11 +416,20 @@ const PenHand: React.FC<{ plan: Plan; frame: number; box?: Box; yOffset?: number
   const pen = handAt(plan.pens, plan.cam, frame, box.w, box.h);
   if (!pen) return null;
   const s = HAND_SCALE / HAND_DOC.k;
+  const fadeMask = 'linear-gradient(to bottom, #000 0%, #000 38%, rgba(0,0,0,0) 58%)';
   return (
-    <div style={{ position: 'absolute', left: box.x, top: box.y, width: box.w, height: box.h, borderRadius: box.r, overflow: 'hidden' }}>
+    <div style={{ position: 'absolute', left: box.x, top: box.y, width: box.w, height: box.h, borderRadius: box.r, overflow: 'hidden', pointerEvents: 'none' }}>
       <Img
         src={staticFile(HAND_DOC.src)}
-        style={{ position: 'absolute', left: pen[0] - HAND_DOC.tipX * s, top: pen[1] - yOffset - HAND_DOC.tipY * s, width: HAND_DOC.w * s, height: HAND_DOC.h * s }}
+        style={{
+          position: 'absolute',
+          left: pen[0] - HAND_DOC.tipX * s,
+          top: pen[1] - yOffset - HAND_DOC.tipY * s,
+          width: HAND_DOC.w * s,
+          height: HAND_DOC.h * s,
+          maskImage: fadeMask,
+          WebkitMaskImage: fadeMask,
+        }}
       />
     </div>
   );

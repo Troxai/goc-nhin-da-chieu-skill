@@ -5,7 +5,7 @@ export const FRAME = { w: 1080, h: 1920 };
 /** The square card the board is seen through (screen px). */
 export const CARD = { x: 60, y: 420, w: 960, h: 960, r: 28 };
 /** Hand photo scale on screen (the whole hand image is 1076 x 2681 px). */
-export const HAND_SCALE = 0.34;
+export const HAND_SCALE = 0.27;
 /** The pen hand of the vertical videos, seen through the card like the board: clipped at the card's edge, so it never
  * crosses the subtitles or the channel strip. public/hand-doc.png is made from hand.png by tools/tay_doc.py (which
  * prints this line): hand.png's long 16:9 forearm fades out about a hand's length below the wrist, shadow baked in.
