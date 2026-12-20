@@ -107,15 +107,19 @@ def render_one(W, H, out_path, is_tiktok=False):
     else:
         eyebrow_y = top_y + 20
 
-    # Eyebrow pill
+    # Eyebrow pill (alpha-composited translucent dark pill for crisp gold contrast)
     ef = fit_font(d, eyebrow, W - 160, 36, 26)
     eb = d.textbbox((0, 0), eyebrow, font=ef)
     ew = eb[2] - eb[0]
     eh = eb[3] - eb[1]
     ex = (W - ew) // 2
-    d.rounded_rectangle((ex - 26, eyebrow_y, ex + ew + 26, eyebrow_y + eh + 24), radius=10,
-                        fill=(255, 255, 255, 24), outline=(242, 138, 30, 180), width=2)
-    d.text((ex, eyebrow_y + 8), eyebrow, font=ef, fill="#f5c97a")
+    pill_ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    pd = ImageDraw.Draw(pill_ov)
+    pd.rounded_rectangle((ex - 28, eyebrow_y, ex + ew + 28, eyebrow_y + eh + 24), radius=10,
+                         fill=(32, 24, 16, 215), outline=(242, 138, 30, 210), width=3)
+    im = Image.alpha_composite(im, pill_ov)
+    d = ImageDraw.Draw(im)
+    d.text((ex, eyebrow_y + 12 - eb[1]), eyebrow, font=ef, fill="#f6cb78")
 
     # Hero cutout (sepia warm editorial finish) in lower half
     if cut_path and os.path.exists(cut_path):
