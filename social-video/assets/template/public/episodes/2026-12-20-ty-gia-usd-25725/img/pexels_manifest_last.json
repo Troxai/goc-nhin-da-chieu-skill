@@ -1,42 +1,22 @@
 [
   {
-    "id": "c02",
-    "pexels_id": 18415771,
-    "query": "classic stone bank building architecture blue sky",
-    "url": "https://www.pexels.com/photo/credit-suisse-building-in-zurich-switzerland-18415771/",
-    "photographer": "Adrien Olichon",
-    "alt": "Facade of the Swiss National Bank building in Zurich under a blue sky.",
-    "width": 4000,
-    "height": 6000
-  },
-  {
     "id": "c03",
-    "pexels_id": 5980867,
-    "query": "stack of gold coins money closeup",
-    "url": "https://www.pexels.com/photo/close-up-of-coins-on-a-keyboard-5980867/",
-    "photographer": "kaboompics",
-    "alt": "Close-up of gold Bitcoin coins stacked on a laptop keyboard with a digital chart reflection.",
-    "width": 4394,
-    "height": 6591
-  },
-  {
-    "id": "c04",
-    "pexels_id": 8828394,
-    "query": "vintage world globe desk studio isolated",
-    "url": "https://www.pexels.com/photo/globes-on-wooden-table-8828394/",
-    "photographer": "Lara Jameson",
-    "alt": "Aesthetic photo of vintage world globes placed on a wooden table indoors.",
-    "width": 3360,
-    "height": 5040
+    "pexels_id": 14866315,
+    "query": "vintage analog calculator desk buttons closeup",
+    "url": "https://www.pexels.com/photo/a-vintage-facit-calculator-14866315/",
+    "photographer": "hissetmehurriyeti",
+    "alt": "A retro Facit calculator machine on a wooden table, showcasing vintage technology.",
+    "width": 3995,
+    "height": 5992
   },
   {
     "id": "c07",
-    "pexels_id": 262353,
-    "query": "cargo ship containers daytime side view sea",
-    "url": "https://www.pexels.com/photo/boat-in-body-of-water-262353/",
-    "photographer": "Pixabay",
-    "alt": "A colossal cargo ship loaded with containers navigates through calm waters against a vibrant sunset sky.",
-    "width": 5098,
-    "height": 3399
+    "pexels_id": 24702866,
+    "query": "red steel shipping container cargo",
+    "url": "https://www.pexels.com/photo/industrial-harbor-port-with-cranes-and-shipping-containers-24702866/",
+    "photographer": "Wolfgang Weiser",
+    "alt": "Cranes and shipping containers at Hamburg port, a hub of industry and trade.",
+    "width": 8256,
+    "height": 5504
   }
 ]
