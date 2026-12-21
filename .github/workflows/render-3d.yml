@@ -59,8 +59,30 @@ jobs:
             DUR_ARG="--duration ${{ github.event.inputs.duration }}"
           fi
           AUDIO_ARG=""
-          if [ -n "${{ github.event.inputs.audio }}" ]; then
-            AUDIO_ARG="--audio ${{ github.event.inputs.audio }}"
+          AUDIO_IN="${{ github.event.inputs.audio }}"
+          if [ -n "$AUDIO_IN" ]; then
+            if [ -d "$AUDIO_IN" ] && [ -f "$AUDIO_IN/timing.json" ]; then
+              python3 - "$AUDIO_IN" "out/voice_full.wav" <<'PY'
+          import json, os, subprocess, sys
+          vdir, out_wav = sys.argv[1], sys.argv[2]
+          data = json.load(open(os.path.join(vdir, "timing.json"), encoding="utf-8"))
+          sil_lead = "out/_sil_lead.wav"
+          sil_gap = "out/_sil_gap.wav"
+          subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", "0.40", sil_lead], check=True)
+          subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", "0.25", sil_gap], check=True)
+          lst = "out/_concat.txt"
+          with open(lst, "w", encoding="utf-8") as f:
+              f.write(f"file '{os.path.abspath(sil_lead)}'\n")
+              for i, line in enumerate(data["lines"]):
+                  f.write(f"file '{os.path.abspath(os.path.join(vdir, line['id'] + '.wav'))}'\n")
+                  if i + 1 < len(data["lines"]):
+                      f.write(f"file '{os.path.abspath(sil_gap)}'\n")
+          subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c:a", "pcm_s16le", out_wav], check=True)
+          PY
+              AUDIO_ARG="--audio out/voice_full.wav"
+            else
+              AUDIO_ARG="--audio $AUDIO_IN"
+            fi
           fi
           node core/render/render-video.mjs "${{ github.event.inputs.target }}" \
             --aspect "${{ github.event.inputs.aspect }}" \

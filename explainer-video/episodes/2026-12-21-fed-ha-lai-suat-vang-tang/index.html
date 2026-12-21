@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tại sao Fed hạ lãi suất nhưng giá vàng lại tăng? — Góc nhìn đa chiều</title>
+  <script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #070E16; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+    #hud {
+      position: fixed; inset: 0; pointer-events: none; z-index: 20;
+      display: flex; flex-direction: column; justify-content: space-between;
+      padding: 6% 6% 14% 6%; box-sizing: border-box;
+    }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; }
+    .brand-pill {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: rgba(8, 16, 28, 0.72); border: 1px solid rgba(242, 181, 68, 0.45);
+      padding: 10px 20px; border-radius: 999px; backdrop-filter: blur(8px);
+      color: #FFF6E5; font-weight: 800; font-size: 22px; letter-spacing: 0.06em;
+    }
+    .brand-dot { width: 12px; height: 12px; border-radius: 50%; background: #F2B544; box-shadow: 0 0 12px #F2B544; }
+    .chapter-pill {
+      background: rgba(242, 181, 68, 0.16); border: 1px solid rgba(242, 181, 68, 0.55);
+      color: #FFD98A; font-weight: 800; font-size: 20px; letter-spacing: 0.08em;
+      padding: 9px 18px; border-radius: 999px; text-transform: uppercase;
+    }
+    .callout-wrap {
+      margin-top: auto; margin-bottom: 4%;
+      display: flex; flex-direction: column; align-items: center; text-align: center;
+      transition: opacity 0.2s ease;
+    }
+    .stat-big {
+      font-size: 84px; font-weight: 900; line-height: 1.05; letter-spacing: -0.02em;
+      color: #FFD166; text-shadow: 0 8px 32px rgba(0,0,0,0.85), 0 0 24px rgba(242,181,68,0.35);
+    }
+    .stat-big.red { color: #FF5D5D; text-shadow: 0 8px 32px rgba(0,0,0,0.85), 0 0 24px rgba(255,93,93,0.4); }
+    .stat-big.cyan { color: #72E6FF; text-shadow: 0 8px 32px rgba(0,0,0,0.85), 0 0 24px rgba(114,230,255,0.4); }
+    .stat-sub {
+      margin-top: 14px; font-size: 34px; font-weight: 800; color: #F4F7FB;
+      background: rgba(7, 14, 24, 0.78); border: 1px solid rgba(255,255,255,0.16);
+      padding: 14px 28px; border-radius: 18px; max-width: 92%;
+      box-shadow: 0 12px 36px rgba(0,0,0,0.55);
+    }
+    .disclaimer {
+      position: fixed; bottom: 2.5%; left: 0; right: 0; text-align: center; z-index: 21;
+      color: rgba(210, 224, 240, 0.45); font-size: 18px; font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <div id="hud">
+    <div class="top-bar">
+      <div class="brand-pill"><span class="brand-dot"></span>GÓC NHÌN ĐA CHIỀU</div>
+      <div class="chapter-pill" id="chapter-label">VĨ MÔ · VÀNG</div>
+    </div>
+    <div class="callout-wrap" id="callout">
+      <div class="stat-big" id="stat-big">FED ↓ · VÀNG ↑</div>
+      <div class="stat-sub" id="stat-sub">Tại sao hạ lãi suất lại đẩy giá vàng lập đỉnh?</div>
+    </div>
+  </div>
+  <div class="disclaimer">Thông tin tham khảo · Không phải khuyến nghị đầu tư</div>
+
+<script type="module">
+import * as THREE from "three";
+import { ExplainerStage } from "/core/runtime/stage.js";
+import { clamp, lerp, smoothstep as ease, smootherstep } from "/core/runtime/motion.js";
+import { createPhysicalWorld } from "/core/runtime/physical-world.js";
+
+const DURATION = 76.0;
+const stage = new ExplainerStage({
+  id: "fed-ha-lai-suat-vang-tang",
+  title: "Tại sao Fed hạ lãi suất nhưng giá vàng lại tăng?",
+  duration: DURATION,
+  fps: 30,
+  bg: "#070E16",
+});
+
+// True 3D Physical World (Fern / Noir-Maquette style)
+const world = createPhysicalWorld("noir-maquette", {
+  floor: false,
+  fov: 32,
+  shadowSpan: 12,
+  fogDensity: 0.012,
+  exposure: 1.15,
+});
+const { scene, camera, renderer, sun, hemi, rim } = world;
+scene.background = new THREE.Color("#070E16");
+scene.fog = new THREE.FogExp2("#0A1624", 0.016);
+sun.position.set(7, 13, 6);
+sun.color.set("#FFE8C2");
+sun.intensity = 2.3;
+hemi.intensity = 0.65;
+rim.position.set(-7, 5, -8);
+rim.color.set("#6EDBFF");
+rim.intensity = 3.2;
+
+// Warm gold accent point light over the gold pyramid
+const goldLight = new THREE.PointLight("#FFBE3B", 3.5, 14, 1.5);
+goldLight.position.set(0, 3.2, 2.2);
+scene.add(goldLight);
+
+// Alert red point light for "Mặt khác" warning phase
+const alertLight = new THREE.PointLight("#FF3B4E", 0.0, 16, 1.4);
+alertLight.position.set(0, 5.5, 4.0);
+scene.add(alertLight);
+
+// --- MATERIALS (PBR Physical) ---
+const matPlinth = new THREE.MeshStandardMaterial({ color: "#101B29", roughness: 0.72, metalness: 0.18 });
+const matGridLine = new THREE.MeshBasicMaterial({ color: "#1E344D", transparent: true, opacity: 0.5 });
+const matMarble = new THREE.MeshStandardMaterial({ color: "#DCE4EE", roughness: 0.42, metalness: 0.08 });
+const matMarbleDark = new THREE.MeshStandardMaterial({ color: "#8C9CB0", roughness: 0.55, metalness: 0.15 });
+const matVaultSteel = new THREE.MeshStandardMaterial({ color: "#2A394A", roughness: 0.35, metalness: 0.78 });
+const matGold = new THREE.MeshStandardMaterial({ color: "#F5B82E", roughness: 0.20, metalness: 0.92, emissive: "#5A3800", emissiveIntensity: 0.28 });
+const matUsdGreen = new THREE.MeshStandardMaterial({ color: "#2DA86E", roughness: 0.55, metalness: 0.12, emissive: "#0B3D24", emissiveIntensity: 0.25 });
+const matRedBar = new THREE.MeshStandardMaterial({ color: "#E84550", roughness: 0.32, metalness: 0.35, emissive: "#5C0A12", emissiveIntensity: 0.35 });
+const matCyan = new THREE.MeshStandardMaterial({ color: "#4AD7F5", roughness: 0.25, metalness: 0.45, emissive: "#0E5266", emissiveIntensity: 0.45 });
+const matFigure = new THREE.MeshStandardMaterial({ color: "#E6EEF8", roughness: 0.4, metalness: 0.1 });
+
+// --- BASE 3D DIORAMA PLINTH ---
+const plinth = new THREE.Mesh(new THREE.BoxGeometry(16, 0.5, 14), matPlinth);
+plinth.position.set(0, -0.25, 0);
+plinth.receiveShadow = true;
+scene.add(plinth);
+
+// Subtle architectural grid on plinth
+for (let i = -7; i <= 7; i += 1.4) {
+  const gx = new THREE.Mesh(new THREE.BoxGeometry(15.6, 0.015, 0.025), matGridLine);
+  gx.position.set(0, 0.01, i * 0.85);
+  scene.add(gx);
+  const gz = new THREE.Mesh(new THREE.BoxGeometry(0.025, 0.015, 13.6), matGridLine);
+  gz.position.set(i, 0.01, 0);
+  scene.add(gz);
+}
+
+// --- ZONE 1: 3D FEDERAL RESERVE BUILDING (Left: x = -4.2, z = -2.2) ---
+const fedGroup = new THREE.Group();
+fedGroup.position.set(-4.2, 0, -2.2);
+scene.add(fedGroup);
+
+// Steps & base
+const fedBase1 = new THREE.Mesh(new THREE.BoxGeometry(3.8, 0.22, 2.8), matMarbleDark);
+fedBase1.position.y = 0.11; fedBase1.castShadow = true; fedBase1.receiveShadow = true;
+fedGroup.add(fedBase1);
+const fedBase2 = new THREE.Mesh(new THREE.BoxGeometry(3.4, 0.22, 2.4), matMarble);
+fedBase2.position.y = 0.33; fedBase2.castShadow = true; fedBase2.receiveShadow = true;
+fedGroup.add(fedBase2);
+
+// Main body
+const fedBody = new THREE.Mesh(new THREE.BoxGeometry(3.0, 1.9, 1.8), matMarbleDark);
+fedBody.position.set(0, 1.38, -0.15); fedBody.castShadow = true; fedBody.receiveShadow = true;
+fedGroup.add(fedBody);
+
+// 6 Classical Columns
+for (let i = 0; i < 6; i++) {
+  const col = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.13, 1.85, 16), matMarble);
+  col.position.set(-1.25 + i * 0.5, 1.36, 0.85);
+  col.castShadow = true; col.receiveShadow = true;
+  fedGroup.add(col);
+}
+
+// Roof + Triangular Pediment
+const fedRoof = new THREE.Mesh(new THREE.BoxGeometry(3.4, 0.22, 2.3), matMarble);
+fedRoof.position.set(0, 2.4, 0); fedRoof.castShadow = true;
+fedGroup.add(fedRoof);
+
+const pedGeo = new THREE.ConeGeometry(1.85, 0.85, 3);
+const pediment = new THREE.Mesh(pedGeo, matMarble);
+pediment.rotation.y = Math.PI / 6;
+pediment.scale.set(1.05, 1.0, 0.65);
+pediment.position.set(0, 2.92, 0.1);
+pediment.castShadow = true;
+fedGroup.add(pediment);
+
+// 3D Interest Rate Pillar next to Fed (drops from 5% -> 3.5%)
+const ratePillarBase = new THREE.Mesh(new THREE.BoxGeometry(0.95, 0.15, 0.95), matVaultSteel);
+ratePillarBase.position.set(2.4, 0.075, 0.4);
+fedGroup.add(ratePillarBase);
+
+const ratePillar = new THREE.Mesh(new THREE.BoxGeometry(0.75, 1, 0.75), matCyan);
+ratePillar.position.set(2.4, 0.15, 0.4);
+ratePillar.castShadow = true;
+fedGroup.add(ratePillar);
+
+// --- ZONE 2: 3D BANK VAULT & USD/BOND STACKS (Right: x = 4.2, z = -2.0) ---
+const vaultGroup = new THREE.Group();
+vaultGroup.position.set(4.2, 0, -2.0);
+scene.add(vaultGroup);
+
+const vaultBody = new THREE.Mesh(new THREE.BoxGeometry(2.6, 2.4, 2.2), matVaultSteel);
+vaultBody.position.y = 1.2; vaultBody.castShadow = true; vaultBody.receiveShadow = true;
+vaultGroup.add(vaultBody);
+
+// Vault spinning wheel
+const vaultWheel = new THREE.Group();
+vaultWheel.position.set(0, 1.25, 1.15);
+const wheelRing = new THREE.Mesh(new THREE.TorusGeometry(0.52, 0.07, 12, 28), matGold);
+vaultWheel.add(wheelRing);
+for (let k = 0; k < 4; k++) {
+  const spoke = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 1.0, 8), matGold);
+  spoke.rotation.z = (k * Math.PI) / 4;
+  vaultWheel.add(spoke);
+}
+vaultGroup.add(vaultWheel);
+
+// USD / Bond Stacks in front of vault
+const usdStacks = [];
+for (let i = 0; i < 6; i++) {
+  const stack = new THREE.Mesh(new THREE.BoxGeometry(0.65, 1, 0.42), matUsdGreen);
+  stack.position.set(-1.35 + (i % 3) * 0.85, 0.5, 1.85 + Math.floor(i / 3) * 0.65);
+  stack.castShadow = true; stack.receiveShadow = true;
+  vaultGroup.add(stack);
+  usdStacks.push(stack);
+}
+
+// --- ZONE 3: HERO 3D GOLD BULLION PYRAMID + RISING CHART COLUMNS (Center: x = 0, z = 1.8) ---
+const goldGroup = new THREE.Group();
+goldGroup.position.set(0, 0, 1.8);
+scene.add(goldGroup);
+
+const goldPedestal = new THREE.Mesh(new THREE.CylinderGeometry(2.2, 2.5, 0.35, 32), matVaultSteel);
+goldPedestal.position.y = 0.175; goldPedestal.receiveShadow = true;
+goldGroup.add(goldPedestal);
+
+// Beveled Gold Bar geometry
+function makeGoldBar() {
+  const geo = new THREE.BoxGeometry(0.92, 0.34, 0.46);
+  const mesh = new THREE.Mesh(geo, matGold);
+  mesh.castShadow = true;
+  mesh.receiveShadow = true;
+  return mesh;
+}
+
+const goldBars = [];
+const barLayout = [
+  // Layer 1 (base 3x2)
+  [-1.0, 0.52, -0.35], [0, 0.52, -0.35], [1.0, 0.52, -0.35],
+  [-1.0, 0.52, 0.35],  [0, 0.52, 0.35],  [1.0, 0.52, 0.35],
+  // Layer 2 (2x2)
+  [-0.52, 0.88, -0.25], [0.52, 0.88, -0.25],
+  [-0.52, 0.88, 0.25],  [0.52, 0.88, 0.25],
+  // Layer 3 (2)
+  [-0.48, 1.24, 0], [0.48, 1.24, 0],
+  // Top hero bar
+  [0, 1.60, 0],
+];
+barLayout.forEach(([bx, by, bz], idx) => {
+  const b = makeGoldBar();
+  b.position.set(bx, by, bz);
+  b.userData = { targetY: by, idx };
+  goldGroup.add(b);
+  goldBars.push(b);
+});
+
+// 3D Rising Gold Price Columns behind the gold pyramid
+const chartCols = [];
+const colHeights = [1.2, 1.7, 2.2, 2.8, 3.6, 4.4];
+for (let i = 0; i < colHeights.length; i++) {
+  const c = new THREE.Mesh(new THREE.BoxGeometry(0.55, 1, 0.55), matGold);
+  c.position.set(-2.2 + i * 0.88, 0.5, -1.8);
+  c.castShadow = true; c.receiveShadow = true;
+  c.userData = { maxH: colHeights[i] };
+  goldGroup.add(c);
+  chartCols.push(c);
+}
+
+// Red "Profit-taking / Spread" warning column (appears in Mặt khác phase)
+const redDropCol = new THREE.Mesh(new THREE.BoxGeometry(0.75, 1, 0.75), matRedBar);
+redDropCol.position.set(3.2, 0.5, -1.8);
+redDropCol.castShadow = true;
+goldGroup.add(redDropCol);
+
+// --- ZONE 4: 3D FLOW PARTICLES (Money flowing from Vault -> Gold) ---
+const flowOrbs = [];
+for (let i = 0; i < 18; i++) {
+  const orb = new THREE.Mesh(new THREE.SphereGeometry(0.11, 12, 12), matGold);
+  orb.userData = { offset: i / 18 };
+  scene.add(orb);
+  flowOrbs.push(orb);
+}
+
+// --- ZONE 5: 3D WALKING INVESTOR FIGURES (Moving from Bank toward Gold) ---
+function createFigure() {
+  const g = new THREE.Group();
+  const body = new THREE.Mesh(new THREE.CapsuleGeometry(0.16, 0.42, 6, 12), matFigure);
+  body.position.y = 0.62; body.castShadow = true;
+  const head = new THREE.Mesh(new THREE.SphereGeometry(0.14, 12, 12), matFigure);
+  head.position.y = 1.06; head.castShadow = true;
+  g.add(body, head);
+  return g;
+}
+const figures = [];
+for (let i = 0; i < 5; i++) {
+  const f = createFigure();
+  f.userData = { offset: i * 0.18, laneZ: -0.2 + i * 0.45 };
+  scene.add(f);
+  figures.push(f);
+}
+
+// --- HUD CUES SYNCED TO EXACT THANH BÌNH VOICE TIMING ---
+const HUD_CUES = [
+  { t: 0.0,   ch: "VĨ MÔ · VÀNG",        big: "FED ↓ · VÀNG ↑",     cls: "",     sub: "Tại sao hạ lãi suất lại đẩy giá vàng lập đỉnh?" },
+  { t: 4.3,   ch: "VĨ MÔ · VÀNG",        big: "0% LÃI SUẤT",        cls: "",     sub: "Vàng không trả lãi, nhưng hút hàng trăm tỷ USD" },
+  { t: 9.1,   ch: "CƠ CHẾ 1",            big: "CHI PHÍ CƠ HỘI",     cls: "cyan", sub: "So sánh giữa giữ tiền gửi và giữ vàng" },
+  { t: 13.0,  ch: "CƠ CHẾ 1",            big: "LÃI SUẤT ~5%",       cls: "cyan", sub: "Trái phiếu Mỹ sinh lời cao → ít người giữ vàng" },
+  { t: 18.8,  ch: "CƠ CHẾ 1",            big: "LÃI SUẤT GIẢM ↓",    cls: "",     sub: "Lợi suất trái phiếu tụt dốc → tiền mặt kém hấp dẫn" },
+  { t: 24.3,  ch: "DÒNG TIỀN",           big: "TIỀN → VÀNG",        cls: "",     sub: "Dòng tiền lớn rời két gửi lãi sang tài sản trú ẩn" },
+  { t: 28.6,  ch: "CƠ CHẾ 2",            big: "ĐỒNG USD",           cls: "cyan", sub: "Sức mạnh đồng đô la Mỹ thay đổi" },
+  { t: 31.4,  ch: "CƠ CHẾ 2",            big: "USD SUY YẾU ↓",      cls: "cyan", sub: "Lãi suất Mỹ giảm khiến đồng USD rẻ đi" },
+  { t: 35.4,  ch: "CƠ CHẾ 2",            big: "VÀNG RẺ HƠN",        cls: "",     sub: "Định giá bằng USD → người mua toàn cầu gom mạnh" },
+  { t: 41.0,  ch: "CƠ CHẾ 2",            big: "LỰC CẦU TOÀN CẦU",   cls: "",     sub: "Châu Âu, Châu Á & NHTW đẩy giá vàng đi lên" },
+  { t: 45.5,  ch: "CƠ CHẾ 3",            big: "NỖI LO LẠM PHÁT",    cls: "",     sub: "Hạ lãi suất kích thích tiền rẻ quay lại" },
+  { t: 49.3,  ch: "CƠ CHẾ 3",            big: "+2% / NĂM",          cls: "",     sub: "Tiền giấy in thêm được · Nguồn cung vàng hữu hạn" },
+  { t: 53.8,  ch: "MẶT KHÁC",            big: "ĐỪNG FOMO!",         cls: "red",  sub: "Thấy tin hạ lãi suất đừng vội lao vào mua đuổi" },
+  { t: 58.0,  ch: "MẶT KHÁC",            big: "CHỐT LỜI NGẮN HẠN",  cls: "red",  sub: "Thị trường thường đã phản ánh kỳ vọng từ nhiều tuần trước" },
+  { t: 63.7,  ch: "RỦI RO TẠI VN",       big: "LỖ NGAY 3–4%",       cls: "red",  sub: "Chênh lệch mua – bán vàng miếng ăn mòn lợi nhuận" },
+  { t: 69.4,  ch: "GÓC NHÌN ĐA CHIỀU",   big: "HIỂU DÒNG TIỀN",     cls: "",     sub: "Giữ bình tĩnh trước mọi cơn sốt · Follow Góc nhìn đa chiều" },
+];
+
+const elCh = document.getElementById("chapter-label");
+const elBig = document.getElementById("stat-big");
+const elSub = document.getElementById("stat-sub");
+const elCallout = document.getElementById("callout");
+
+// --- CAMERA KEYFRAMES (Smooth cinematic 3D fly-through) ---
+const CAM_KEYS = [
+  { t: 0.0,  pos: [0.0, 6.2, 13.5],  look: [0.0, 1.2, 0.5] },   // Establishing wide shot
+  { t: 8.5,  pos: [-3.5, 4.4, 7.2],  look: [-3.4, 1.6, -1.8] }, // Fly to Fed Building
+  { t: 18.0, pos: [-1.2, 3.8, 6.4],  look: [-1.8, 1.4, -1.6] }, // Focus on Rate Pillar dropping
+  { t: 24.0, pos: [4.8, 4.6, 6.8],   look: [3.2, 1.1, -0.6] },  // Pan to Bank Vault & USD stacks
+  { t: 31.0, pos: [2.8, 3.6, 8.2],   look: [1.0, 1.2, 0.8] },   // Follow money flow to Gold
+  { t: 41.0, pos: [-2.6, 4.2, 8.8],  look: [0.0, 1.8, 1.2] },   // Orbit Gold Pyramid & rising 3D chart
+  { t: 53.5, pos: [3.6, 4.0, 7.8],   look: [1.5, 1.8, 0.5] },   // Dramatic angle for "Mặt khác" warning
+  { t: 68.5, pos: [0.0, 7.2, 14.8],  look: [0.0, 1.2, 0.2] },   // Grand zoom-out full 3D diorama
+  { t: 76.0, pos: [-2.0, 7.8, 15.5], look: [0.0, 1.2, 0.2] },   // Slow majestic drift
+];
+
+function sampleCamera(t) {
+  let i = 0;
+  while (i < CAM_KEYS.length - 2 && CAM_KEYS[i + 1].t <= t) i++;
+  const a = CAM_KEYS[i], b = CAM_KEYS[i + 1];
+  const u = smootherstep(clamp((t - a.t) / Math.max(0.001, b.t - a.t), 0, 1));
+  return {
+    pos: [lerp(a.pos[0], b.pos[0], u), lerp(a.pos[1], b.pos[1], u), lerp(a.pos[2], b.pos[2], u)],
+    look: [lerp(a.look[0], b.look[0], u), lerp(a.look[1], b.look[1], u), lerp(a.look[2], b.look[2], u)],
+  };
+}
+
+// --- DETERMINISTIC FRAME UPDATE ---
+function updateScene(t) {
+  // 1. Camera fly-through
+  const cam = sampleCamera(t);
+  camera.position.set(cam.pos[0], cam.pos[1], cam.pos[2]);
+  camera.lookAt(cam.look[0], cam.look[1], cam.look[2]);
+
+  // 2. Fed Interest Rate Pillar (high 3.2m at 0-18s, drops to 1.4m at 18-24s)
+  const rateDrop = ease(18.5, 24.0, t);
+  const rateH = lerp(3.2, 1.35, rateDrop);
+  ratePillar.scale.y = rateH;
+  ratePillar.position.y = 0.15 + rateH / 2;
+
+  // 3. Vault wheel rotation & USD stacks shrinking as money leaves
+  vaultWheel.rotation.z = t * 0.9;
+  const usdShrink = ease(20.0, 35.0, t);
+  usdStacks.forEach((st, idx) => {
+    const h = lerp(1.5 - (idx % 2) * 0.25, 0.45, usdShrink);
+    st.scale.y = h;
+    st.position.y = h / 2;
+  });
+
+  // 4. Gold Bars stacking up progressively
+  goldBars.forEach((b) => {
+    const appearT = 2.0 + b.userData.idx * 2.8;
+    const p = ease(appearT, appearT + 1.2, t);
+    b.scale.setScalar(Math.max(0.001, p));
+    b.position.y = lerp(b.userData.targetY + 2.2, b.userData.targetY, p);
+  });
+
+  // 5. 3D Rising Gold Chart Columns
+  const chartGrow = ease(22.0, 48.0, t);
+  chartCols.forEach((c, idx) => {
+    const localP = clamp(chartGrow * 1.4 - idx * 0.12, 0.02, 1);
+    const h = c.userData.maxH * localP;
+    c.scale.y = h;
+    c.position.y = h / 2;
+  });
+
+  // 6. Red Warning Column ("Mặt khác" at 53.8s - 69.0s)
+  const warnP = ease(53.8, 56.5, t) * (1 - ease(69.5, 72.0, t));
+  const redH = Math.max(0.01, 3.2 * warnP);
+  redDropCol.scale.y = redH;
+  redDropCol.position.y = redH / 2;
+  alertLight.intensity = warnP * 5.0;
+  goldLight.intensity = lerp(3.5, 1.8, warnP);
+
+  // 7. Flowing Gold Energy Orbs from Vault (4.2, 1.2, -2.0) -> Gold (0, 1.4, 1.8)
+  const flowActive = ease(22.0, 25.0, t) * (1 - ease(53.5, 55.0, t));
+  flowOrbs.forEach((orb) => {
+    const phase = (t * 0.35 + orb.userData.offset) % 1;
+    orb.visible = flowActive > 0.02;
+    orb.scale.setScalar(flowActive * (0.7 + 0.5 * Math.sin(phase * Math.PI)));
+    orb.position.set(
+      lerp(4.0, 0.0, phase),
+      1.1 + Math.sin(phase * Math.PI) * 1.8,
+      lerp(-1.5, 1.8, phase)
+    );
+  });
+
+  // 8. Walking 3D Investor Figures moving from Bank side toward Gold
+  const walkActive = ease(24.0, 27.0, t);
+  figures.forEach((f) => {
+    const phase = (t * 0.11 + f.userData.offset) % 1;
+    const x = lerp(4.2, -0.6, phase);
+    f.position.set(x, Math.abs(Math.sin(t * 7 + f.userData.offset * 12)) * 0.08 * walkActive, f.userData.laneZ);
+    f.visible = walkActive > 0.05;
+  });
+
+  // 9. Update HUD callout
+  let activeCue = HUD_CUES[0];
+  for (let i = 0; i < HUD_CUES.length; i++) {
+    if (t >= HUD_CUES[i].t) activeCue = HUD_CUES[i];
+  }
+  elCh.textContent = activeCue.ch;
+  elBig.textContent = activeCue.big;
+  elBig.className = "stat-big" + (activeCue.cls ? " " + activeCue.cls : "");
+  elSub.textContent = activeCue.sub;
+  const fade = ease(activeCue.t, activeCue.t + 0.25, t);
+  elCallout.style.opacity = String(clamp(fade, 0.2, 1));
+
+  renderer.render(scene, camera);
+}
+
+stage.onFrame((t) => updateScene(t));
+updateScene(0);
+stage.ready();
+</script>
+</body>
+</html>
