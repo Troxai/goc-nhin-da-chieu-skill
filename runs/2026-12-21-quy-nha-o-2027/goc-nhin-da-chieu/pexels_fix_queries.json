@@ -1,0 +1,52 @@
+[
+  {
+    "id": "c01",
+    "queries": [
+      "tall modern apartment tower against blue sky",
+      "modern residential skyscraper full building clear sky",
+      "apartment high rise building exterior sunny sky"
+    ],
+    "orientation": "portrait",
+    "pick": 1
+  },
+  {
+    "id": "c02",
+    "queries": [
+      "wooden judge gavel isolated dark background",
+      "law books wooden gavel studio",
+      "judge gavel justice wooden close up"
+    ],
+    "orientation": "landscape",
+    "pick": 0
+  },
+  {
+    "id": "c06",
+    "queries": [
+      "yellow hard hat safety helmet construction",
+      "construction crane blue sky tower building",
+      "rolled architectural blueprints tubes construction"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c07",
+    "queries": [
+      "gold scales of justice statue dark background",
+      "scales of justice brass balance isolated",
+      "golden justice scale studio lighting"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c08",
+    "queries": [
+      "house key metal keychain hand door",
+      "golden house keys keychain white background",
+      "silver padlock closed isolated white background"
+    ],
+    "orientation": "landscape",
+    "pick": 0
+  }
+]
