@@ -1,0 +1,102 @@
+{
+  "title": "Tại sao Fed hạ lãi suất nhưng giá vàng lại tăng?",
+  "channel": "Góc nhìn đa chiều",
+  "lines": [
+    {
+      "id": "s01",
+      "chapter": "hook",
+      "text_display": "Mỗi lần Fed hạ lãi suất, giá vàng lại lập đỉnh mới. Tại sao vậy?",
+      "text_tts": "Mỗi lần Phét hạ lãi suất, giá vàng lại lập đỉnh mới. Tại sao vậy?"
+    },
+    {
+      "id": "s02",
+      "chapter": "hook",
+      "text_display": "Vàng không trả lãi, không chia cổ tức, nhưng lại hút hàng trăm tỷ đô mỗi khi lãi suất giảm.",
+      "text_tts": "Vàng không trả lãi, không chia cổ tức, nhưng lại hút hàng trăm tỷ đô mỗi khi lãi suất giảm."
+    },
+    {
+      "id": "s03",
+      "chapter": "co-che-1",
+      "text_display": "Lý do đầu tiên nằm ở chi phí cơ hội của tiền gửi ngân hàng.",
+      "text_tts": "Lý do đầu tiên nằm ở chi phí cơ hội của tiền gửi ngân hàng."
+    },
+    {
+      "id": "s04",
+      "chapter": "co-che-1",
+      "text_display": "Khi lãi suất cao năm phần trăm, gửi trái phiếu Mỹ ngồi yên vẫn có lời, nên ít người muốn giữ vàng.",
+      "text_tts": "Khi lãi suất cao năm phần trăm, gửi trái phiếu Mỹ ngồi yên vẫn có lời, nên ít người muốn giữ vàng."
+    },
+    {
+      "id": "s05",
+      "chapter": "co-che-1",
+      "text_display": "Nhưng khi Fed cắt lãi suất xuống, lợi suất trái phiếu giảm mạnh, sức hấp dẫn của tiền mặt lập tức tụt dốc.",
+      "text_tts": "Nhưng khi Phét cắt lãi suất xuống, lợi suất trái phiếu giảm mạnh, sức hấp dẫn của tiền mặt lập tức tụt dốc."
+    },
+    {
+      "id": "s06",
+      "chapter": "co-che-1",
+      "text_display": "Dòng tiền lớn bắt đầu rút khỏi két gửi lãi để chảy sang tài sản trú ẩn là vàng.",
+      "text_tts": "Dòng tiền lớn bắt đầu rút khỏi két gửi lãi để chảy sang tài sản trú ẩn là vàng."
+    },
+    {
+      "id": "s07",
+      "chapter": "co-che-2",
+      "text_display": "Lý do thứ hai là sức mạnh của đồng đô la Mỹ.",
+      "text_tts": "Lý do thứ hai là sức mạnh của đồng đô la Mỹ."
+    },
+    {
+      "id": "s08",
+      "chapter": "co-che-2",
+      "text_display": "Lãi suất Mỹ giảm thường khiến đồng đô la suy yếu so với các ngoại tệ khác.",
+      "text_tts": "Lãi suất Mỹ giảm thường khiến đồng đô la suy yếu so với các ngoại tệ khác."
+    },
+    {
+      "id": "s09",
+      "chapter": "co-che-2",
+      "text_display": "Vì vàng thế giới được định giá bằng đô la, nên đô la rẻ đi khiến vàng trở nên rẻ hơn với người mua toàn cầu.",
+      "text_tts": "Vì vàng thế giới được định giá bằng đô la, nên đô la rẻ đi khiến vàng trở nên rẻ hơn với người mua toàn cầu."
+    },
+    {
+      "id": "s10",
+      "chapter": "co-che-2",
+      "text_display": "Lực cầu từ châu Âu, châu Á và các ngân hàng trung ương lập tức đẩy giá vàng đi lên.",
+      "text_tts": "Lực cầu từ châu Âu, châu Á và các ngân hàng trung ương lập tức đẩy giá vàng đi lên."
+    },
+    {
+      "id": "s11",
+      "chapter": "co-che-3",
+      "text_display": "Lý do thứ ba: hạ lãi suất thường đi kèm nỗi lo lạm phát quay trở lại.",
+      "text_tts": "Lý do thứ ba, hạ lãi suất thường đi kèm nỗi lo lạm phát quay trở lại."
+    },
+    {
+      "id": "s12",
+      "chapter": "co-che-3",
+      "text_display": "Tiền giấy có thể in thêm, nhưng nguồn cung vàng khai thác mỗi năm chỉ tăng quanh hai phần trăm.",
+      "text_tts": "Tiền giấy có thể in thêm, nhưng nguồn cung vàng khai thác mỗi năm chỉ tăng quanh hai phần trăm."
+    },
+    {
+      "id": "s13",
+      "chapter": "mat-khac",
+      "text_display": "Mặt khác, đừng vội thấy tin Fed hạ lãi suất là lao vào mua đuổi ngay lập tức.",
+      "text_tts": "Mặt khác, đừng vội thấy tin Phét hạ lãi suất là lao vào mua đuổi ngay lập tức."
+    },
+    {
+      "id": "s14",
+      "chapter": "mat-khac",
+      "text_display": "Thị trường thường đã phản ánh kỳ vọng từ nhiều tuần trước, nên đúng ngày công bố, giá vàng hay bị chốt lời ngắn hạn.",
+      "text_tts": "Thị trường thường đã phản ánh kỳ vọng từ nhiều tuần trước, nên đúng ngày công bố, giá vàng hay bị chốt lời ngắn hạn."
+    },
+    {
+      "id": "s15",
+      "chapter": "mat-khac",
+      "text_display": "Tại Việt Nam, chênh lệch mua bán vàng miếng còn có thể ăn mất ba đến bốn phần trăm ngay khi vừa xuống tiền.",
+      "text_tts": "Tại Việt Nam, chênh lệch mua bán vàng miếng còn có thể ăn mất ba đến bốn phần trăm ngay khi vừa xuống tiền."
+    },
+    {
+      "id": "s16",
+      "chapter": "ket",
+      "text_display": "Hiểu đúng cơ chế dòng tiền giúp bạn giữ được bình tĩnh trước mọi cơn sốt. Theo dõi Góc nhìn đa chiều để xem thêm.",
+      "text_tts": "Hiểu đúng cơ chế dòng tiền giúp bạn giữ được bình tĩnh trước mọi cơn sốt. Theo dõi Góc nhìn đa chiều để xem thêm."
+    }
+  ]
+}
