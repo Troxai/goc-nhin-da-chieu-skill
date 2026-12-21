@@ -1,9 +1,9 @@
 name: Daily Autopilot (Goc Nhin Da Chieu + VieNeu-TTS API)
 
 on:
-  schedule:
-    # 07:00 AM Vietnam time (00:00 UTC) every day
-    - cron: "0 0 * * *"
+  # Đã tạm tắt cron 7h sáng của style cũ (social-video) để chuyển hẳn sang video-ve-tay Full-screen.
+  # schedule:
+  #   - cron: "0 0 * * *"
   workflow_dispatch:
     inputs:
       mode:
