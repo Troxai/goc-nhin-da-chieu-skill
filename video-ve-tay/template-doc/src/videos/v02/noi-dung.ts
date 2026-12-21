@@ -90,5 +90,5 @@ export const board: Omit<BoardSpec, 'voice'> = {
   order: ORDER,
   draw,
   paper: paperFor(CELL),
-  ket: { cau: 's16', dong: [] },
+  loiKet: { cau: 's16' },
 };
