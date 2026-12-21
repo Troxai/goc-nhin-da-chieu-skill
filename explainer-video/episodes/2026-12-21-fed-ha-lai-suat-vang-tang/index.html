@@ -347,7 +347,7 @@ function sampleCamera(t) {
 }
 
 // --- DETERMINISTIC FRAME UPDATE ---
-function updateScene(t) {
+function updateScene(t, st) {
   // 1. Camera fly-through
   const cam = sampleCamera(t);
   camera.position.set(cam.pos[0], cam.pos[1], cam.pos[2]);
@@ -427,12 +427,16 @@ function updateScene(t) {
   const fade = ease(activeCue.t, activeCue.t + 0.25, t);
   elCallout.style.opacity = String(clamp(fade, 0.2, 1));
 
+  if (world.canvas.width !== st.W || world.canvas.height !== st.H) {
+    renderer.setSize(st.W, st.H, false);
+  }
+  camera.aspect = st.W / st.H;
+  camera.updateProjectionMatrix();
   renderer.render(scene, camera);
+  st.ctx.drawImage(world.canvas, 0, 0, st.W, st.H);
 }
 
-stage.onFrame((t) => updateScene(t));
-updateScene(0);
-stage.ready();
+stage.start((t, st) => updateScene(t, st));
 </script>
 </body>
 </html>
