@@ -446,9 +446,9 @@ const Material: React.FC = () => (
         <div style={{position: 'absolute', left: q.x - 1600, top: q.y, width: 3200, height: 1, background: 'rgba(239,226,196,.05)'}} />
       </React.Fragment>
     ))}
-    {/* Tape on exactly 2 stations: c02 (law book) & c06 (blueprint & helmet) */}
-    <Tape x={P[1].x - 150} y={P[1].y - 310} r={-6} />
-    <Tape x={P[5].x + 210} y={P[5].y - 255} r={5} w={160} />
+    {/* Tape on exactly 2 stations: c02 (law gavel) & c06 (hard hat) */}
+    <Tape x={P[1].x - 140} y={P[1].y - 295} r={-6} />
+    <Tape x={P[5].x + 205} y={P[5].y - 220} r={5} w={155} />
   </>
 );
 
@@ -509,28 +509,29 @@ const World: React.FC = () => {
         <Txt s={86} it align="center">LẬP <span style={{color: C.gold}}>QUỸ NHÀ Ở</span></Txt>
       </El>
       <El x={p[0].x} y={p[0].y - 365} at={0} kind="instant">
-        <Txt s={54} c={C.cream} w={800} align="center">CHO THUÊ KHÔNG VÌ LỢI NHUẬN</Txt>
+        <Txt s={48} c={C.cream} w={800} align="center">CHO THUÊ KHÔNG VÌ LỢI NHUẬN</Txt>
       </El>
-      <El x={p[0].x} y={p[0].y + 10} at={0} kind="fade">
+      <El x={p[0].x - 235} y={p[0].y + 110} at={0} kind="fade">
         <Cut
           src={`${DIR}/img/_cutout/c01.png`}
-          w={600}
-          h={600}
+          w={330}
+          h={780}
           tone={SEPIA}
           fill={ramp(f, T(0, 0.8), 65) * 0.72}
           fillColor={C.orange}
         />
       </El>
-      <El x={p[0].x} y={p[0].y + 390} at={Tf(0, 0.14)} kind="pop">
-        <div style={{background: 'rgba(18,17,16,.88)', border: `3px solid ${C.gold}`, padding: '18px 42px', borderRadius: 10, textAlign: 'center'}}>
-          <Txt s={30} w={800} c={C.mute} ls={4} align="center">CÓ HIỆU LỰC TỪ</Txt>
-          <Txt s={88} it c={C.gold} align="center">01/07/2027</Txt>
+      <El x={p[0].x + 175} y={p[0].y - 50} at={Tf(0, 0.14)} kind="pop">
+        <div style={{background: 'rgba(18,17,16,.9)', border: `3px solid ${C.gold}`, padding: '24px 34px', borderRadius: 10, textAlign: 'center', minWidth: 420}}>
+          <Txt s={28} w={800} c={C.mute} ls={4} align="center">CÓ HIỆU LỰC TỪ</Txt>
+          <Txt s={82} it c={C.gold} align="center">01/07/2027</Txt>
         </div>
       </El>
-      <El x={p[0].x} y={p[0].y + 565} at={Tf(0, 0.56)} kind="pop">
-        <div style={{textAlign: 'center'}}>
-          <Txt s={110} it c={C.cream} align="center"><Count to={191023} at={Tf(0, 0.56)} /> <span style={{fontSize: 48, color: C.orange}}>CĂN</span></Txt>
-          <Txt s={32} w={700} c={C.mute} ls={2} align="center">chỉ tiêu nhà cho thuê đến 2030</Txt>
+      <El x={p[0].x + 175} y={p[0].y + 210} at={Tf(0, 0.56)} kind="pop">
+        <div style={{background: 'rgba(24,22,20,.88)', borderLeft: `8px solid ${C.orange}`, padding: '22px 30px', borderRadius: 8, textAlign: 'left', minWidth: 420}}>
+          <Txt s={88} it c={C.cream}><Count to={191023} at={Tf(0, 0.56)} /></Txt>
+          <Txt s={38} w={900} c={C.orange}>CĂN CHO THUÊ</Txt>
+          <Txt s={28} w={700} up={false} c={C.mute}>chỉ tiêu cả nước đến năm 2030</Txt>
         </div>
       </El>
 
