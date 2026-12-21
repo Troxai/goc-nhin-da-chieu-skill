@@ -52,7 +52,7 @@ jobs:
       - name: Install system deps (ffmpeg) and python imaging deps
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q fonttools opencv-python-headless pillow numpy
+          pip install -q fonttools opencv-contrib-python-headless pillow numpy
 
       - name: Install Oswald-Bold and Caveat-Bold fonts for make_text.py
         run: |
