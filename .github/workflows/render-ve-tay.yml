@@ -56,13 +56,20 @@ jobs:
 
       - name: Install Oswald-Bold and Caveat-Bold fonts for make_text.py
         run: |
-          mkdir -p video-ve-tay/template-doc/fonts /tmp/gf_oswald /tmp/gf_caveat
-          curl -fSL -o /tmp/oswald.zip "https://fonts.google.com/download?family=Oswald"
-          unzip -q -o /tmp/oswald.zip -d /tmp/gf_oswald
-          cp /tmp/gf_oswald/static/Oswald-Bold.ttf video-ve-tay/template-doc/fonts/Oswald-Bold.ttf
-          curl -fSL -o /tmp/caveat.zip "https://fonts.google.com/download?family=Caveat"
-          unzip -q -o /tmp/caveat.zip -d /tmp/gf_caveat
-          cp /tmp/gf_caveat/static/Caveat-Bold.ttf video-ve-tay/template-doc/fonts/Caveat-Bold.ttf
+          mkdir -p video-ve-tay/template-doc/fonts
+          python3 - <<'PY'
+          import re, urllib.request
+          def dl(family, out_path):
+              url = f"https://fonts.googleapis.com/css2?family={family}:wght@700&subset=vietnamese"
+              req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/4.0"})
+              css = urllib.request.urlopen(req).read().decode("utf-8")
+              m = re.search(r"url\((https://fonts\.gstatic\.com/[^)]+\.ttf)\)", css)
+              assert m, f"No TTF found in CSS for {family}: {css[:200]}"
+              urllib.request.urlretrieve(m.group(1), out_path)
+              print("Downloaded", out_path, "from", m.group(1))
+          dl("Oswald", "video-ve-tay/template-doc/fonts/Oswald-Bold.ttf")
+          dl("Caveat", "video-ve-tay/template-doc/fonts/Caveat-Bold.ttf")
+          PY
           ls -lh video-ve-tay/template-doc/fonts/
 
       - name: Build handwritten text paths & mix.wav (template-doc)
