@@ -1,0 +1,24 @@
+{
+  "fonts": {
+    "title": "Oswald-Bold.ttf",
+    "hand": "Caveat-Bold.ttf"
+  },
+  "items": [
+    { "id": "a1", "text": "FED HẠ LÃI SUẤT", "font": "title", "size": 92 },
+    { "id": "a2", "text": "VÀNG LẬP ĐỈNH?", "font": "title", "size": 96 },
+    { "id": "a3", "text": "0% lãi suất vẫn hút tiền!", "font": "hand", "size": 62 },
+    { "id": "b1", "text": "CHI PHÍ CƠ HỘI", "font": "title", "size": 76 },
+    { "id": "b2", "text": "FED", "font": "title", "size": 36 },
+    { "id": "b3", "text": "5% → GIẢM", "font": "title", "size": 46 },
+    { "id": "b4", "text": "tiền rời két gửi → chảy sang vàng", "font": "hand", "size": 56 },
+    { "id": "c1", "text": "ĐỒNG USD YẾU", "font": "title", "size": 76 },
+    { "id": "c2", "text": "USD ↓  =  VÀNG RẺ HƠN", "font": "title", "size": 50 },
+    { "id": "c3", "text": "Châu Âu, Châu Á & NHTW gom mạnh", "font": "hand", "size": 56 },
+    { "id": "d1", "text": "NỖI LO LẠM PHÁT", "font": "title", "size": 76 },
+    { "id": "d2", "text": "Tiền in thêm được", "font": "hand", "size": 58 },
+    { "id": "d3", "text": "Vàng chỉ tăng ~2%/năm", "font": "hand", "size": 60 },
+    { "id": "e1", "text": "MẶT KHÁC: ĐỪNG FOMO!", "font": "title", "size": 68 },
+    { "id": "e2", "text": "-3–4%", "font": "title", "size": 42 },
+    { "id": "e3", "text": "chênh lệch mua bán ăn mòn lãi!", "font": "hand", "size": 56 }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "so": 1,
+  "nhom": "VÀNG",
+  "nguon": "Dữ liệu vĩ mô · Góc nhìn đa chiều",
+  "bia": ["FED HẠ LÃI", "*VÀNG* TĂNG?"],
+  "chuong": {
+    "A": { "nhan": "VĨ MÔ · VÀNG", "tua": "FED HẠ LÃI · *VÀNG* LẬP ĐỈNH?" },
+    "B": { "nhan": "CƠ CHẾ 1", "tua": "*CHI PHÍ* CƠ HỘI" },
+    "C": { "nhan": "CƠ CHẾ 2", "tua": "ĐỒNG *USD* SUY YẾU" },
+    "D": { "nhan": "CƠ CHẾ 3", "tua": "NỖI LO *LẠM PHÁT*" },
+    "E": { "nhan": "MẶT KHÁC", "tua": "ĐỪNG *FOMO* ĐU ĐỈNH!" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "HIỂU ĐÚNG *DÒNG TIỀN*" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "THEO DÕI ĐỂ *XEM THÊM*" },
+  "sentences": [
+    { "id": "s01", "text": "Mỗi lần Fed hạ lãi suất, giá vàng lại lập đỉnh mới. Tại sao vậy?" },
+    { "id": "s02", "text": "Vàng không trả lãi, không chia cổ tức, nhưng lại hút hàng trăm tỷ đô mỗi khi lãi suất giảm." },
+    { "id": "s03", "text": "Lý do đầu tiên nằm ở chi phí cơ hội của tiền gửi ngân hàng." },
+    { "id": "s04", "text": "Khi lãi suất cao năm phần trăm, gửi trái phiếu Mỹ ngồi yên vẫn có lời, nên ít người muốn giữ vàng." },
+    { "id": "s05", "text": "Nhưng khi Fed cắt lãi suất xuống, lợi suất trái phiếu giảm mạnh, sức hấp dẫn của tiền mặt lập tức tụt dốc." },
+    { "id": "s06", "text": "Dòng tiền lớn bắt đầu rút khỏi két gửi lãi để chảy sang tài sản trú ẩn là vàng." },
+    { "id": "s07", "text": "Lý do thứ hai là sức mạnh của đồng đô la Mỹ." },
+    { "id": "s08", "text": "Lãi suất Mỹ giảm thường khiến đồng đô la suy yếu so với các ngoại tệ khác." },
+    { "id": "s09", "text": "Vì vàng thế giới được định giá bằng đô la, nên đô la rẻ đi khiến vàng trở nên rẻ hơn với người mua toàn cầu." },
+    { "id": "s10", "text": "Lực cầu từ châu Âu, châu Á và các ngân hàng trung ương lập tức đẩy giá vàng đi lên." },
+    { "id": "s11", "text": "Lý do thứ ba: hạ lãi suất thường đi kèm nỗi lo lạm phát quay trở lại." },
+    { "id": "s12", "text": "Tiền giấy có thể in thêm, nhưng nguồn cung vàng khai thác mỗi năm chỉ tăng quanh hai phần trăm." },
+    { "id": "s13", "text": "Mặt khác, đừng vội thấy tin Fed hạ lãi suất là lao vào mua đuổi ngay lập tức." },
+    { "id": "s14", "text": "Thị trường thường đã phản ánh kỳ vọng từ nhiều tuần trước, nên đúng ngày công bố, giá vàng hay bị chốt lời ngắn hạn." },
+    { "id": "s15", "text": "Tại Việt Nam, chênh lệch mua bán vàng miếng còn có thể ăn mất ba đến bốn phần trăm ngay khi vừa xuống tiền." },
+    { "id": "s16", "text": "Hiểu đúng cơ chế dòng tiền giúp bạn giữ được bình tĩnh trước mọi cơn sốt. Theo dõi Góc nhìn đa chiều để xem thêm." }
+  ]
+}

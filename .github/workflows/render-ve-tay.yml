@@ -12,13 +12,13 @@ on:
           - template-doc
           - template
       composition:
-        description: "Composition ID (vd: V01 cho dọc, VideoVeTay cho ngang)"
+        description: "Composition ID (vd: V01, V02 cho dọc; VideoVeTay cho ngang)"
         required: true
-        default: "V01"
+        default: "V02"
       scale:
         description: "Scale render (0.5 = nháp nhanh, 1 = Full HD)"
         required: true
-        default: "0.5"
+        default: "1"
       frames:
         description: "Khoảng frame (để trống = render cả bài, vd: 0-150 để test nhanh)"
         required: false
@@ -27,6 +27,10 @@ on:
         description: "Xuất thêm ảnh bìa BIA-<comp>.jpg? (chỉ cho template-doc)"
         required: false
         default: "true"
+      voice_dir:
+        description: "Thư mục chứa timing.json + sNN.wav (tuỳ chọn, để tự ghép thành public/<id>/mix.wav)"
+        required: false
+        default: ""
 
 jobs:
   render:
@@ -40,8 +44,57 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Install system deps (ffmpeg)
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install system deps (ffmpeg) and fonttools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q fonttools
+
+      - name: Install Oswald-Bold and Caveat-Bold fonts for make_text.py
+        run: |
+          mkdir -p ~/.local/share/fonts
+          curl -sSL -o ~/.local/share/fonts/Oswald-Bold.ttf "https://github.com/google/fonts/raw/main/ofl/oswald/static/Oswald-Bold.ttf"
+          curl -sSL -o ~/.local/share/fonts/Caveat-Bold.ttf "https://github.com/google/fonts/raw/main/ofl/caveat/static/Caveat-Bold.ttf"
+
+      - name: Build handwritten text paths & mix.wav (template-doc)
+        if: ${{ github.event.inputs.template == 'template-doc' }}
+        env:
+          COMP_ID: ${{ github.event.inputs.composition }}
+          VOICE_DIR: ${{ github.event.inputs.voice_dir }}
+        run: |
+          VID_ID="$(echo "$COMP_ID" | tr '[:upper:]' '[:lower:]')"
+          cd video-ve-tay/template-doc
+          python3 tools/make_text.py src/data/textSpec.json src/data/text.json
+          if [ -f "src/videos/${VID_ID}/textSpec.json" ]; then
+            python3 tools/make_text.py "src/videos/${VID_ID}/textSpec.json" "src/videos/${VID_ID}/text.json"
+          fi
+          if [ -n "$VOICE_DIR" ]; then
+            mkdir -p "public/${VID_ID}"
+            python3 - "../../${VOICE_DIR}" "public/${VID_ID}/mix.wav" <<'PY'
+          import json, os, subprocess, sys
+          vdir, out_wav = sys.argv[1], sys.argv[2]
+          data = json.load(open(os.path.join(vdir, "timing.json"), encoding="utf-8"))
+          sil_lead = "/tmp/_sil_lead.wav"
+          sil_gap = "/tmp/_sil_gap.wav"
+          sil_tail = "/tmp/_sil_tail.wav"
+          subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", "0.40", sil_lead], check=True)
+          subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", "0.25", sil_gap], check=True)
+          subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", "2.00", sil_tail], check=True)
+          lst = "/tmp/_concat.txt"
+          with open(lst, "w", encoding="utf-8") as f:
+              f.write(f"file '{sil_lead}'\n")
+              for i, line in enumerate(data["lines"]):
+                  f.write(f"file '{os.path.abspath(os.path.join(vdir, line['id'] + '.wav'))}'\n")
+                  if i + 1 < len(data["lines"]):
+                      f.write(f"file '{sil_gap}'\n")
+              f.write(f"file '{sil_tail}'\n")
+          subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c:a", "pcm_s16le", out_wav], check=True)
+          PY
+          fi
 
       - name: Install Remotion dependencies
         working-directory: video-ve-tay/${{ github.event.inputs.template }}
