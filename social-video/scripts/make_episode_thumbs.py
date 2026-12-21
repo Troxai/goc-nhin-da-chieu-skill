@@ -51,8 +51,8 @@ def make_bg(W, H):
             y0 = (src.height - nh) // 2
             src = src.crop((0, y0, src.width, y0 + nh))
         src = src.resize((W, H), Image.LANCZOS)
-        src = ImageEnhance.Color(src).enhance(0.18)
-        src = ImageEnhance.Brightness(src).enhance(0.32)
+        src = ImageEnhance.Color(src).enhance(0.45)
+        src = ImageEnhance.Brightness(src).enhance(0.55)
         src = src.filter(ImageFilter.GaussianBlur(10))
         base = Image.alpha_composite(base, src.convert("RGBA"))
 
@@ -141,7 +141,7 @@ def render_one(W, H, out_path, is_tiktok=False):
         sh = Image.new("RGBA", c.size, (0, 0, 0, 180))
         sh.putalpha(sh_a)
         cx = (W - c.width) // 2
-        cy = int(H * (0.55 if not is_tiktok else 0.56))
+        cy = int(H * (0.54 if not is_tiktok else 0.55))
         im.alpha_composite(sh, (cx, cy + 16))
         im.alpha_composite(c, (cx, cy))
 
@@ -158,14 +158,14 @@ def render_one(W, H, out_path, is_tiktok=False):
         # Soft dark stroke/shadow for high legibility
         d.text((tx + 6, y + 8), ln, font=f, fill=(0, 0, 0, 210))
         d.text((tx, y), ln, font=f, fill=colors[i % len(colors)], stroke_width=3, stroke_fill=(14, 12, 10))
-        y += th + 30
+        y += th + 56
 
     # Red accent badge
     bf = fit_font(d, badge_str, W - 140, 56 if not is_tiktok else 50, 32)
     bb = d.textbbox((0, 0), badge_str, font=bf)
     bw, bh = bb[2] - bb[0], bb[3] - bb[1]
     bx = (W - bw) // 2
-    by = y + 18
+    by = y + 22
     pad_x, pad_y = 34, 18
     d.rounded_rectangle((bx - pad_x + 4, by + 8, bx + bw + pad_x + 4, by + bh + pad_y * 2 + 8), radius=14, fill=(0, 0, 0, 140))
     d.rounded_rectangle((bx - pad_x, by, bx + bw + pad_x, by + bh + pad_y * 2), radius=14, fill="#d6362b")
