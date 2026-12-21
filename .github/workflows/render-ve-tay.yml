@@ -56,9 +56,13 @@ jobs:
 
       - name: Install Oswald-Bold and Caveat-Bold fonts for make_text.py
         run: |
-          mkdir -p video-ve-tay/template-doc/fonts
-          curl -fSL -o video-ve-tay/template-doc/fonts/Oswald-Bold.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/oswald/static/Oswald-Bold.ttf"
-          curl -fSL -o video-ve-tay/template-doc/fonts/Caveat-Bold.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/caveat/static/Caveat-Bold.ttf"
+          mkdir -p video-ve-tay/template-doc/fonts /tmp/gf_oswald /tmp/gf_caveat
+          curl -fSL -o /tmp/oswald.zip "https://fonts.google.com/download?family=Oswald"
+          unzip -q -o /tmp/oswald.zip -d /tmp/gf_oswald
+          cp /tmp/gf_oswald/static/Oswald-Bold.ttf video-ve-tay/template-doc/fonts/Oswald-Bold.ttf
+          curl -fSL -o /tmp/caveat.zip "https://fonts.google.com/download?family=Caveat"
+          unzip -q -o /tmp/caveat.zip -d /tmp/gf_caveat
+          cp /tmp/gf_caveat/static/Caveat-Bold.ttf video-ve-tay/template-doc/fonts/Caveat-Bold.ttf
           ls -lh video-ve-tay/template-doc/fonts/
 
       - name: Build handwritten text paths & mix.wav (template-doc)
