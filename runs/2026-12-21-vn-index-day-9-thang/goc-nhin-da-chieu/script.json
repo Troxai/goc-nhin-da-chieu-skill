@@ -1,0 +1,88 @@
+{
+  "episode_id": "2026-12-21-vn-index-day-9-thang",
+  "title": "VN-Index rơi về đáy 9 tháng 1.618,66 điểm: Bóc tách cú giảm 24,67 điểm và phép thử 20 năm",
+  "structure": "dong_tien",
+  "voice": "Thanh Bình",
+  "lines": [
+    {
+      "id": "n1",
+      "chapter": "hook",
+      "station": 0,
+      "text_display": "Đóng cửa chiều 21/12/2026, VN-Index rơi về 1.618,66 điểm, mất 24,67 điểm, đáy thấp nhất 9 tháng. Nhưng con số thật sự đáng lo không nằm ở cú giảm hôm nay.",
+      "text_tts": "Đóng cửa chiều hai mươi mốt tháng mười hai năm hai nghìn không trăm hai mươi sáu, Vi en In đếch rơi về một nghìn sáu trăm mười tám phẩy sáu mươi sáu điểm, mất hai mươi tư phẩy sáu mươi bảy điểm, đáy thấp nhất chín tháng. Nhưng con số thật sự đáng lo không nằm ở cú giảm hôm nay.",
+      "visual": "Cutout c01 mũi tên chứng khoán lao dốc (SEPIA) + số lớn 1.618,66 điểm + tag đỏ -24,67 điểm (-1,5%) + nhãn đáy 9 tháng / -16% từ đỉnh"
+    },
+    {
+      "id": "n2",
+      "chapter": "breadth",
+      "station": 1,
+      "text_display": "Trước hết, nhìn vào độ rộng phiên đầu tuần: có lúc chỉ số bốc hơi hơn 33 điểm. Toàn sàn HOSE ghi nhận 270 mã giảm, gấp hơn 4 lần 63 mã tăng. Riêng rổ VN30 có 24 mã đỏ, kéo chỉ số mất 26,81 điểm.",
+      "text_tts": "Trước hết, nhìn vào độ rộng phiên đầu tuần: có lúc chỉ số bốc hơi hơn ba mươi ba điểm. Toàn sàn Hô xê ghi nhận hai trăm bảy mươi mã giảm, gấp hơn bốn lần sáu mươi ba mã tăng. Riêng rổ Vi en ba mươi có hai mươi tư mã đỏ, kéo chỉ số mất hai mươi sáu phẩy tám mươi mốt điểm.",
+      "visual": "Cutout c02 màn hình giao dịch đỏ rực (SEPIA) + thanh đối chiếu 270 mã giảm vs 63 mã tăng (>4x) + thẻ VN30 1.709,03 điểm (24 đỏ / 5 xanh)"
+    },
+    {
+      "id": "n3",
+      "chapter": "history",
+      "station": 2,
+      "text_display": "Với phiên thứ năm giảm liên tiếp này, VN-Index đang thấp hơn cuối tháng 11 hơn 2%, tức khoảng 34 điểm. Nếu hết tháng vẫn dưới 1.652,64 điểm, thị trường sẽ có 4 tháng giảm cuối năm liên tiếp — điều chưa từng xảy ra suốt 20 năm qua từ năm 2006.",
+      "text_tts": "Với phiên thứ năm giảm liên tiếp này, Vi en In đếch đang thấp hơn cuối tháng mười một hơn hai phần trăm, tức khoảng ba mươi tư điểm. Nếu hết tháng vẫn dưới một nghìn sáu trăm năm mươi hai phẩy sáu mươi tư điểm, thị trường sẽ có bốn tháng giảm cuối năm liên tiếp, điều chưa từng xảy ra suốt hai mươi năm qua từ năm hai nghìn không trăm linh sáu.",
+      "visual": "Cutout c03 lịch treo tường và đồng hồ cát (SEPIA, có dán Tape) + biểu đồ 4 tháng: T9 -3,47%, T10 -1,53%, T11 -5,11%, T12* -2,06% + dấu mốc 20 NĂM"
+    },
+    {
+      "id": "n4",
+      "chapter": "liquidity",
+      "station": 3,
+      "text_display": "Thực ra, nguyên nhân sâu xa nằm ở thanh khoản. Tổng giá trị HOSE hôm nay đạt 14.722 tỷ đồng, nhưng khớp lệnh thực chỉ khoảng 9.570 tỷ — hơn một phần ba là giao dịch thỏa thuận. Bình quân tháng 12 đã giảm hơn 60% so với đỉnh 38.643 tỷ tháng 1.",
+      "text_tts": "Thực ra, nguyên nhân sâu xa nằm ở thanh khoản. Tổng giá trị Hô xê hôm nay đạt mười bốn nghìn bảy trăm hai mươi hai tỷ đồng, nhưng khớp lệnh thực chỉ khoảng chín nghìn năm trăm bảy mươi tỷ, hơn một phần ba là giao dịch thỏa thuận. Bình quân tháng mười hai đã giảm hơn sáu mươi phần trăm so với đỉnh ba mươi tám nghìn sáu trăm bốn mươi ba tỷ tháng một.",
+      "visual": "Cutout c04 bình thủy tinh cạn dần (SEPIA, có fill màu cam dâng ~35% minh họa thỏa thuận) + cột so sánh T1 38.643 tỷ vs T12 ~15.000 tỷ (-61%)"
+    },
+    {
+      "id": "n5",
+      "chapter": "flow_surface",
+      "station": 4,
+      "text_display": "Nhiều nhà đầu tư nghĩ cú rơi hôm nay chủ yếu do khối ngoại tháo chạy. Đúng là nhà đầu tư nước ngoài quay lại bán ròng khoảng 765 tỷ đồng trên sàn HOSE, khiến tâm lý cuối phiên càng nặng nề.",
+      "text_tts": "Nhiều nhà đầu tư nghĩ cú rơi hôm nay chủ yếu do khối ngoại tháo chạy. Đúng là nhà đầu tư nước ngoài quay lại bán ròng khoảng bảy trăm sáu mươi lăm tỷ đồng trên sàn Hô xê, khiến tâm lý cuối phiên càng nặng nề.",
+      "visual": "Cutout c05 nhà đầu tư cá nhân trầm ngâm cầm điện thoại (BW, không tô màu dâng) + nhãn lớn 765 tỷ đồng bán ròng HOSE"
+    },
+    {
+      "id": "n6",
+      "chapter": "flow_deep",
+      "station": 5,
+      "text_display": "Nhưng bóc tách bên trong lại thấy câu chuyện khác. Gần 525 tỷ đồng, tức gần 70% lực bán ròng, chỉ tập trung ở một mã VJC qua thỏa thuận — vậy mà VJC vẫn tăng 3,6%. Phần còn lại chỉ khoảng 240 tỷ, trong khi FPT và VNM vẫn được gom ròng trên 100 tỷ mỗi mã.",
+      "text_tts": "Nhưng bóc tách bên trong lại thấy câu chuyện khác. Gần năm trăm hai mươi lăm tỷ đồng, tức gần bảy mươi phần trăm lực bán ròng, chỉ tập trung ở một mã Vê Giê Xê qua thỏa thuận, vậy mà Vê Giê Xê vẫn tăng ba phẩy sáu phần trăm. Phần còn lại chỉ khoảng hai trăm bốn mươi tỷ, trong khi Ép Pê Tê và Vê En Em vẫn được gom ròng trên một trăm tỷ mỗi mã.",
+      "visual": "Cutout c06 mô hình máy bay bên cặp tài liệu thỏa thuận (SEPIA, có dán Tape) + vòng tròn 68,6% VJC (-525 tỷ) vs 240 tỷ còn lại + 2 thẻ xanh FPT +114 tỷ, VNM +100 tỷ"
+    },
+    {
+      "id": "n7",
+      "chapter": "rates",
+      "station": 6,
+      "text_display": "Vậy tiền nội đang đi đâu? Theo phân tích của Chứng khoán ACB trên VnExpress, lãi suất huy động tăng liên tục khiến kênh gửi tiết kiệm cạnh tranh mạnh hơn. Gửi ngân hàng an toàn hơn đã kéo chi phí cơ hội của cổ phiếu lên cao, giữ chân dòng tiền đứng ngoài.",
+      "text_tts": "Vậy tiền nội đang đi đâu? Theo phân tích của Chứng khoán A Xê Bê trên Vê en Ích pét, lãi suất huy động tăng liên tục khiến kênh gửi tiết kiệm cạnh tranh mạnh hơn. Gửi ngân hàng an toàn hơn đã kéo chi phí cơ hội của cổ phiếu lên cao, giữ chân dòng tiền đứng ngoài.",
+      "visual": "Cutout c07 cửa két sắt ngân hàng (SEPIA) + sơ đồ mũi tên dòng tiền 3 bước: Tiền nhàn rỗi → Lãi suất huy động hấp dẫn → Thanh khoản cổ phiếu 7 tháng giảm"
+    },
+    {
+      "id": "n8",
+      "chapter": "contrast",
+      "station": 7,
+      "text_display": "Bức tranh vì thế phân hóa rất mạnh. Dù nhóm ngân hàng, bất động sản như VPB giảm 4,3%, TCB mất 3,7%, VHM giảm 3,6% hay PNJ giảm sàn, vẫn có KLB tăng trần 19 phiên liên tiếp. Trong khi đó, theo MBS, tháng 12 thường có xác suất tăng 60% và Phố Wall vừa bật mạnh.",
+      "text_tts": "Bức tranh vì thế phân hóa rất mạnh. Dù nhóm ngân hàng, bất động sản như Vê Pê Bê giảm bốn phẩy ba phần trăm, Tê Xê Bê mất ba phẩy bảy phần trăm, Vê Hát Em giảm ba phẩy sáu phần trăm hay Pê En Giê giảm sàn, vẫn có Ca En Bê tăng trần mười chín phiên liên tiếp. Trong khi đó, theo Em Bê Ét, tháng mười hai thường có xác suất tăng sáu mươi phần trăm và Phố Uôn vừa bật mạnh.",
+      "visual": "Cutout c08 chuyên gia phân tích nữ (BW, không tô màu dâng) + bảng phân hóa đỏ/xanh (VPB -4,3%, TCB -3,7%, VHM -3,6% vs KLB 19 phiên trần) + badge Phố Wall S&P 500 +5,9% / T12 60%"
+    },
+    {
+      "id": "mk",
+      "chapter": "mat_khac",
+      "station": 8,
+      "text_display": "Mặt khác, vẫn có ba rủi ro rất thật. Một là VN-Index đã nằm dưới cả đường trung bình 5, 20 và 50 phiên; nếu mất vùng 1.580 đến 1.600 điểm, lực bán có thể mạnh thêm. Hai là theo thống kê VnDirect trên VnEconomy, lũy kế 10 tháng khối ngoại đã bán ròng 121.900 tỷ đồng, các quỹ ETF Việt Nam bị rút hơn 7.200 tỷ, ngược chiều làn sóng ETF toàn cầu hút 348 tỷ đô riêng tháng 10. Ba là định giá P/E 10,4 lần dù thấp hơn trung bình năm 13,5 lần vẫn chưa đảm bảo đã tạo đáy khi lợi suất Mỹ gần 5%.",
+      "text_tts": "Mặt khác, vẫn có ba rủi ro rất thật. Một là Vi en In đếch đã nằm dưới cả đường trung bình năm, hai mươi và năm mươi phiên; nếu mất vùng một nghìn năm trăm tám mươi đến một nghìn sáu trăm điểm, lực bán có thể mạnh thêm. Hai là theo thống kê Vê En Đai rếch trên Vê En I cô nô mi, lũy kế mười tháng khối ngoại đã bán ròng một trăm hai mươi mốt nghìn chín trăm tỷ đồng, các quỹ E Tê Ép Việt Nam bị rút hơn bảy nghìn hai trăm tỷ, ngược chiều làn sóng E Tê Ép toàn cầu hút ba trăm bốn mươi tám tỷ đô riêng tháng mười. Ba là định giá Pê trên E mười phẩy bốn lần dù thấp hơn trung bình năm mười ba phẩy năm lần vẫn chưa đảm bảo đã tạo đáy khi lợi suất Mỹ gần năm phần trăm.",
+      "visual": "Nền đỏ đô #2e0f0f + chữ dọc MẶT KHÁC + 3 thẻ rủi ro: Hỗ trợ cứng 1.580–1.600 đ (dưới MA5/20/50), Ngoại bán 121.900 tỷ & ETF rút 7.233 tỷ (10T), P/E 10,4x vs lợi suất Mỹ ~5%"
+    },
+    {
+      "id": "n9",
+      "chapter": "closing",
+      "station": 9,
+      "text_display": "Trong hai tuần cuối năm, bạn nghiêng về kịch bản VN-Index giữ vững mốc 1.600 điểm để tránh chuỗi 4 tháng giảm đầu tiên sau 20 năm, hay thanh khoản sẽ còn tiếp tục đứng ngoài? Bình luận bên dưới và theo dõi Góc Nhìn Đa Chiều lúc 08:00 và 19:00 mỗi ngày nhé.",
+      "text_tts": "Trong hai tuần cuối năm, bạn nghiêng về kịch bản Vi en In đếch giữ vững mốc một nghìn sáu trăm điểm để tránh chuỗi bốn tháng giảm đầu tiên sau hai mươi năm, hay thanh khoản sẽ còn tiếp tục đứng ngoài? Bình luận bên dưới và theo dõi Góc Nhìn Đa Chiều lúc tám giờ và mười chín giờ mỗi ngày nhé.",
+      "visual": "Câu hỏi kết nhấn cam/kem + thẻ tóm tắt 3 dòng (1.618,66 đ / -61% thanh khoản / 68,6% VJC) + badge 08:00 & 19:00 + disclaimer chữ nhỏ + outro logo chính thức"
+    }
+  ]
+}
