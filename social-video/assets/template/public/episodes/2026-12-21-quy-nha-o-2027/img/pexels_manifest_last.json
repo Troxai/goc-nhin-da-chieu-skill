@@ -1,82 +1,52 @@
 [
   {
     "id": "c01",
-    "pexels_id": 4082527,
-    "query": "modern residential apartment building exterior facade architecture",
-    "url": "https://www.pexels.com/photo/stylish-geometric-building-with-glass-balconies-4082527/",
-    "photographer": "Vlad Chețan",
-    "alt": "From below facade of contemporary building with geometric pattern and glass balconies against cloudless blue sky",
+    "pexels_id": 36569231,
+    "query": "tall modern apartment tower against blue sky",
+    "url": "https://www.pexels.com/photo/modern-high-rise-building-with-blooming-flowers-36569231/",
+    "photographer": "Soumalya Halder",
+    "alt": "Tall modern building in India with pink flowers in the foreground under clear blue sky.",
     "width": 4000,
     "height": 6000
   },
   {
     "id": "c02",
-    "pexels_id": 5668882,
-    "query": "wooden gavel law book isolated minimal",
-    "url": "https://www.pexels.com/photo/justice-scales-and-gavel-on-wooden-surface-5668882/",
-    "photographer": "Sora Shimazaki",
-    "alt": "From above of judicial symbols consisting of Scales of Justice and small judge hammer with curly handle",
-    "width": 4000,
-    "height": 6000
-  },
-  {
-    "id": "c03",
-    "pexels_id": 3656188,
-    "query": "architectural scale model apartment buildings white",
-    "url": "https://www.pexels.com/photo/a-high-raised-concrete-building-3656188/",
-    "photographer": "Engin Akyurt",
-    "alt": "Close-up image of a modern residential building model, showcasing urban architecture.",
-    "width": 6048,
-    "height": 4032
-  },
-  {
-    "id": "c04",
-    "pexels_id": 4586139,
-    "query": "elevated urban metro train skyline city bridge",
-    "url": "https://www.pexels.com/photo/train-going-over-a-bridge-4586139/",
-    "photographer": "Celil DOĞAN",
-    "alt": "A train on an elevated bridge in Istanbul highlights urban transportation.",
-    "width": 6000,
-    "height": 3376
-  },
-  {
-    "id": "c05",
-    "pexels_id": 38079948,
-    "query": "young asian family parents child standing full body studio",
-    "url": "https://www.pexels.com/photo/happy-family-portrait-with-baby-smiling-38079948/",
-    "photographer": "Krishna Kids  Photography",
-    "alt": "A joyful family portrait featuring a father, mother, and smiling baby in coordinated black outfits.",
-    "width": 4672,
-    "height": 7008
+    "pexels_id": 37732186,
+    "query": "wooden judge gavel isolated dark background",
+    "url": "https://www.pexels.com/photo/judge-s-wooden-gavel-on-desk-close-up-37732186/",
+    "photographer": "SHOX ART",
+    "alt": "Close-up image of a wooden gavel held by hand on a desk in a courtroom setting.",
+    "width": 5184,
+    "height": 3888
   },
   {
     "id": "c06",
-    "pexels_id": 4872040,
-    "query": "architect blueprint roll hard hat safety helmet",
-    "url": "https://www.pexels.com/photo/woman-wearing-a-safety-helmet-at-the-office-4872040/",
-    "photographer": "Gustavo Fring",
-    "alt": "Smiling female architect in hard hat holding blueprints in modern office setting.",
-    "width": 3840,
-    "height": 5760
+    "pexels_id": 41616513,
+    "query": "yellow hard hat safety helmet construction",
+    "url": "https://www.pexels.com/photo/yellow-hard-hat-on-coal-pile-industrial-setting-41616513/",
+    "photographer": "Oğuzhan Albuz",
+    "alt": "Yellow hard hat resting on coal, symbolizing mining and industry themes.",
+    "width": 4160,
+    "height": 6240
   },
   {
     "id": "c07",
-    "pexels_id": 1254655,
-    "query": "antique brass balance scale studio minimal",
-    "url": "https://www.pexels.com/photo/tea-cup-and-saucer-1254655/",
-    "photographer": "Eneida Nieves",
-    "alt": "Rustic setup with coffee beans, antique scale, and vintage brass accents creating a cozy atmosphere.",
-    "width": 4016,
-    "height": 6016
+    "pexels_id": 6077430,
+    "query": "gold scales of justice statue dark background",
+    "url": "https://www.pexels.com/photo/close-up-shot-of-a-figurine-6077430/",
+    "photographer": "KATRIN  BOLOVTSOVA",
+    "alt": "Dramatic lighting on Lady Justice figurine, symbolizing law and fairness.",
+    "width": 3648,
+    "height": 5472
   },
   {
     "id": "c08",
-    "pexels_id": 10509289,
-    "query": "brass padlock house key close up isolated",
-    "url": "https://www.pexels.com/photo/padlocks-hanging-on-rusty-chain-link-fence-10509289/",
-    "photographer": "Arturo A",
-    "alt": "Detailed shot of brass padlocks on a rusty chain link fence, captured outdoors.",
-    "width": 4000,
-    "height": 6000
+    "pexels_id": 37003191,
+    "query": "house key metal keychain hand door",
+    "url": "https://www.pexels.com/photo/close-up-of-keys-in-a-hand-in-oghuz-37003191/",
+    "photographer": "Zulfugar Karimov",
+    "alt": "Detailed black and white photo of keys held in a hand, emphasizing texture and detail.",
+    "width": 6000,
+    "height": 4000
   }
 ]
