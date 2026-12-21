@@ -1,0 +1,44 @@
+{
+  "lines": [
+    {
+      "id": "n3",
+      "chapter": "history",
+      "station": 2,
+      "text_display": "Sau 5 phiên giảm liên tiếp, VN-Index đã thấp hơn cuối tháng 11 hơn 2%. Nếu chốt năm dưới 1.652,64 điểm, thị trường sẽ giảm 4 tháng cuối năm liền — lần đầu tiên trong 20 năm từ 2006.",
+      "text_tts": "Sau năm phiên giảm liên tiếp, Vi en In đếch đã thấp hơn cuối tháng mười một hơn hai phần trăm. Nếu chốt năm dưới một nghìn sáu trăm năm mươi hai điểm, thị trường sẽ giảm bốn tháng cuối năm liền, lần đầu tiên trong hai mươi năm từ năm hai nghìn không trăm linh sáu.",
+      "visual": "Cutout c03 lịch treo tường và đồng hồ cát (SEPIA, có dán Tape) + biểu đồ 4 tháng: T9 -3,47%, T10 -1,53%, T11 -5,11%, T12* -2,06% + dấu mốc 20 NĂM"
+    },
+    {
+      "id": "n4",
+      "chapter": "liquidity",
+      "station": 3,
+      "text_display": "Gốc rễ nằm ở thanh khoản: HOSE đạt 14.722 tỷ đồng, nhưng khớp lệnh thực chỉ 9.570 tỷ — hơn một phần ba là thỏa thuận. Thanh khoản tháng 12 đã giảm hơn 60% so với đỉnh tháng 1.",
+      "text_tts": "Gốc rễ nằm ở thanh khoản: Hô xê đạt mười bốn nghìn bảy trăm tỷ đồng, nhưng khớp lệnh thực chỉ chín nghìn năm trăm bảy mươi tỷ, hơn một phần ba là thỏa thuận. Thanh khoản tháng mười hai đã giảm hơn sáu mươi phần trăm so với đỉnh tháng một.",
+      "visual": "Cutout c04 bình thủy tinh cạn dần (SEPIA, có fill màu cam dâng ~35% minh họa thỏa thuận) + cột so sánh T1 38.643 tỷ vs T12 ~15.000 tỷ (-61%)"
+    },
+    {
+      "id": "n6",
+      "chapter": "flow_deep",
+      "station": 5,
+      "text_display": "Nhưng bóc tách ra thì khác: gần 525 tỷ đồng, tức gần 70% lực bán ròng, chỉ dồn vào mã VJC qua thỏa thuận — dù VJC vẫn tăng 3,6%. Phần còn lại khoảng 240 tỷ, còn FPT và VNM vẫn được gom trên 100 tỷ.",
+      "text_tts": "Nhưng bóc tách ra thì khác: gần năm trăm hai mươi lăm tỷ, tức gần bảy mươi phần trăm lực bán ròng, chỉ dồn vào mã Vê Giê Xê qua thỏa thuận, dù nó vẫn tăng ba phẩy sáu phần trăm. Phần còn lại khoảng hai trăm bốn mươi tỷ, còn Ép Pê Tê và Vê En Em vẫn được gom trên một trăm tỷ.",
+      "visual": "Cutout c06 mô hình máy bay bên cặp tài liệu thỏa thuận (SEPIA, có dán Tape) + vòng tròn 68,6% VJC (-525 tỷ) vs 240 tỷ còn lại + 2 thẻ xanh FPT +114 tỷ, VNM +100 tỷ"
+    },
+    {
+      "id": "n8",
+      "chapter": "contrast",
+      "station": 7,
+      "text_display": "Thị trường vì thế phân hóa gắt: VPB mất 4,3%, TCB giảm 3,7%, PNJ giảm sàn, nhưng KLB vẫn trần 19 phiên liền. Trong khi đó, theo MBS, tháng 12 thường tăng 60% xác suất và Phố Wall vừa bật mạnh.",
+      "text_tts": "Thị trường vì thế phân hóa gắt: Vê Pê Bê mất bốn phẩy ba phần trăm, Tê Xê Bê giảm ba phẩy bảy phần trăm, Pê En Giê giảm sàn, nhưng Ca En Bê vẫn trần mười chín phiên liền. Trong khi đó, theo Em Bê Ét, tháng mười hai thường có xác suất tăng sáu mươi phần trăm và Phố Uôn vừa bật mạnh.",
+      "visual": "Cutout c08 chuyên gia phân tích nữ (BW, không tô màu dâng) + bảng phân hóa đỏ/xanh (VPB -4,3%, TCB -3,7%, VHM -3,6% vs KLB 19 phiên trần) + badge Phố Wall S&P 500 +5,9% / T12 60%"
+    },
+    {
+      "id": "mk",
+      "chapter": "mat_khac",
+      "station": 8,
+      "text_display": "Mặt khác, vẫn có ba rủi ro lớn. Một là VN-Index dưới cả MA5, MA20, MA50; thủng 1.580 đến 1.600 điểm lực bán có thể mạnh thêm. Hai là theo VnDirect, 10 tháng khối ngoại rút 121.900 tỷ, ETF rút 7.200 tỷ, ngược làn sóng ETF toàn cầu hút 348 tỷ đô tháng 10. Ba là P/E 10,4 lần chưa chắc tạo đáy khi lợi suất Mỹ gần 5%.",
+      "text_tts": "Mặt khác, vẫn có ba rủi ro lớn. Một là chỉ số dưới cả đường năm, hai mươi và năm mươi phiên; thủng một nghìn sáu trăm điểm, lực bán có thể mạnh thêm. Hai là theo Vê En Đai rếch, mười tháng khối ngoại rút gần một trăm hai mươi hai nghìn tỷ, quỹ E Tê Ép rút hơn bảy nghìn hai trăm tỷ, ngược làn sóng toàn cầu hút ba trăm bốn mươi tám tỷ đô. Ba là Pê trên E mười phẩy bốn lần chưa chắc tạo đáy khi lợi suất Mỹ gần năm phần trăm.",
+      "visual": "Nền đỏ đô #2e0f0f + chữ dọc MẶT KHÁC + 3 thẻ rủi ro: Hỗ trợ cứng 1.580–1.600 đ (dưới MA5/20/50), Ngoại bán 121.900 tỷ & ETF rút 7.233 tỷ (10T), P/E 10,4x vs lợi suất Mỹ ~5%"
+    }
+  ]
+}
