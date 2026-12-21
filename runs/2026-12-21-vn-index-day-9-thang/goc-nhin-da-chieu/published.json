@@ -1,0 +1,30 @@
+{
+  "episode_id": "2026-12-21-vn-index-day-9-thang",
+  "date_vn": "2026-12-21",
+  "slot": "evening",
+  "duration_sec": 143.43,
+  "drive_folder_id": "1smV70CXGAGDQwaoEmHY95wXuCZni40vj",
+  "drive_folder_url": "https://drive.google.com/drive/folders/1smV70CXGAGDQwaoEmHY95wXuCZni40vj",
+  "video_file_id": "1lbPqYVh-tBlLF3x5VVmHw6hMV22I3k15",
+  "video_url": "https://drive.google.com/file/d/1lbPqYVh-tBlLF3x5VVmHw6hMV22I3k15/view",
+  "published": [
+    {
+      "platform": "youtube",
+      "id": "xx-0CIy5GvI",
+      "url": "https://youtube.com/shorts/xx-0CIy5GvI",
+      "privacy": "public",
+      "thumbnail_uploaded": true,
+      "run_id": 50794472769,
+      "at": "2026-12-21T11:52:16Z"
+    },
+    {
+      "platform": "facebook",
+      "id": "1432510145414254",
+      "url": "https://facebook.com/reel/1432510145414254/",
+      "video_state": "PUBLISHED",
+      "thumbnail_uploaded": true,
+      "run_id": 50794476802,
+      "at": "2026-12-21T11:52:20Z"
+    }
+  ]
+}
