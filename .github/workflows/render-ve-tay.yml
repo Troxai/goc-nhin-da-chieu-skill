@@ -49,16 +49,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install system deps (ffmpeg) and fonttools
+      - name: Install system deps (ffmpeg) and python imaging deps
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q fonttools
+          pip install -q fonttools opencv-python-headless pillow numpy
 
       - name: Install Oswald-Bold and Caveat-Bold fonts for make_text.py
         run: |
           mkdir -p ~/.local/share/fonts
+          sudo mkdir -p /usr/share/fonts/truetype/custom
           curl -sSL -o ~/.local/share/fonts/Oswald-Bold.ttf "https://github.com/google/fonts/raw/main/ofl/oswald/static/Oswald-Bold.ttf"
           curl -sSL -o ~/.local/share/fonts/Caveat-Bold.ttf "https://github.com/google/fonts/raw/main/ofl/caveat/static/Caveat-Bold.ttf"
+          sudo cp ~/.local/share/fonts/Oswald-Bold.ttf ~/.local/share/fonts/Caveat-Bold.ttf /usr/share/fonts/truetype/custom/
+          fc-cache -f
 
       - name: Build handwritten text paths & mix.wav (template-doc)
         if: ${{ github.event.inputs.template == 'template-doc' }}
