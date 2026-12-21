@@ -1,0 +1,82 @@
+[
+  {
+    "id": "c01",
+    "queries": [
+      "modern residential apartment building exterior facade architecture",
+      "high rise apartment tower clean sky architecture",
+      "modern condominium building minimal facade"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c02",
+    "queries": [
+      "wooden gavel law book isolated minimal",
+      "hardcover law book gavel desk close up",
+      "brass apartment key house key chain isolated"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c03",
+    "queries": [
+      "architectural scale model apartment buildings white",
+      "miniature building model architecture studio",
+      "real estate apartment tower model closeup"
+    ],
+    "orientation": "landscape",
+    "pick": 0
+  },
+  {
+    "id": "c04",
+    "queries": [
+      "elevated urban metro train skyline city bridge",
+      "city metro railway viaduct apartment buildings",
+      "modern urban transit train overpass skyscrapers"
+    ],
+    "orientation": "landscape",
+    "pick": 0
+  },
+  {
+    "id": "c05",
+    "queries": [
+      "young asian family parents child standing full body studio",
+      "asian couple holding toddler walking white background",
+      "happy young asian parents child portrait standing"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c06",
+    "queries": [
+      "architect blueprint roll hard hat safety helmet",
+      "construction helmet rolled blueprints studio",
+      "yellow hard hat architectural plans isolated"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  },
+  {
+    "id": "c07",
+    "queries": [
+      "antique brass balance scale studio minimal",
+      "metal justice weighing scale isolated",
+      "vintage balance scale coins minimal"
+    ],
+    "orientation": "portrait",
+    "pick": 1
+  },
+  {
+    "id": "c08",
+    "queries": [
+      "brass padlock house key close up isolated",
+      "metal padlock with keys minimal studio",
+      "vintage padlock key ring security concept"
+    ],
+    "orientation": "portrait",
+    "pick": 0
+  }
+]

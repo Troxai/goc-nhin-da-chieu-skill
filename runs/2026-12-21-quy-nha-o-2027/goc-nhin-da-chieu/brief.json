@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-21",
+  "slot": "morning",
+  "channel": "goc-nhin-da-chieu",
+  "slug": "2026-12-21-quy-nha-o-2027",
+  "topic": "chinh_sach_nha_o",
+  "title": "Lập Quỹ nhà ở cho người chưa đủ tiền mua nhà: 191.023 căn cho thuê từ 1/7/2027",
+  "thesis": "Luật Nhà ở 2026 không chỉ mở rộng đường mua nhà ở xã hội mà lần đầu xoay trục sang an cư bằng đi thuê dài hạn qua Quỹ nhà ở phi lợi nhuận — nhưng bài toán sống còn là quỹ đất sạch, vốn tín dụng và tiến độ khi chỉ tiêu năm 2030 gấp hơn 3,3 lần năm 2026.",
+  "angle": "Phân tích bước ngoặt lập Quỹ nhà ở cho thuê không vì lợi nhuận từ 1/7/2027, đặt cạnh chỉ tiêu 191.023 căn, ưu đãi cho doanh nghiệp và 3 nút thắt thực thi.",
+  "checked_at": "2026-12-21T07:15:00+07:00",
+  "duplicate_check_14d": {
+    "checked_episodes": [
+      "2026-12-14_BDS-Lai-Vay-Esri",
+      "2026-12-14_Bitcoin-9-Tuan",
+      "2026-12-14_Lai-Vay-Tien-Phong",
+      "2026-12-14_Vang-SJC-Geo",
+      "2026-12-16_Thu-Hoi-Dat-Bo-Sung-3-Truong-Hop",
+      "2026-12-16_Thue-Dat-Bo-Hoang",
+      "2026-12-18_Chung-Cu-Ha-Noi-Giam-Gia",
+      "2026-12-18_Vang-SJC-Nguoc-Chieu-136-Trieu",
+      "2026-12-19_Dau-Gia-Thu-Thiem-18313-Ty",
+      "2026-12-19_Lai-Suat-Tiet-Kiem-91",
+      "2026-12-20_San-Bay-Long-Thanh-Lui-2027",
+      "2026-12-20_Ty-Gia-USD-Dinh-25725"
+    ],
+    "overlap": false
+  },
+  "numbers": [
+    {
+      "id": "num_effective_date",
+      "label": "Ngày Luật Nhà ở 2026 (56/2026/QH16) có hiệu lực",
+      "value": "01/07/2027",
+      "unit": "date",
+      "period": "thông qua 21/11/2026",
+      "source_urls": [
+        "https://vnexpress.net/lap-quy-nha-o-cho-nguoi-chua-du-tien-mua-nha-5157059.html",
+        "https://dantri.com.vn/thoi-su/sau-5-nam-nha-o-xa-hoi-chi-duoc-ban-cho-nguoi-du-dieu-kien-mua-20261121092159419.htm",
+        "https://luatvietnam.vn/linh-vuc-khac/diem-moi-cua-luat-nha-o-2026-so-56-2026-qh16-883-116849-article.html"
+      ]
+    },
+    {
+      "id": "num_structure",
+      "label": "Cấu trúc Luật Nhà ở 2026",
+      "value": "13 chương, 129 điều",
+      "unit": "chương/điều",
+      "period": "giảm 69 điều so với Luật 2023",
+      "source_urls": [
+        "https://dantri.com.vn/thoi-su/sau-5-nam-nha-o-xa-hoi-chi-duoc-ban-cho-nguoi-du-dieu-kien-mua-20261121092159419.htm",
+        "https://luatvietnam.vn/linh-vuc-khac/diem-moi-cua-luat-nha-o-2026-so-56-2026-qh16-883-116849-article.html",
+        "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/126753/tai-lieu-gioi-thieu-luat-nha-o-2026-luat-so-56-2026-qh16-ra-sao"
+      ]
+    },
+    {
+      "id": "num_nq303_total",
+      "label": "Tổng chỉ tiêu NOXH và nhà cho thuê 2026-2030 (NQ 303/NQ-CP)",
+      "value": 899857,
+      "unit": "căn",
+      "period": "2026-2030",
+      "source_urls": [
+        "https://luatvietnam.vn/tin-van-ban-moi/chinh-phu-giao-chi-tieu-phat-trien-gan-900-000-can-nha-o-xa-hoi-nha-o-cho-thue-giai-doan-2026-2030-186-113096-article.html",
+        "https://tienphong.vn/thi-truong-chung-cu-dang-buoc-vao-giai-doan-moi-post1904741.tpo",
+        "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Nghi-quyet-303-NQ-CP-2026-giao-chi-tieu-phat-trien-nha-o-xa-hoi-nha-o-cho-thue-cho-cac-dia-phuong-727440.aspx"
+      ]
+    },
+    {
+      "id": "num_nq303_sell",
+      "label": "Chỉ tiêu NOXH để bán, cho thuê mua 2026-2030",
+      "value": 708834,
+      "unit": "căn",
+      "period": "2026-2030 (~78,8%)",
+      "source_urls": [
+        "https://luatvietnam.vn/tin-van-ban-moi/chinh-phu-giao-chi-tieu-phat-trien-gan-900-000-can-nha-o-xa-hoi-nha-o-cho-thue-giai-doan-2026-2030-186-113096-article.html",
+        "https://tienphong.vn/thi-truong-chung-cu-dang-buoc-vao-giai-doan-moi-post1904741.tpo"
+      ]
+    },
+    {
+      "id": "num_nq303_rent",
+      "label": "Chỉ tiêu nhà ở cho thuê 2026-2030",
+      "value": 191023,
+      "unit": "căn",
+      "period": "2026-2030 (~21,2%)",
+      "source_urls": [
+        "https://vnexpress.net/lap-quy-nha-o-cho-nguoi-chua-du-tien-mua-nha-5157059.html",
+        "https://luatvietnam.vn/tin-van-ban-moi/chinh-phu-giao-chi-tieu-phat-trien-gan-900-000-can-nha-o-xa-hoi-nha-o-cho-thue-giai-doan-2026-2030-186-113096-article.html",
+        "https://tienphong.vn/thi-truong-chung-cu-dang-buoc-vao-giai-doan-moi-post1904741.tpo"
+      ]
+    },
+    {
+      "id": "num_hcm_hn",
+      "label": "Chỉ tiêu 2026-2030 tại TP.HCM và Hà Nội",
+      "value": "TP.HCM 181.257 / Hà Nội 84.000",
+      "unit": "căn",
+      "period": "2026-2030",
+      "source_urls": [
+        "https://luatvietnam.vn/tin-van-ban-moi/chinh-phu-giao-chi-tieu-phat-trien-gan-900-000-can-nha-o-xa-hoi-nha-o-cho-thue-giai-doan-2026-2030-186-113096-article.html",
+        "https://openbiz.vn/tin-tuc/nghi-quyet-303-899857-can-2026-2030/"
+      ]
+    },
+    {
+      "id": "num_rent_2026_vs_2030",
+      "label": "Chỉ tiêu nhà cho thuê năm 2026 vs năm 2030",
+      "value": "17.176 vs 57.852 (gấp 3,37 lần)",
+      "unit": "căn/năm",
+      "period": "2026 vs 2030 (NQ 303)",
+      "derived": true,
+      "source_urls": [
+        "https://baochinhphu.vn/hoan-thanh-gan-17000-can-nha-o-cho-thue-trong-nam-2026-102261106190929377.htm",
+        "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Nghi-quyet-303-NQ-CP-2026-giao-chi-tieu-phat-trien-nha-o-xa-hoi-nha-o-cho-thue-cho-cac-dia-phuong-727440.aspx"
+      ]
+    },
+    {
+      "id": "num_rent_2026_est",
+      "label": "Ước hoàn thành nhà cho thuê năm 2026",
+      "value": 16944,
+      "unit": "căn",
+      "period": "cả năm 2026 (99% kế hoạch)",
+      "source_urls": [
+        "https://baochinhphu.vn/hoan-thanh-gan-17000-can-nha-o-cho-thue-trong-nam-2026-102261106190929377.htm",
+        "https://mekongasean.vn/gan-17000-can-nha-o-cho-thue-du-kien-hoan-thanh-trong-nam-2026-61585.html"
+      ]
+    },
+    {
+      "id": "num_1m_plan_progress",
+      "label": "Tiến độ Đề án 1 triệu căn NOXH",
+      "value": "926.329 căn (226.019 đã hoàn thành)",
+      "unit": "căn",
+      "period": "báo cáo Bộ Xây dựng tháng 11/2026",
+      "source_urls": [
+        "https://baochinhphu.vn/hoan-thanh-gan-17000-can-nha-o-cho-thue-trong-nam-2026-102261106190929377.htm",
+        "https://xaydungchinhsach.chinhphu.vn/quy-dinh-moi-ve-ban-cho-thue-mua-cho-thue-nha-o-xa-hoi-119261220114758919.htm"
+      ]
+    },
+    {
+      "id": "num_credit_pack",
+      "label": "Gói tín dụng NOXH doanh nghiệp còn gặp vướng tiếp cận",
+      "value": 120000,
+      "unit": "tỷ đồng",
+      "period": "báo cáo Bộ Xây dựng tháng 11/2026",
+      "source_urls": [
+        "https://baochinhphu.vn/hoan-thanh-gan-17000-can-nha-o-cho-thue-trong-nam-2026-102261106190929377.htm"
+      ]
+    },
+    {
+      "id": "num_resale_lock",
+      "label": "Quy định bán lại NOXH sau 5 năm",
+      "value": "5 năm / 1 căn",
+      "unit": "năm / căn",
+      "period": "Điều 55 Luật Nhà ở 56/2026/QH16",
+      "source_urls": [
+        "https://xaydungchinhsach.chinhphu.vn/quy-dinh-moi-ve-ban-cho-thue-mua-cho-thue-nha-o-xa-hoi-119261220114758919.htm",
+        "https://dantri.com.vn/thoi-su/sau-5-nam-nha-o-xa-hoi-chi-duoc-ban-cho-nguoi-du-dieu-kien-mua-20261121092159419.htm"
+      ]
+    }
+  ],
+  "mat_khac": [
+    "Chỉ tiêu nhà cho thuê tăng dốc: từ 17.176 căn năm 2026 lên 57.852 căn năm 2030 (gấp hơn 3,3 lần), đòi hỏi quỹ đất sạch và ngân sách GPMB địa phương rất lớn.",
+    "Nút thắt vốn và chi phí: theo Bộ Xây dựng (tháng 11/2026), doanh nghiệp vẫn khó tiếp cận gói tín dụng 120.000 tỷ đồng, trong khi giá vật liệu và nhân công tăng, còn dự án cho thuê thu hồi vốn chậm và bị khóa trần giá.",
+    "Chưa có nghị định và tiến độ bàn giao thực tế còn khoảng cách: 226.019 trên 926.329 căn NOXH đang triển khai đã hoàn thành (~24,4%), và khung giá thuê chi tiết đang chờ Bộ Xây dựng hoàn thiện trước 1/7/2027."
+  ],
+  "closing_question": "Theo bạn, mô hình Quỹ nhà ở cho thuê từ 1/7/2027 có thực sự giúp người trẻ an cư, hay nút thắt quỹ đất và nguồn vốn sẽ làm chậm tốc độ cung ứng?"
+}

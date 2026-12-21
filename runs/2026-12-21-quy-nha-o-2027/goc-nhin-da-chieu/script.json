@@ -1,0 +1,88 @@
+{
+  "episode": "2026-12-21-quy-nha-o-2027",
+  "title": "Lập Quỹ nhà ở cho người chưa đủ tiền mua nhà: 191.023 căn cho thuê từ 1/7/2027",
+  "structure": "so",
+  "thesis": "Luật Nhà ở 2026 xoay trục từ chỉ hỗ trợ mua sang an cư bằng đi thuê dài hạn qua Quỹ nhà ở phi lợi nhuận, nhưng thử thách thật sự nằm ở quỹ đất, vốn và tốc độ gấp 3,3 lần đến 2030.",
+  "lines": [
+    {
+      "id": "n1",
+      "chapter": "hook",
+      "station": 0,
+      "text_display": "Từ 1/7/2027, người chưa đủ tiền mua nhà được thuê dài hạn từ Quỹ nhà ở địa phương, giá không vì lợi nhuận — với chỉ tiêu 191.023 căn cho thuê đến 2030.",
+      "text_tts": "Từ mồng một tháng bảy năm hai nghìn không trăm hai mươi bảy, người chưa đủ tiền mua nhà được thuê dài hạn từ Quỹ nhà ở địa phương, giá không vì lợi nhuận, với chỉ tiêu hơn một trăm chín mươi mốt nghìn căn cho thuê đến năm hai nghìn không trăm ba mươi.",
+      "visual": "Cutout c01 chung cư (SEPIA, fill cam dâng %) + mốc 1/7/2027 + số lớn 191.023 CĂN CHO THUÊ"
+    },
+    {
+      "id": "n2",
+      "chapter": "law",
+      "station": 1,
+      "text_display": "Đây là điểm nhấn trong Luật Nhà ở 2026 số 56/2026/QH16, thông qua ngày 21/11/2026. Luật gồm 13 chương, 129 điều — giảm 69 điều so với luật cũ — và dành riêng một chương cho nhà cho thuê.",
+      "text_tts": "Đây là điểm nhấn trong Luật Nhà ở mới, số năm mươi sáu, Quốc hội thông qua ngày hai mươi mốt tháng mười một. Luật gồm mười ba chương, một trăm hai mươi chín điều, giảm sáu mươi chín điều so với luật cũ, và dành riêng một chương cho nhà cho thuê.",
+      "visual": "Cutout c02 sách luật & chìa khóa (SEPIA, dán Tape) + 13 CHƯƠNG · 129 ĐIỀU + tag GIẢM 69 ĐIỀU"
+    },
+    {
+      "id": "n3",
+      "chapter": "targets",
+      "station": 2,
+      "text_display": "Theo Nghị quyết 303, giai đoạn 2026–2030 cả nước được giao 899.857 căn. Trong đó 708.834 căn bán hoặc thuê mua, còn 191.023 căn cho thuê — hơn 1/5 tổng chỉ tiêu.",
+      "text_tts": "Theo Nghị quyết ba trăm linh ba, giai đoạn hai nghìn không trăm hai mươi sáu đến hai nghìn không trăm ba mươi, cả nước được giao gần chín trăm nghìn căn. Trong đó hơn bảy trăm nghìn căn để bán hoặc thuê mua, còn một trăm chín mươi mốt nghìn căn cho thuê, hơn một phần năm tổng chỉ tiêu.",
+      "visual": "Cutout c03 mô hình cụm chung cư (SEPIA) + thanh chia 78,8% bán/thuê mua vs 21,2% cho thuê"
+    },
+    {
+      "id": "n4",
+      "chapter": "cities",
+      "station": 3,
+      "text_display": "Áp lực dồn về hai đô thị lớn: TP.HCM 181.257 căn, khoảng 1/5 cả nước; Hà Nội 84.000 căn. Đất ưu tiên gần giao thông công cộng, khu công nghiệp và đại học.",
+      "text_tts": "Áp lực dồn về hai đô thị lớn: thành phố Hồ Chí Minh hơn một trăm tám mươi mốt nghìn căn, khoảng một phần năm cả nước; Hà Nội tám mươi tư nghìn căn. Đất ưu tiên gần giao thông công cộng, khu công nghiệp và trường đại học.",
+      "visual": "Cutout c04 tuyến metro & cao ốc (SEPIA, fill xanh dâng %) + cột so sánh TP.HCM 181.257 vs Hà Nội 84.000"
+    },
+    {
+      "id": "n5",
+      "chapter": "priority",
+      "station": 4,
+      "text_display": "Ai được ưu tiên? Ngoài người có công, hộ nghèo và công chức, luật thêm gia đình có 2 con đẻ — có con sinh từ 1/7/2026 — và người độc thân nuôi con nhỏ. Hồ sơ vượt số căn sẽ bốc thăm.",
+      "text_tts": "Ai được ưu tiên? Ngoài người có công, hộ nghèo và công chức, luật thêm gia đình có từ hai con đẻ, có con sinh từ mồng một tháng bảy năm hai nghìn không trăm hai mươi sáu, và người độc thân nuôi con nhỏ. Hồ sơ vượt số căn sẽ bốc thăm.",
+      "visual": "Cutout c05 gia đình trẻ (BW, không tô màu dâng) + thẻ 2 CON ĐẺ · ĐỘC THÂN NUÔI CON · BỐC THĂM"
+    },
+    {
+      "id": "n6",
+      "chapter": "supply",
+      "station": 5,
+      "text_display": "Quỹ lấy nhà ở đâu? Ngoài xây mới, tỉnh được tiếp nhận nhà tái định cư, tài sản công bỏ trống để cải tạo cho thuê, hoặc mua lại căn hộ từ chủ đầu tư — tránh lãng phí nhà bỏ không.",
+      "text_tts": "Quỹ lấy nhà ở đâu? Ngoài xây mới, tỉnh được tiếp nhận nhà tái định cư, tài sản công bỏ trống để cải tạo cho thuê, hoặc mua lại căn hộ từ chủ đầu tư, tránh lãng phí nhà bỏ không.",
+      "visual": "Cutout c06 bản vẽ & mũ bảo hộ (SEPIA, dán Tape) + 3 nguồn: Xây mới, Tái định cư bỏ trống, Mua lại căn hộ"
+    },
+    {
+      "id": "n7",
+      "chapter": "developers",
+      "station": 6,
+      "text_display": "Với doanh nghiệp tư nhân, luật cho giao chủ đầu tư không qua đấu giá, miễn giảm tiền thuê đất và ưu đãi thuế. Chủ đầu tư được dành một phần sàn làm thương mại, nhưng giá thuê bị khóa trần.",
+      "text_tts": "Với doanh nghiệp tư nhân, luật cho giao chủ đầu tư không qua đấu giá, miễn giảm tiền thuê đất và ưu đãi thuế. Chủ đầu tư được dành một phần sàn làm thương mại để bù dòng tiền, nhưng giá thuê bị khóa trần.",
+      "visual": "Cutout c07 cán cân (SEPIA) + 2 cột: Ưu đãi (bỏ đấu giá, miễn đất, thuế) vs Ràng buộc (trần giá thuê, hạch toán riêng)"
+    },
+    {
+      "id": "n8",
+      "chapter": "resale",
+      "station": 7,
+      "text_display": "Ngược lại, việc bán lại nhà ở xã hội bị siết chặt: mỗi người tối đa 1 căn; trong 5 năm đầu bán tối đa bằng giá hợp đồng; sau 5 năm có sổ hồng vẫn chỉ được bán cho người đủ điều kiện.",
+      "text_tts": "Ngược lại, việc bán lại nhà ở xã hội bị siết chặt. Mỗi người tối đa một căn. Trong năm năm đầu chỉ bán bằng giá hợp đồng. Sau năm năm có sổ hồng vẫn chỉ được bán cho người đủ điều kiện.",
+      "visual": "Cutout c08 ổ khóa đồng & chìa khóa (SEPIA) + mốc TỐI ĐA 1 CĂN + dòng thời gian 0-5 năm / Sau 5 năm"
+    },
+    {
+      "id": "mk",
+      "chapter": "mat_khac",
+      "station": 8,
+      "text_display": "Mặt khác, từ luật ra nhà thật có 3 áp lực. Thứ nhất, chỉ tiêu nhà cho thuê tăng từ 17.176 căn năm 2026 (ước đạt 16.944 căn) lên 57.852 căn năm 2030, gấp 3,3 lần. Thứ hai, theo Bộ Xây dựng, doanh nghiệp vẫn vướng gói tín dụng 120.000 tỷ và giá vật liệu tăng. Thứ ba, mới có 226.019/926.329 căn NOXH đang triển khai hoàn thành — chưa tới 1/4 — và khung giá thuê vẫn chờ nghị định.",
+      "text_tts": "Mặt khác, từ luật ra nhà thật có ba áp lực. Thứ nhất, chỉ tiêu nhà cho thuê tăng từ hơn mười bảy nghìn căn năm hai nghìn không trăm hai mươi sáu, lên gần năm mươi tám nghìn căn năm hai nghìn không trăm ba mươi, gấp hơn ba phẩy ba lần. Thứ hai, theo Bộ Xây dựng, doanh nghiệp vẫn vướng gói tín dụng một trăm hai mươi nghìn tỷ đồng khi vật liệu tăng giá. Thứ ba, mới có hơn hai trăm hai mươi sáu nghìn trên chín trăm hai mươi sáu nghìn căn nhà ở xã hội đang triển khai hoàn thành, chưa tới một phần tư, còn khung giá thuê vẫn chờ nghị định.",
+      "visual": "Nền đỏ đô #2e0f0f + chữ dọc MẶT KHÁC + 3 thẻ số liệu: 17.176 -> 57.852 (3,37x), Gói 120.000 tỷ, 226.019/926.329 (24,4%)"
+    },
+    {
+      "id": "n9",
+      "chapter": "closing",
+      "station": 9,
+      "text_display": "Theo bạn, Quỹ nhà ở cho thuê từ 1/7/2027 có giúp người trẻ an cư, hay nút thắt đất sạch và vốn sẽ làm chậm tiến độ? Bình luận và theo dõi Góc Nhìn Đa Chiều lúc 08:00 & 19:00 mỗi ngày nhé.",
+      "text_tts": "Theo bạn, Quỹ nhà ở cho thuê từ mồng một tháng bảy năm hai nghìn không trăm hai mươi bảy có giúp người trẻ an cư, hay nút thắt đất sạch và vốn sẽ làm chậm tiến độ? Bình luận bên dưới và theo dõi Góc Nhìn Đa Chiều lúc tám giờ và mười chín giờ mỗi ngày nhé.",
+      "visual": "Câu hỏi kết khoanh từ khóa + thẻ tóm tắt 3 dòng + badge 08:00 & 19:00 MỖI NGÀY + disclaimer chữ nhỏ cuối khung + Outro logo"
+    }
+  ]
+}
