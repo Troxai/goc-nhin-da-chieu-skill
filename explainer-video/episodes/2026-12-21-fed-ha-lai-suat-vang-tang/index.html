@@ -339,7 +339,7 @@ function sampleCamera(t) {
   let i = 0;
   while (i < CAM_KEYS.length - 2 && CAM_KEYS[i + 1].t <= t) i++;
   const a = CAM_KEYS[i], b = CAM_KEYS[i + 1];
-  const u = smootherstep(clamp((t - a.t) / Math.max(0.001, b.t - a.t), 0, 1));
+  const u = smootherstep(0, 1, clamp((t - a.t) / Math.max(0.001, b.t - a.t), 0, 1));
   return {
     pos: [lerp(a.pos[0], b.pos[0], u), lerp(a.pos[1], b.pos[1], u), lerp(a.pos[2], b.pos[2], u)],
     look: [lerp(a.look[0], b.look[0], u), lerp(a.look[1], b.look[1], u), lerp(a.look[2], b.look[2], u)],
