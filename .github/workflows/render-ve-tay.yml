@@ -130,19 +130,21 @@ jobs:
           if [ -n "${{ github.event.inputs.frames }}" ]; then
             FRAMES_ARG="--frames=${{ github.event.inputs.frames }}"
           fi
+          set -o pipefail
           npx remotion render src/index.ts "${{ github.event.inputs.composition }}" "out/${{ github.event.inputs.composition }}.mp4" \
             --gl=swangle \
             --scale="${{ github.event.inputs.scale }}" \
-            $FRAMES_ARG
+            $FRAMES_ARG 2>&1 | tee /tmp/render.log
 
       - name: Render cover image (template-doc)
         if: ${{ github.event.inputs.template == 'template-doc' && github.event.inputs.render_cover == 'true' }}
         working-directory: video-ve-tay/template-doc
         run: |
+          set -o pipefail
           npx remotion still src/index.ts "BIA-${{ github.event.inputs.composition }}" "out/BIA-${{ github.event.inputs.composition }}.jpg" \
             --image-format=jpeg \
             --jpeg-quality=92 \
-            --gl=swangle
+            --gl=swangle 2>&1 | tee -a /tmp/render.log
 
       - name: Upload rendered artifacts
         uses: actions/upload-artifact@v4
@@ -152,7 +154,7 @@ jobs:
           retention-days: 7
 
       - name: Commit rendered outputs back to branch (optional)
-        if: ${{ github.event.inputs.commit_back == 'true' }}
+        if: ${{ success() && github.event.inputs.commit_back == 'true' }}
         env:
           TEMPLATE: ${{ github.event.inputs.template }}
           COMP_ID: ${{ github.event.inputs.composition }}
@@ -169,3 +171,16 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add "$DELIVER_DIR"
           git diff --cached --quiet || (git commit -m "Auto render-ve-tay (${COMP_ID})" && git push)
+
+      - name: Commit render failure log (optional)
+        if: ${{ failure() && github.event.inputs.commit_back == 'true' }}
+        env:
+          COMP_ID: ${{ github.event.inputs.composition }}
+          DELIVER_DIR: ${{ github.event.inputs.deliver_dir }}
+        run: |
+          mkdir -p "$DELIVER_DIR"
+          tail -n 200 /tmp/render.log > "$DELIVER_DIR/render-error.log" 2>/dev/null || echo "No render.log" > "$DELIVER_DIR/render-error.log"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "$DELIVER_DIR/render-error.log"
+          git diff --cached --quiet || (git commit -m "Auto render-ve-tay error log (${COMP_ID})" && git push)
