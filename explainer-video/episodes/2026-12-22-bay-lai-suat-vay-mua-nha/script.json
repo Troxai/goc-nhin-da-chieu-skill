@@ -1,0 +1,96 @@
+{
+  "title": "Bẫy lãi suất ưu đãi 7,5% vay mua nhà: Hết 24 tháng bay thêm 10 triệu/tháng!",
+  "channel": "Góc nhìn đa chiều",
+  "lines": [
+    {
+      "id": "s01",
+      "chapter": "A",
+      "text_display": "Vay mua nhà 2 tỷ tưởng mỗi tháng trả gần 21 triệu, đùng một cái sang tháng thứ 25, ngân hàng thu gần 31 triệu!",
+      "text_tts": "Vay mua nhà hai tỷ tưởng mỗi tháng trả gần hai mươi mốt triệu, đùng một cái sang tháng thứ hai mươi lăm, ngân hàng thu gần ba mươi mốt triệu!"
+    },
+    {
+      "id": "s02",
+      "chapter": "A",
+      "text_display": "Chẳng hề vay thêm một đồng nào — chỉ vì hai chữ hết ưu đãi mà tiền lãi tự động nhân đôi.",
+      "text_tts": "Chẳng hề vay thêm một đồng nào, chỉ vì hai chữ hết ưu đãi, mà tiền lãi tự động nhân đôi."
+    },
+    {
+      "id": "s03",
+      "chapter": "B",
+      "text_display": "Cầm 2,5 tỷ mua căn hộ 4,5 tỷ, nhiều gia đình ở Hà Nội chọn vay 2 tỷ trong 20 năm, gói cố định 7,5% mỗi năm.",
+      "text_tts": "Cầm hai phẩy năm tỷ mua căn hộ bốn phẩy năm tỷ, nhiều gia đình ở Hà Nội chọn vay hai tỷ trong hai mươi năm, gói cố định bảy phẩy năm phần trăm mỗi năm."
+    },
+    {
+      "id": "s04",
+      "chapter": "B",
+      "text_display": "Hai năm đầu nhẹ tênh: gốc 8,3 triệu cộng lãi 12,5 triệu, tổng gần 21 triệu mỗi tháng.",
+      "text_tts": "Hai năm đầu nhẹ tênh, gốc tám phẩy ba triệu cộng lãi mười hai phẩy năm triệu, tổng gần hai mươi mốt triệu mỗi tháng."
+    },
+    {
+      "id": "s05",
+      "chapter": "B",
+      "text_display": "Nhưng sang tháng 25, dư nợ vẫn còn 1,8 tỷ, lãi nhảy vọt lên thả nổi 15% — riêng tiền lãi đã ngốn 22,5 triệu, đẩy tổng trả lên gần 31 triệu!",
+      "text_tts": "Nhưng sang tháng hai mươi lăm, dư nợ vẫn còn một phẩy tám tỷ, lãi nhảy vọt lên thả nổi mười lăm phần trăm, riêng tiền lãi đã ngốn hai mươi hai phẩy năm triệu, đẩy tổng trả lên gần ba mươi mốt triệu!"
+    },
+    {
+      "id": "s06",
+      "chapter": "C",
+      "text_display": "Con số 7,5% hay thậm chí 5 đến 6% in to trên tờ rơi thật ra chỉ là lãi mồi ngắn hạn.",
+      "text_tts": "Con số bảy phẩy năm phần trăm hay thậm chí năm đến sáu phần trăm in to trên tờ rơi, thật ra chỉ là lãi mồi ngắn hạn."
+    },
+    {
+      "id": "s07",
+      "chapter": "C",
+      "text_display": "Hiệp hội Bất động sản TP.HCM vừa cảnh báo: nhiều ngân hàng chỉ ưu đãi 6 đến 12 tháng rồi thả nổi lên 16 đến 18% mỗi năm.",
+      "text_tts": "Hiệp hội Bất động sản thành phố Hồ Chí Minh vừa cảnh báo, nhiều ngân hàng chỉ ưu đãi sáu đến mười hai tháng, rồi thả nổi lên mười sáu đến mười tám phần trăm mỗi năm."
+    },
+    {
+      "id": "s08",
+      "chapter": "C",
+      "text_display": "Hết ưu đãi mới là lúc công thức thật lộ mặt: lãi cơ sở cộng biên độ từ 3,5% trở lên — lãi tiền gửi còn neo cao là người vay còn gồng.",
+      "text_tts": "Hết ưu đãi mới là lúc công thức thật lộ mặt, lãi cơ sở cộng biên độ từ ba phẩy năm phần trăm trở lên, lãi tiền gửi còn neo cao là người vay còn gồng."
+    },
+    {
+      "id": "s09",
+      "chapter": "D",
+      "text_display": "Mặt khác, cái bẫy lớn nhất của phần đông người vay nhỏ lẻ tại Việt Nam không nằm ở bảng lãi, mà nằm ở tâm lý quá lạc quan.",
+      "text_tts": "Mặt khác, cái bẫy lớn nhất của phần đông người vay nhỏ lẻ tại Việt Nam, không nằm ở bảng lãi, mà nằm ở tâm lý quá lạc quan."
+    },
+    {
+      "id": "s10",
+      "chapter": "D",
+      "text_display": "Cứ nhẩm lương vừa khít 21 triệu, đinh ninh 2 năm nữa sẽ tăng thu nhập hoặc bán lướt kiếm lời.",
+      "text_tts": "Cứ nhẩm lương vừa khít hai mươi mốt triệu, đinh ninh hai năm nữa sẽ tăng thu nhập, hoặc bán lướt kiếm lời."
+    },
+    {
+      "id": "s11",
+      "chapter": "D",
+      "text_display": "Ngờ đâu lãi vọt đúng lúc thị trường chậm lại: bán gấp thì khách ép giá mất vài trăm triệu, còn ôm tiếp thì cạn sạch tiền dự phòng!",
+      "text_tts": "Ngờ đâu lãi vọt đúng lúc thị trường chậm lại, bán gấp thì khách ép giá mất vài trăm triệu, còn ôm tiếp thì cạn sạch tiền dự phòng!"
+    },
+    {
+      "id": "s12",
+      "chapter": "E",
+      "text_display": "Nhiều gia đình còn phải bán cả cổ phiếu để xoay tiền trả lãi nhà mỗi tháng.",
+      "text_tts": "Nhiều gia đình còn phải bán cả cổ phiếu để xoay tiền trả lãi nhà mỗi tháng."
+    },
+    {
+      "id": "s13",
+      "chapter": "E",
+      "text_display": "Nếu có sẵn tiền dư, trả trước 500 triệu nợ gốc ở lãi 13% sẽ cắt ngay 5,4 triệu tiền lãi mỗi tháng.",
+      "text_tts": "Nếu có sẵn tiền dư, trả trước năm trăm triệu nợ gốc ở lãi mười ba phần trăm, sẽ cắt ngay năm phẩy bốn triệu tiền lãi mỗi tháng."
+    },
+    {
+      "id": "s14",
+      "chapter": "E",
+      "text_display": "Nhưng nhớ soi kỹ phí phạt trả sớm 1 đến 2% và giữ lại quỹ dự phòng — đừng dồn sạch tiền mặt vào bê tông.",
+      "text_tts": "Nhưng nhớ soi kỹ phí phạt trả sớm một đến hai phần trăm, và giữ lại quỹ dự phòng, đừng dồn sạch tiền mặt vào bê tông."
+    },
+    {
+      "id": "s15",
+      "chapter": "F",
+      "text_display": "Thử tính lại ở mức lãi 15% trước khi đặt bút ký! Lưu lại để nhớ và theo dõi Góc nhìn đa chiều nhé.",
+      "text_tts": "Thử tính lại ở mức lãi mười lăm phần trăm trước khi đặt bút ký! Lưu lại để nhớ và theo dõi Góc nhìn đa chiều nhé."
+    }
+  ]
+}
