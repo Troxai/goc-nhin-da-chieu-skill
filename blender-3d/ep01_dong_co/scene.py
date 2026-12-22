@@ -19,7 +19,7 @@ argv = sys.argv
 out_dir = argv[argv.index("--") + 1] if "--" in argv else "/tmp/blender_frames"
 os.makedirs(out_dir, exist_ok=True)
 
-FPS = 20
+FPS = 15
 GAP = 0.25
 RES_X, RES_Y = 540, 960
 
@@ -50,6 +50,7 @@ scene.render.fps = FPS
 scene.frame_start = 1
 scene.frame_end = TOTAL_FRAMES
 scene.render.image_settings.file_format = "PNG"
+scene.render.image_settings.compression = 15
 
 # Bright LinKipiT-style Workbench shading with crisp black ink outlines + cavity
 shading = scene.display.shading
@@ -61,8 +62,7 @@ shading.show_cavity = True
 shading.cavity_type = "BOTH"
 shading.cavity_ridge_factor = 1.2
 shading.cavity_valley_factor = 1.2
-shading.show_shadows = True
-shading.shadow_intensity = 0.35
+shading.show_shadows = False
 
 # Bright clean studio backdrop (NOT dark!)
 world = bpy.data.worlds.new("StudioWorld")

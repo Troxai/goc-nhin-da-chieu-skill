@@ -13,7 +13,7 @@ from PIL import Image, ImageDraw, ImageFont
 frames_dir, out_mp4 = sys.argv[1], sys.argv[2]
 os.makedirs(os.path.dirname(os.path.abspath(out_mp4)), exist_ok=True)
 
-FPS = 20
+FPS = 15
 GAP = 0.25
 script = json.load(open("blender-3d/ep01_dong_co/script.json", encoding="utf-8"))
 timing = json.load(open("blender-3d/ep01_dong_co/voice/timing.json", encoding="utf-8"))["lines"]
