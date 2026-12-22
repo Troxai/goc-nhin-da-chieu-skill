@@ -18,20 +18,20 @@ bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene
 scene.render.engine = "CYCLES"
 scene.cycles.device = "CPU"
-scene.cycles.samples = 14
+scene.cycles.samples = 6
 scene.cycles.use_denoising = True
-scene.cycles.max_bounces = 4
-scene.cycles.diffuse_bounces = 2
-scene.cycles.glossy_bounces = 2
-scene.cycles.transmission_bounces = 3
-scene.cycles.transparent_max_bounces = 3
+scene.cycles.max_bounces = 1
+scene.cycles.diffuse_bounces = 1
+scene.cycles.glossy_bounces = 1
+scene.cycles.transmission_bounces = 0
+scene.cycles.transparent_max_bounces = 2
 
-scene.render.resolution_x = 720
-scene.render.resolution_y = 1280
+scene.render.resolution_x = 540
+scene.render.resolution_y = 960
 scene.render.resolution_percentage = 100
-scene.render.fps = 24
+scene.render.fps = 20
 scene.frame_start = 1
-scene.frame_end = 240
+scene.frame_end = 200
 scene.render.image_settings.file_format = "PNG"
 scene.render.filepath = os.path.join(out_dir, "frame_")
 scene.view_settings.view_transform = "AgX" if "AgX" in [i.identifier for i in scene.view_settings.bl_rna.properties["view_transform"].enum_items] else "Filmic"
@@ -107,7 +107,7 @@ mat_copper = make_mat("Copper", (0.85, 0.42, 0.18), roughness=0.28, metallic=0.8
 mat_red = make_mat("CrimsonRed", (0.85, 0.15, 0.12), roughness=0.35, metallic=0.1)
 mat_orange = make_mat("AmberOrange", (0.95, 0.48, 0.08), roughness=0.30, emission=(0.95, 0.48, 0.08), emission_strength=0.6)
 mat_green = make_mat("EmeraldGreen", (0.12, 0.78, 0.46), roughness=0.30, emission=(0.12, 0.78, 0.46), emission_strength=0.5)
-mat_glass = make_mat("ClearGlass", (0.88, 0.95, 1.0), roughness=0.06, metallic=0.0, transmission=0.88)
+mat_glass = make_mat("ClearGlass", (0.75, 0.90, 1.0), roughness=0.15, metallic=0.0, alpha=0.22, transmission=0.0)
 mat_glow_orb = make_mat("GlowOrb", (1.0, 0.78, 0.22), roughness=0.1, emission=(1.0, 0.72, 0.15), emission_strength=6.0)
 mat_rail = make_mat("BlackRail", (0.09, 0.10, 0.12), roughness=0.4, metallic=0.65)
 
@@ -182,7 +182,7 @@ for k in range(4):
 wheel_empty.rotation_euler = (0, 0, 0)
 wheel_empty.keyframe_insert(data_path="rotation_euler", frame=1)
 wheel_empty.rotation_euler = (0, math.radians(540), 0)
-wheel_empty.keyframe_insert(data_path="rotation_euler", frame=240)
+wheel_empty.keyframe_insert(data_path="rotation_euler", frame=200)
 
 # Stack of gold coins next to vault (rising as cash flows in)
 coins = []
@@ -214,7 +214,7 @@ bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.51, depth=1.0, locatio
 liquid = bpy.context.active_object
 liquid.data.materials.append(mat_orange)
 # Move origin to bottom by offsetting Z via scale+location keyframes
-for fr, h in [(1, 1.92), (35, 1.92), (185, 0.74), (240, 0.74)]:
+for fr, h in [(1, 1.92), (35, 1.92), (160, 0.74), (240, 0.74)]:
     liquid.scale = (1.0, 1.0, h)
     liquid.location = (0, 0, 0.21 + h / 2.0)
     liquid.keyframe_insert(data_path="scale", frame=fr)
@@ -252,7 +252,7 @@ for k in range(5):
     bpy.ops.mesh.primitive_uv_sphere_add(radius=0.125, location=(0, 0, 0.6))
     orb = bpy.context.active_object
     orb.data.materials.append(mat_glow_orb)
-    for fr in range(1, 241, 6):
+    for fr in range(1, 201, 5):
         t = ((fr / 48.0) + k * 0.2) % 1.0
         orb.location = sample_path(t) + Vector((0, 0, 0.14))
         orb.keyframe_insert(data_path="location", frame=fr)
@@ -300,7 +300,7 @@ scene.collection.objects.link(target)
 
 cam_data = bpy.data.cameras.new("MainCam")
 cam_data.lens = 42
-cam_data.dof.use_dof = True
+cam_data.dof.use_dof = False
 cam_data.dof.focus_object = target
 cam_data.dof.aperture_fstop = 4.5
 cam = bpy.data.objects.new("MainCam", cam_data)
@@ -315,8 +315,8 @@ track.up_axis = "UP_Y"
 # Camera & target flight path (continuous, smooth, no jumps)
 cam_keys = [
     (1,   (0.2,  -7.4, 4.5), (0.0,  0.0, 1.0)),   # Wide 3/4 workbench establishing
-    (75,  (2.4,  -6.2, 3.6), (0.6,  0.0, 1.0)),   # Orbit right to descending stock bars
-    (155, (-0.3, -5.4, 3.0), (-0.4, 0.0, 1.15)),  # Push-in on dropping glass tank & pipe
+    (65,  (2.4,  -6.2, 3.6), (0.6,  0.0, 1.0)),   # Orbit right to descending stock bars
+    (130, (-0.3, -5.4, 3.0), (-0.4, 0.0, 1.15)),  # Push-in on dropping glass tank & pipe
     (240, (-2.8, -5.9, 3.5), (-1.1, 0.0, 1.0)),   # Sweep left to spinning bank vault & gold
 ]
 for fr, cloc, tloc in cam_keys:

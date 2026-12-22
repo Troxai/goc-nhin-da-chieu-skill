@@ -27,9 +27,9 @@ if word:
 
 # Timed callouts + bottom subtitles (240 frames @ 24fps = 10.0s)
 BEATS = [
-    (1,   72,  "VN-INDEX GIẢM 4 THÁNG LIÊN TIẾP", (214, 54, 43),  "Cổ phiếu đỏ lửa",     "4 tháng liên tiếp"),
-    (73,  156, "THANH KHOẢN BỐC HƠI -61%",        (242, 138, 30), "Thanh khoản cạn dần", "mất hơn 60% từ đỉnh"),
-    (157, 240, "DÒNG TIỀN CHẢY VỀ TIỀN GỬI",      (60, 201, 140), "Lãi suất tăng cao",   "hút dòng tiền về ngân hàng"),
+    (1,   65,  "VN-INDEX GIẢM 4 THÁNG LIÊN TIẾP", (214, 54, 43),  "Cổ phiếu đỏ lửa",     "4 tháng liên tiếp"),
+    (66,  132, "THANH KHOẢN BỐC HƠI -61%",        (242, 138, 30), "Thanh khoản cạn dần", "mất hơn 60% từ đỉnh"),
+    (133, 200, "DÒNG TIỀN CHẢY VỀ TIỀN GỬI",      (60, 201, 140), "Lãi suất tăng cao",   "hút dòng tiền về ngân hàng"),
 ]
 
 frames = sorted(glob.glob(os.path.join(frames_dir, "frame_*.png")))
@@ -96,7 +96,7 @@ for idx, fp in enumerate(frames, start=1):
 music = "social-video/assets/template/public/board-music.m4a"
 cmd = [
     "ffmpeg", "-y",
-    "-framerate", "24",
+    "-framerate", "20",
     "-i", os.path.join(frames_dir, "frame_%04d.png"),
 ]
 if os.path.exists(music):
