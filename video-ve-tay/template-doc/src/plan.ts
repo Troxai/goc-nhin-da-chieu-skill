@@ -365,6 +365,7 @@ export const buildPlan = (spec: BoardSpec, W: number, H: number): Plan => {
         y1 = Math.max(y1, y);
       }
   const z = Math.min((0.93 * W) / (x1 - x0), (0.84 * H) / (y1 - y0));
+  const overview: View = { x: (x0 + x1) / 2, y: (y0 + y1) / 2 + (spec.overviewDy ?? 0) / z, z };
   const outStart = Math.max(t + 12, Math.round(SENT[LOI_KET.cau].start) + 20);
   const endView = FOLLOW ? creep(view, outStart - since) : depart(CELL[ORDER[ORDER.length - 1]]);
   key(outStart, endView);

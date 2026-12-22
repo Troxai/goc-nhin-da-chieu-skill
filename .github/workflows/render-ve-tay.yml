@@ -31,10 +31,20 @@ on:
         description: "Thư mục chứa timing.json + sNN.wav (tuỳ chọn, để tự ghép thành public/<id>/mix.wav)"
         required: false
         default: ""
+      commit_back:
+        description: "Commit kết quả MP4/JPG về nhánh hiện tại? (true/false)"
+        required: false
+        default: "false"
+      deliver_dir:
+        description: "Thư mục trong repo để lưu bản render khi commit_back=true"
+        required: false
+        default: "video-ve-tay/template-doc/delivered"
 
 jobs:
   render:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -140,3 +150,22 @@ jobs:
           name: ve-tay-${{ github.event.inputs.composition }}
           path: video-ve-tay/${{ github.event.inputs.template }}/out/
           retention-days: 7
+
+      - name: Commit rendered outputs back to branch (optional)
+        if: ${{ github.event.inputs.commit_back == 'true' }}
+        env:
+          TEMPLATE: ${{ github.event.inputs.template }}
+          COMP_ID: ${{ github.event.inputs.composition }}
+          DELIVER_DIR: ${{ github.event.inputs.deliver_dir }}
+        run: |
+          VID_ID="$(echo "$COMP_ID" | tr '[:upper:]' '[:lower:]')"
+          mkdir -p "$DELIVER_DIR"
+          cp "video-ve-tay/${TEMPLATE}/out/"* "$DELIVER_DIR/"
+          if [ -f "video-ve-tay/${TEMPLATE}/src/videos/${VID_ID}/text.json" ]; then
+            git add "video-ve-tay/${TEMPLATE}/src/videos/${VID_ID}/text.json"
+          fi
+          ls -lh "$DELIVER_DIR"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "$DELIVER_DIR"
+          git diff --cached --quiet || (git commit -m "Auto render-ve-tay (${COMP_ID})" && git push)
