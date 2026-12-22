@@ -115,14 +115,16 @@ for i, (_lid, start_s, wav_p) in enumerate(audio_inputs, start=1):
     filter_parts.append(f"[{i}:a]adelay={ms}|{ms},volume=1.15[a{i}]")
     mix_labels.append(f"[a{i}]")
 
+voice_labels = [f"[a{i}]" for i in range(1, len(audio_inputs) + 1)]
+voice_mix = f"{''.join(voice_labels)}amix=inputs={len(voice_labels)}:duration=longest:normalize=0[avoice]"
 music = "social-video/assets/template/public/board-music.m4a"
 if os.path.exists(music):
     mi = len(audio_inputs) + 1
     cmd += ["-stream_loop", "-1", "-i", music]
     filter_parts.append(f"[{mi}:a]volume=0.14[am]")
-    mix_labels.append("[am]")
-
-amix = f"{''.join(mix_labels)}amix=inputs={len(mix_labels)}:duration=first:normalize=0[aout]"
+    amix = f"{voice_mix};[avoice][am]amix=inputs=2:duration=first:normalize=0[aout]"
+else:
+    amix = f"{voice_mix};[avoice]anull[aout]"
 cmd += [
     "-filter_complex", ";".join(filter_parts + [amix]),
     "-map", "0:v", "-map", "[aout]",
