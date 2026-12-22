@@ -1,0 +1,50 @@
+{
+  "episode_id": "ep01-phanh-dia-xe-may",
+  "channel": "Cơ Chế 3D",
+  "title": "Phanh đĩa xe máy hoạt động thế nào? Tại sao 1 ngón tay dừng được xe 100kg?",
+  "voice": "Thanh Bình",
+  "lines": [
+    {
+      "id": "s1",
+      "pill": "ĐĨA PHANH & MÁ PHANH",
+      "pill_color": [214, 54, 43],
+      "text_display": "Gắn một đĩa thép lên bánh xe đang quay, rồi lấy hai miếng ma sát kẹp chặt lại, bạn đã có một chiếc phanh đĩa.",
+      "text_tts": "Gắn một đĩa thép lên bánh xe đang quay, rồi lấy hai miếng ma sát kẹp chặt lại, bạn đã có một chiếc phanh đĩa."
+    },
+    {
+      "id": "s2",
+      "pill": "XE NẶNG > 100 KG",
+      "pill_color": [242, 138, 30],
+      "text_display": "Nhưng chiếc xe nặng hơn 100 ký đang lao đi. Sức bóp một ngón tay hoàn toàn không đủ để kẹp đứng nó lại.",
+      "text_tts": "Nhưng chiếc xe nặng hơn một trăm ký đang lao đi. Sức bóp một ngón tay hoàn toàn không đủ để kẹp đứng nó lại."
+    },
+    {
+      "id": "s3",
+      "pill": "ỐNG DẦU THỦY LỰC",
+      "pill_color": [46, 158, 224],
+      "text_display": "Nên người ta nối tay phanh bằng ống chứa đầy dầu thủy lực. Piston ở tay phanh rất nhỏ, còn piston ở bánh xe lại to gấp nhiều lần.",
+      "text_tts": "Nên người ta nối tay phanh bằng ống chứa đầy dầu thủy lực. Pít tông ở tay phanh rất nhỏ, còn pít tông ở bánh xe lại to gấp nhiều lần."
+    },
+    {
+      "id": "s4",
+      "pill": "NHÂN LỰC PASCAL",
+      "pill_color": [60, 201, 140],
+      "text_display": "Khi bạn bóp nhẹ, áp suất truyền nguyên vẹn qua dầu, nhân lực ép lên gấp hàng chục lần, đẩy hai má phanh kẹp chặt lấy đĩa thép.",
+      "text_tts": "Khi bạn bóp nhẹ, áp suất truyền nguyên vẹn qua dầu, nhân lực ép lên gấp hàng chục lần, đẩy hai má phanh kẹp chặt lấy đĩa thép."
+    },
+    {
+      "id": "s5",
+      "pill": "LỖ TẢN NHIỆT ĐĨA PHANH",
+      "pill_color": [235, 82, 42],
+      "text_display": "Nhưng ma sát cực lớn khiến đĩa phanh nóng hàng trăm độ. Nên trên đĩa phải khoan hàng loạt lỗ tròn để thoát nhiệt và gạt nước mưa.",
+      "text_tts": "Nhưng ma sát cực lớn khiến đĩa phanh nóng hàng trăm độ. Nên trên đĩa phải khoan hàng loạt lỗ tròn để thoát nhiệt và gạt nước mưa."
+    },
+    {
+      "id": "s6",
+      "pill": "CƠ CHẾ 3D",
+      "pill_color": [245, 196, 61],
+      "text_display": "Chỉ bằng một ống dầu nhỏ và định luật Pascal, một ngón tay có thể hãm đứng cả chiếc xe. Theo dõi Cơ Chế 3D để xem thêm nhé!",
+      "text_tts": "Chỉ bằng một ống dầu nhỏ và định luật Pa xcan, một ngón tay có thể hãm đứng cả chiếc xe. Theo dõi Cơ Chế Ba Đê để xem thêm nhé!"
+    }
+  ]
+}
