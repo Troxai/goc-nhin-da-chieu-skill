@@ -50,7 +50,7 @@ jobs:
           OUT_OPT: ${{ github.event.inputs.out_dir }}
         run: |
           OUT_MP4="${OUT_OPT#blender:}"
-          sudo apt-get install -y -qq blender fonts-noto-core xvfb && pip install -q pillow
+          sudo apt-get install -y -qq blender fonts-noto-core xvfb python3-numpy && pip install -q pillow
           blender --version
           mkdir -p /tmp/blender_frames
           xvfb-run -a blender -b -P "$SCRIPT_PATH" -- /tmp/blender_frames
