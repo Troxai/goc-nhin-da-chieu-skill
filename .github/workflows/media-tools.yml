@@ -54,7 +54,9 @@ jobs:
           blender --version
           mkdir -p /tmp/blender_frames
           xvfb-run -a blender -b -P "$SCRIPT_PATH" -- /tmp/blender_frames
-          python3 blender-3d/overlay_hud.py /tmp/blender_frames "$OUT_MP4"
+          HUD_SCRIPT="$(dirname "$SCRIPT_PATH")/overlay_hud.py"
+          [ -f "$HUD_SCRIPT" ] || HUD_SCRIPT="blender-3d/overlay_hud.py"
+          python3 "$HUD_SCRIPT" /tmp/blender_frames "$OUT_MP4"
           ls -lh "$OUT_MP4"
 
       - name: Fetch and compress rendered MP4
