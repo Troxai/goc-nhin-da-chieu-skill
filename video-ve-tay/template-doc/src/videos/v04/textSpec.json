@@ -1,0 +1,48 @@
+{
+  "fonts": {
+    "title": "Oswald-Bold.ttf",
+    "hand": "Caveat-Bold.ttf"
+  },
+  "items": [
+    { "id": "a1", "text": "100 TRIỆU ĐẦU 2026", "font": "title", "size": 74 },
+    { "id": "a_v", "text": "VÀNG SJC", "font": "title", "size": 40 },
+    { "id": "a_vs", "text": "VS", "font": "title", "size": 64 },
+    { "id": "a_btc", "text": "BTC", "font": "title", "size": 44 },
+    { "id": "a2", "text": "CẢ HAI ĐỀU LỖ!", "font": "title", "size": 72 },
+    { "id": "a3", "text": "1 bên mất gấp hơn 3 lần!", "font": "hand", "size": 58 },
+    { "id": "a4", "text": "tưởng đều là hầm trú ẩn?", "font": "hand", "size": 48 },
+
+    { "id": "b1", "text": "BÊN A: BITCOIN", "font": "title", "size": 74 },
+    { "id": "b2", "text": "Đầu năm: 87.400 USD", "font": "title", "size": 36 },
+    { "id": "b3", "text": "22/12: 45.000 USD", "font": "title", "size": 40 },
+    { "id": "b4", "text": "100TR CÒN HƠN 51TR", "font": "title", "size": 62 },
+    { "id": "b5", "text": "bốc hơi gần 49 triệu!", "font": "hand", "size": 52 },
+    { "id": "b6", "text": "ĐỈNH 126K USD: MẤT GẦN 2/3", "font": "title", "size": 38 },
+    { "id": "b7", "text": "ETF rút 7 tỷ USD, hack 10 tỷ USD", "font": "hand", "size": 46 },
+
+    { "id": "c1", "text": "BÊN B: VÀNG SJC", "font": "title", "size": 74 },
+    { "id": "c2", "text": "Đầu năm: 152,8tr", "font": "title", "size": 38 },
+    { "id": "c3", "text": "Bán 22/12: 131,5tr", "font": "title", "size": 38 },
+    { "id": "c4", "text": "100TR CÒN 86TR (-14TR)", "font": "title", "size": 56 },
+    { "id": "c5", "text": "lỗ nhẹ hơn Bitcoin hơn 3 lần!", "font": "hand", "size": 52 },
+    { "id": "c7", "text": "ĐỈNH T1: 191,3TR (5.600 USD)", "font": "title", "size": 34 },
+    { "id": "c8", "text": "bán nay bay gần 60 triệu/lượng!", "font": "hand", "size": 48 },
+
+    { "id": "d1", "text": "MẶT KHÁC: ĐU TIN NÓNG", "font": "title", "size": 68 },
+    { "id": "d2", "text": "FOMO", "font": "title", "size": 40 },
+    { "id": "d3", "text": "T1: xếp hàng mơ 200 triệu", "font": "hand", "size": 50 },
+    { "id": "d4", "text": "T12: tụt 135,5tr lại sợ sập!", "font": "hand", "size": 50 },
+    { "id": "d5", "text": "Chênh mua bán: 4tr/lượng", "font": "title", "size": 32 },
+    { "id": "d6", "text": "Đắt hơn TG: hơn 20 triệu", "font": "title", "size": 32 },
+    { "id": "d7", "text": "BITCOIN: 1 ĐÊM RƠI HƠN 10%", "font": "title", "size": 36 },
+    { "id": "d8", "text": "không ai đỡ khi quỹ rút vốn!", "font": "hand", "size": 46 },
+
+    { "id": "e1", "text": "KÊNH BỊ CHÊ LÀ CHẬM", "font": "title", "size": 68 },
+    { "id": "e_bk", "text": "BANK", "font": "title", "size": 32 },
+    { "id": "e2", "text": "6,8%/NĂM", "font": "title", "size": 46 },
+    { "id": "e3", "text": "100TR ÂM THẦM LÊN 107TR!", "font": "title", "size": 48 },
+    { "id": "e4", "text": "Vàng: giữ giá tốt hơn trong bão", "font": "hand", "size": 48 },
+    { "id": "e5", "text": "Bitcoin: biên độ gấp 3 lần", "font": "hand", "size": 48 },
+    { "id": "e6", "text": "Tiền mặt = quyền mua rẻ khi hoảng loạn", "font": "hand", "size": 44 }
+  ]
+}

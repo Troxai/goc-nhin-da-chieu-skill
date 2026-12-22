@@ -1,0 +1,34 @@
+{
+  "so": 4,
+  "slug": "vang-sjc-vs-bitcoin-2026",
+  "nhom": "BITCOIN",
+  "tieu_de": "Vàng SJC vs Bitcoin 2026: Cầm 100 triệu đầu năm, cuối năm còn bao nhiêu?",
+  "nguon": "Dữ liệu 22/12/2026: CafeF, Dân trí, VnEconomy, VietnamPlus · Góc nhìn đa chiều",
+  "bia": ["100 TRIỆU 2026", "VÀNG VS *BTC*"],
+  "chuong": {
+    "A": { "nhan": "SO SÁNH · A VS B", "tua": "CẢ HAI ĐỀU *LỖ*?" },
+    "B": { "nhan": "BÊN A · BITCOIN", "tua": "CÒN HƠN *51 TRIỆU*" },
+    "C": { "nhan": "BÊN B · VÀNG SJC", "tua": "CÒN GẦN *86 TRIỆU*" },
+    "D": { "nhan": "MẶT KHÁC", "tua": "BẪY *ĐU TIN NÓNG*" },
+    "E": { "nhan": "ĐỐI CHỨNG", "tua": "TIẾT KIỆM *~107 TRIỆU*" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "LƯU *SO SÁNH* NÀY" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "THEO DÕI ĐỂ *XEM THÊM*" },
+  "sentences": [
+    { "id": "s01", "canh": "A", "text": "Cầm 100 triệu đầu năm 2026 mua Bitcoin hay vàng miếng SJC — cuối năm nay cả hai đều lỗ, nhưng một bên mất gấp hơn 3 lần bên kia!" },
+    { "id": "s02", "canh": "A", "text": "Nghe ngược đời đúng không? Vì đầu năm ai cũng tin cả vàng lẫn tiền số đều là hầm trú ẩn." },
+    { "id": "s03", "canh": "B", "text": "Xem thử cửa thứ nhất là Bitcoin. Đầu năm giá còn quanh 87.400 USD, đến cuối tháng 12 đã rơi thẳng về khoảng 45.000 USD." },
+    { "id": "s04", "canh": "B", "text": "Nghĩa là 100 triệu của bạn giờ chỉ còn hơn 51 triệu đồng — bốc hơi gần 49 triệu chỉ sau một năm." },
+    { "id": "s05", "canh": "B", "text": "Đau hơn nữa: ai đu đỉnh hơn 126.000 USD hồi cuối năm ngoái thì giờ mất gần 2/3 tài khoản, giữa lúc các quỹ ETF bị rút ròng hơn 7 tỷ USD và tin tặc đánh cắp kỷ lục hơn 10 tỷ USD." },
+    { "id": "s06", "canh": "C", "text": "Giờ quay sang cửa thứ hai là vàng miếng SJC. Đầu năm bạn mua vào giá 152,8 triệu một lượng, hôm nay bán lại chỉ còn 131,5 triệu." },
+    { "id": "s07", "canh": "C", "text": "Tức là 100 triệu đầu năm vẫn còn khoảng 86 triệu, lỗ chừng 14 triệu — nhẹ hơn Bitcoin hơn 3 lần." },
+    { "id": "s08", "canh": "C", "text": "Nhưng đừng mừng vội: riêng tháng 1 từng vọt lên 191,3 triệu một lượng khi vàng thế giới sát 5.600 USD. Ai mua đỉnh hồi đó nay bán ra là bay gần 60 triệu mỗi lượng!" },
+    { "id": "s09", "canh": "D", "text": "Mặt khác, cái bẫy đau nhất của phần đông nhỏ lẻ Việt Nam không nằm ở việc chọn sai vàng hay Bitcoin — mà nằm ở hai chữ: đu tin nóng." },
+    { "id": "s10", "canh": "D", "text": "Tháng 1 vàng lập đỉnh, cả phố xếp hàng mua vì mơ mốc 200 triệu; sang tháng 12 giá tụt về 135,5 triệu lại sợ rơi tiếp không dám đụng." },
+    { "id": "s11", "canh": "D", "text": "Chưa kể ở Việt Nam, vừa cầm vàng miếng đã ăn chênh lệch mua bán tới 4 triệu một lượng, và đắt hơn giá thế giới hơn 20 triệu đồng." },
+    { "id": "s12", "canh": "D", "text": "Còn Bitcoin thì nằm ngoài lưới bảo vệ: một đêm lao dốc hơn 10% là chuyện thường, không ai đứng ra đỡ giá khi quỹ lớn rút vốn." },
+    { "id": "s13", "canh": "E", "text": "Trớ trêu thay, khi lãi suất tăng để kìm lạm phát, kênh bị chê là chậm nhất — gửi tiết kiệm khoảng 6,8%/năm — lại âm thầm biến 100 triệu thành gần 107 triệu." },
+    { "id": "s14", "canh": "E", "text": "Không có tài sản nào chỉ tăng một chiều: vàng giữ giá tốt hơn trong bão, Bitcoin biên độ gấp ba, còn tiền mặt mới cho bạn quyền mua rẻ khi đám đông hoảng loạn." },
+    { "id": "s15", "canh": "F", "text": "Đừng tất tay vào một cửa khi tin nóng phủ kín mặt báo! Lưu lại phép so sánh này và theo dõi Góc nhìn đa chiều nhé." }
+  ]
+}
