@@ -1,0 +1,32 @@
+{
+  "fonts": {
+    "title": "Oswald-Bold.ttf",
+    "hand": "Caveat-Bold.ttf"
+  },
+  "items": [
+    { "id": "a1", "text": "VAY 2 TỶ: 21 TRIỆU?!", "font": "title", "size": 76 },
+    { "id": "a2", "text": "THÁNG 25: GẦN 31 TRIỆU!", "font": "title", "size": 68 },
+    { "id": "a3", "text": "hết ưu đãi = lãi tự nhân đôi!", "font": "hand", "size": 58 },
+    { "id": "b0", "text": "BANK", "font": "title", "size": 34 },
+    { "id": "b1", "text": "VAY 2 TỶ - 20 NĂM", "font": "title", "size": 72 },
+    { "id": "b2", "text": "7,5%/NĂM", "font": "title", "size": 44 },
+    { "id": "b3", "text": "gốc 8,3 + lãi 12,5 = 21tr", "font": "hand", "size": 38 },
+    { "id": "b4", "text": "15%/NĂM!", "font": "title", "size": 48 },
+    { "id": "b5", "text": "dư nợ 1,8 tỷ: +10tr mỗi tháng!", "font": "hand", "size": 54 },
+    { "id": "c1", "text": "CHIÊU LÃI MỒI NGẮN HẠN", "font": "title", "size": 70 },
+    { "id": "c2", "text": "5-7,5%", "font": "title", "size": 40 },
+    { "id": "c3", "text": "16-18%", "font": "title", "size": 40 },
+    { "id": "c4", "text": "HoREA: ưu đãi 6-12 tháng", "font": "hand", "size": 54 },
+    { "id": "c5", "text": "lãi cơ sở + biên độ từ 3,5%", "font": "hand", "size": 54 },
+    { "id": "d1", "text": "MẶT KHÁC: BẪY LẠC QUAN", "font": "title", "size": 70 },
+    { "id": "d2", "text": "nhẩm vừa khít 21tr", "font": "hand", "size": 44 },
+    { "id": "d3", "text": "ÉP GIÁ!", "font": "title", "size": 38 },
+    { "id": "d4", "text": "cắt lỗ mất vài trăm tr", "font": "hand", "size": 42 },
+    { "id": "d5", "text": "ôm tiếp = cạn sạch dự phòng!", "font": "hand", "size": 54 },
+    { "id": "e1", "text": "LỐI THOÁT THỰC TẾ", "font": "title", "size": 74 },
+    { "id": "e2", "text": "bán cả cổ phiếu trả lãi", "font": "hand", "size": 42 },
+    { "id": "e3", "text": "-5,4TR/THÁNG", "font": "title", "size": 42 },
+    { "id": "e4", "text": "trả 500tr gốc (lãi 13%)", "font": "hand", "size": 40 },
+    { "id": "e5", "text": "soi phí phạt 1-2% + giữ dự phòng", "font": "hand", "size": 50 }
+  ]
+}

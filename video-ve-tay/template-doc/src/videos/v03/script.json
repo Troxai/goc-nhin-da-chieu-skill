@@ -1,0 +1,34 @@
+{
+  "so": 3,
+  "slug": "bay-lai-suat-vay-mua-nha",
+  "nhom": "CẢNH BÁO",
+  "tieu_de": "Bẫy lãi suất ưu đãi 7,5% vay mua nhà: Hết 24 tháng bay thêm 10 triệu/tháng!",
+  "nguon": "VnExpress, HoREA, SGI Capital (12/2026) · Góc nhìn đa chiều",
+  "bia": ["VAY 2 TỶ 7,5%", "NHẢY *15%*?"],
+  "chuong": {
+    "A": { "nhan": "CẢNH BÁO · BẪY LÃI", "tua": "VAY 2 TỶ · *+10 TRIỆU*/THÁNG" },
+    "B": { "nhan": "BẢNG TÍNH THẬT", "tua": "TỪ *7,5%* LÊN *15%*/NĂM" },
+    "C": { "nhan": "CHIÊU LÃI MỒI", "tua": "THẢ NỔI *16-18%*/NĂM" },
+    "D": { "nhan": "MẶT KHÁC", "tua": "BẪY *LẠC QUAN* NHỎ LẺ" },
+    "E": { "nhan": "LỐI THOÁT THỰC TẾ", "tua": "THỬ LỬA Ở *15%*" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "LƯU *BẢNG TÍNH* NÀY" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "THEO DÕI ĐỂ *NÉ BẪY*" },
+  "sentences": [
+    { "id": "s01", "canh": "A", "text": "Vay mua nhà 2 tỷ tưởng mỗi tháng trả gần 21 triệu, đùng một cái sang tháng thứ 25, ngân hàng thu gần 31 triệu!" },
+    { "id": "s02", "canh": "A", "text": "Chẳng hề vay thêm một đồng nào — chỉ vì hai chữ hết ưu đãi mà tiền lãi tự động nhân đôi." },
+    { "id": "s03", "canh": "B", "text": "Cầm 2,5 tỷ mua căn hộ 4,5 tỷ, nhiều gia đình ở Hà Nội chọn vay 2 tỷ trong 20 năm, gói cố định 7,5% mỗi năm." },
+    { "id": "s04", "canh": "B", "text": "Hai năm đầu nhẹ tênh: gốc 8,3 triệu cộng lãi 12,5 triệu, tổng gần 21 triệu mỗi tháng." },
+    { "id": "s05", "canh": "B", "text": "Nhưng sang tháng 25, dư nợ vẫn còn 1,8 tỷ, lãi nhảy vọt lên thả nổi 15% — riêng tiền lãi đã ngốn 22,5 triệu, đẩy tổng trả lên gần 31 triệu!" },
+    { "id": "s06", "canh": "C", "text": "Con số 7,5% hay thậm chí 5 đến 6% in to trên tờ rơi thật ra chỉ là lãi mồi ngắn hạn." },
+    { "id": "s07", "canh": "C", "text": "Hiệp hội Bất động sản TP.HCM vừa cảnh báo: nhiều ngân hàng chỉ ưu đãi 6 đến 12 tháng rồi thả nổi lên 16 đến 18% mỗi năm." },
+    { "id": "s08", "canh": "C", "text": "Hết ưu đãi mới là lúc công thức thật lộ mặt: lãi cơ sở cộng biên độ từ 3,5% trở lên — lãi tiền gửi còn neo cao là người vay còn gồng." },
+    { "id": "s09", "canh": "D", "text": "Mặt khác, cái bẫy lớn nhất của phần đông người vay nhỏ lẻ tại Việt Nam không nằm ở bảng lãi, mà nằm ở tâm lý quá lạc quan." },
+    { "id": "s10", "canh": "D", "text": "Cứ nhẩm lương vừa khít 21 triệu, đinh ninh 2 năm nữa sẽ tăng thu nhập hoặc bán lướt kiếm lời." },
+    { "id": "s11", "canh": "D", "text": "Ngờ đâu lãi vọt đúng lúc thị trường chậm lại: bán gấp thì khách ép giá mất vài trăm triệu, còn ôm tiếp thì cạn sạch tiền dự phòng!" },
+    { "id": "s12", "canh": "E", "text": "Nhiều gia đình còn phải bán cả cổ phiếu để xoay tiền trả lãi nhà mỗi tháng." },
+    { "id": "s13", "canh": "E", "text": "Nếu có sẵn tiền dư, trả trước 500 triệu nợ gốc ở lãi 13% sẽ cắt ngay 5,4 triệu tiền lãi mỗi tháng." },
+    { "id": "s14", "canh": "E", "text": "Nhưng nhớ soi kỹ phí phạt trả sớm 1 đến 2% và giữ lại quỹ dự phòng — đừng dồn sạch tiền mặt vào bê tông." },
+    { "id": "s15", "canh": "F", "text": "Thử tính lại ở mức lãi 15% trước khi đặt bút ký! Lưu lại để nhớ và theo dõi Góc nhìn đa chiều nhé." }
+  ]
+}
