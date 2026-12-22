@@ -16,18 +16,17 @@ os.makedirs(out_dir, exist_ok=True)
 # 1. Reset scene
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene
-scene.render.engine = "CYCLES"
-scene.cycles.device = "CPU"
-scene.cycles.samples = 6
-scene.cycles.use_denoising = True
-scene.cycles.max_bounces = 1
-scene.cycles.diffuse_bounces = 1
-scene.cycles.glossy_bounces = 1
-scene.cycles.transmission_bounces = 0
-scene.cycles.transparent_max_bounces = 2
+scene.render.engine = "BLENDER_WORKBENCH"
+scene.display.shading.light = "STUDIO"
+scene.display.shading.color_type = "MATERIAL"
+scene.display.shading.show_shadows = True
+scene.display.shading.shadow_intensity = 0.55
+scene.display.shading.show_cavity = True
+scene.display.shading.show_object_outline = True
+scene.display.shading.object_outline_color = (0.05, 0.06, 0.08)
 
-scene.render.resolution_x = 540
-scene.render.resolution_y = 960
+scene.render.resolution_x = 720
+scene.render.resolution_y = 1280
 scene.render.resolution_percentage = 100
 scene.render.fps = 20
 scene.frame_start = 1
@@ -49,6 +48,9 @@ bg.inputs["Strength"].default_value = 0.7
 # Helper: Principled material
 def make_mat(name, color, roughness=0.45, metallic=0.0, emission=None, emission_strength=0.0, alpha=1.0, transmission=0.0):
     m = bpy.data.materials.new(name)
+    m.diffuse_color = (*color, alpha)
+    m.metallic = metallic
+    m.roughness = roughness
     m.use_nodes = True
     nt = m.node_tree
     bsdf = nt.nodes.get("Principled BSDF")
@@ -73,6 +75,10 @@ def make_mat(name, color, roughness=0.45, metallic=0.0, emission=None, emission_
 # Helper: Procedural Blue Cutting Mat material (LinKipiT signature!)
 def make_cutting_mat():
     m = bpy.data.materials.new("BlueCuttingMat")
+    m.diffuse_color = (0.10, 0.34, 0.65, 1.0)
+    m.diffuse_color = (*color, alpha)
+    m.metallic = metallic
+    m.roughness = roughness
     m.use_nodes = True
     nt = m.node_tree
     nodes = nt.nodes

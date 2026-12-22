@@ -50,10 +50,10 @@ jobs:
           OUT_OPT: ${{ github.event.inputs.out_dir }}
         run: |
           OUT_MP4="${OUT_OPT#blender:}"
-          sudo apt-get install -y -qq blender fonts-noto-core python3-pil
+          sudo apt-get install -y -qq blender fonts-noto-core xvfb && pip install -q pillow
           blender --version
           mkdir -p /tmp/blender_frames
-          blender -b -P "$SCRIPT_PATH" -- /tmp/blender_frames
+          xvfb-run -a blender -b -P "$SCRIPT_PATH" -- /tmp/blender_frames
           python3 blender-3d/overlay_hud.py /tmp/blender_frames "$OUT_MP4"
           ls -lh "$OUT_MP4"
 
