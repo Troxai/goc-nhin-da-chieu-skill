@@ -1,0 +1,59 @@
+name: Render GNDC Blender 3D Video
+
+on:
+  workflow_dispatch:
+    inputs:
+      script_path:
+        description: "Blender Python script path"
+        required: true
+        default: "blender-3d/demo_finance_workbench.py"
+      out_mp4:
+        description: "Output MP4 path committed to repo"
+        required: true
+        default: "runs/demo-blender-3d/GNDC_Blender3D_Demo_10s.mp4"
+
+jobs:
+  render-blender:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Blender, FFmpeg, Fonts & Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq blender ffmpeg fonts-noto-core python3-pil
+          blender --version
+
+      - name: Render 3D frames in headless Blender
+        env:
+          SCRIPT_PATH: ${{ github.event.inputs.script_path || 'blender-3d/demo_finance_workbench.py' }}
+        run: |
+          mkdir -p /tmp/blender_frames
+          blender -b -P "$SCRIPT_PATH" -- /tmp/blender_frames
+          ls -lh /tmp/blender_frames | head -n 10
+
+      - name: Composite LinKipiT-style HUD & encode MP4
+        env:
+          OUT_MP4: ${{ github.event.inputs.out_mp4 || 'runs/demo-blender-3d/GNDC_Blender3D_Demo_10s.mp4' }}
+        run: |
+          python3 blender-3d/overlay_hud.py /tmp/blender_frames "$OUT_MP4"
+          ls -lh "$OUT_MP4"
+
+      - name: Commit MP4 back to repo
+        env:
+          OUT_MP4: ${{ github.event.inputs.out_mp4 || 'runs/demo-blender-3d/GNDC_Blender3D_Demo_10s.mp4' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "$OUT_MP4"
+          git diff --cached --quiet || (git commit -m "Auto Blender 3D render [skip ci]" && git push)
+
+      - name: Upload MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: gndc-blender-3d-${{ github.run_id }}
+          path: ${{ github.event.inputs.out_mp4 || 'runs/demo-blender-3d/GNDC_Blender3D_Demo_10s.mp4' }}
+          retention-days: 7
