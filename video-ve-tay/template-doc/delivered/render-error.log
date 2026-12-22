@@ -1,0 +1,41 @@
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+[90mDownloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell[39m
+Getting Headless Shell - 9.5 Mb/102.5 Mb
+Getting Headless Shell - 19.1 Mb/102.5 Mb
+Getting Headless Shell - 28.6 Mb/102.5 Mb
+Getting Headless Shell - 38.2 Mb/102.5 Mb
+Getting Headless Shell - 47.7 Mb/102.5 Mb
+Getting Headless Shell - 57.3 Mb/102.5 Mb
+Getting Headless Shell - 66.8 Mb/102.5 Mb
+Getting Headless Shell - 76.4 Mb/102.5 Mb
+Getting Headless Shell - 85.9 Mb/102.5 Mb
+Getting Headless Shell - 95.5 Mb/102.5 Mb
+Got Headless Shell
+Bundling 8%
+Bundling 24%
+Bundling 62%
+Bundling 69%
+Bundling 75%
+Bundling 81%
+Bundling 87%
+Bundling 93%
+Bundling 100%
+
+[31mError:   [31m×[0m Module not found: Can't resolve './text.json' in '/home/runner/work/goc-nhin-da-chieu-skill/goc-nhin-da-chieu-skill/video-ve-tay/template-doc/src/videos/v02'[39m
+[31m   ╭─[7:0][39m
+[31m [2m5[0m │ import { chartUp, coins, warnSign } from '../../parts2';[39m
+[31m [2m6[0m │ import { boxOf, float, hop, pulse, shake } from '../../wb/loops';[39m
+[31m [2m7[0m │ import textJson from './text.json';[39m
+[31m   · [35;1m───────────────────────────────────[0m[39m
+[31m [2m8[0m │ const T = textJson;[39m
+[31m [2m9[0m │ const ORDER = [[39m
+[31m   ╰────[39m
+[31m[0m[39m
+[31mundefined[39m
+[31m    at Object.internalBundle (/home/runner/work/goc-nhin-da-chieu-skill/goc-nhin-da-chieu-skill/video-ve-tay/template-doc/node_modules/@remotion/bundler/dist/bundle.js:225:19)[39m
+[31m    at async bundleOnCli (/home/runner/work/goc-nhin-da-chieu-skill/goc-nhin-da-chieu-skill/video-ve-tay/template-doc/node_modules/@remotion/cli/dist/setup-cache.js:153:21)[39m
+[31m    at async bundleOnCliOrTakeServeUrl (/home/runner/work/goc-nhin-da-chieu-skill/goc-nhin-da-chieu-skill/video-ve-tay/template-doc/node_modules/@remotion/cli/dist/setup-cache.js:34:21)[39m
+[31m    at async renderVideoFlow (/home/runner/work/goc-nhin-da-chieu-skill/goc-nhin-da-chieu-skill/video-ve-tay/template-doc/node_modules/@remotion/cli/dist/render-flows/render.js:185:53)[39m
+[31m    at async render (/home/runner/work/goc-nhin-da-chieu-skill/goc-nhin-da-chieu-skill/video-ve-tay/template-doc/node_modules/@remotion/cli/dist/render.js:133:5)[39m
+[31m    at async runCli (/home/runner/work/goc-nhin-da-chieu-skill/goc-nhin-da-chieu-skill/video-ve-tay/template-doc/node_modules/@remotion/cli/dist/index.js:108:13)[39m
+[31m    at async cli (/home/runner/work/goc-nhin-da-chieu-skill/goc-nhin-da-chieu-skill/video-ve-tay/template-doc/node_modules/@remotion/cli/dist/index.js:227:18)[39m
