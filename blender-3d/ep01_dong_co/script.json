@@ -1,0 +1,50 @@
+{
+  "episode_id": "ep01-dong-co-2-xilanh",
+  "channel": "Cơ Chế 3D",
+  "title": "Động cơ 2 xi-lanh hoạt động thế nào? Tại sao xăng cháy làm quay bánh xe?",
+  "voice": "Thanh Bình",
+  "lines": [
+    {
+      "id": "s1",
+      "pill": "ĐỘNG CƠ 2 XI-LANH",
+      "pill_color": [214, 54, 43],
+      "text_display": "Bên trong khối động cơ kim loại này, làm sao xăng cháy lại biến thành chuyển động quay của bánh xe?",
+      "text_tts": "Bên trong khối động cơ kim loại này, làm sao xăng cháy lại biến thành chuyển động quay của bánh xe?"
+    },
+    {
+      "id": "s2",
+      "pill": "TÁCH LỚP CƠ KHÍ 3D",
+      "pill_color": [46, 158, 224],
+      "text_display": "Khi tách rời hàng chục chi tiết bên trong, bí mật nằm ở bộ ba: xi-lanh, pít-tông và trục khuỷu.",
+      "text_tts": "Khi tách rời hàng chục chi tiết bên trong, bí mật nằm ở bộ ba: xi lanh, pít tông và trục khuỷu."
+    },
+    {
+      "id": "s3",
+      "pill": "BUỒNG ĐỐT & PÍT-TÔNG",
+      "pill_color": [235, 92, 42],
+      "text_display": "Bên trong ống xi-lanh, hỗn hợp xăng và khí bị nén chặt rồi phát nổ, đẩy pít-tông lao thẳng xuống.",
+      "text_tts": "Bên trong ống xi lanh, hỗn hợp xăng và khí bị nén chặt rồi phát nổ, đẩy pít tông lao thẳng xuống."
+    },
+    {
+      "id": "s4",
+      "pill": "TRỤC KHUỶU LỆCH TÂM",
+      "pill_color": [60, 196, 132],
+      "text_display": "Nhờ thanh tay biên nối vào trục khuỷu lệch tâm, lực đẩy thẳng lập tức biến thành vòng quay, y hệt chân bạn đạp xe đạp.",
+      "text_tts": "Nhờ thanh tay biên nối vào trục khuỷu lệch tâm, lực đẩy thẳng lập tức biến thành vòng quay, y hệt chân bạn đạp xe đạp."
+    },
+    {
+      "id": "s5",
+      "pill": "BÁNH ĐÀ GIỮ NHỊP",
+      "pill_color": [242, 168, 34],
+      "text_display": "Hai xi-lanh thay phiên nổ lệch nhịp, kết hợp bánh đà nặng giúp động cơ quay êm mượt hàng nghìn vòng mỗi phút.",
+      "text_tts": "Hai xi lanh thay phiên nổ lệch nhịp, kết hợp bánh đà nặng giúp động cơ quay êm mượt hàng nghìn vòng mỗi phút."
+    },
+    {
+      "id": "s6",
+      "pill": "CƠ CHẾ 3D",
+      "pill_color": [245, 196, 61],
+      "text_display": "Từ một tia lửa nhỏ đến hàng nghìn vòng quay. Theo dõi Cơ Chế 3D để mổ xẻ thêm nhiều máy móc thú vị nhé!",
+      "text_tts": "Từ một tia lửa nhỏ đến hàng nghìn vòng quay. Theo dõi Cơ Chế Ba Đê để mổ xẻ thêm nhiều máy móc thú vị nhé!"
+    }
+  ]
+}
