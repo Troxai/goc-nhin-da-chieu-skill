@@ -76,9 +76,6 @@ def make_mat(name, color, roughness=0.45, metallic=0.0, emission=None, emission_
 def make_cutting_mat():
     m = bpy.data.materials.new("BlueCuttingMat")
     m.diffuse_color = (0.10, 0.34, 0.65, 1.0)
-    m.diffuse_color = (*color, alpha)
-    m.metallic = metallic
-    m.roughness = roughness
     m.use_nodes = True
     nt = m.node_tree
     nodes = nt.nodes
