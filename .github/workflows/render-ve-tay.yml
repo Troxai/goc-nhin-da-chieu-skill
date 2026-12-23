@@ -81,9 +81,14 @@ jobs:
           VID_ID="$(echo "$COMP_ID" | tr '[:upper:]' '[:lower:]')"
           cd video-ve-tay/template-doc
           python3 tools/make_text.py src/data/textSpec.json src/data/text.json
-          if [ -f "src/videos/${VID_ID}/textSpec.json" ]; then
-            python3 tools/make_text.py "src/videos/${VID_ID}/textSpec.json" "src/videos/${VID_ID}/text.json"
-          fi
+          for spec in src/videos/*/textSpec.json; do
+            [ -f "$spec" ] || continue
+            dir="$(dirname "$spec")"
+            if [ "$dir" = "src/videos/${VID_ID}" ] || [ ! -f "${dir}/text.json" ]; then
+              echo "Building ${dir}/text.json from ${spec}..."
+              python3 tools/make_text.py "$spec" "${dir}/text.json"
+            fi
+          done
           if [ -n "$VOICE_DIR" ]; then
             mkdir -p "public/${VID_ID}"
             python3 - "../../${VOICE_DIR}" "public/${VID_ID}/mix.wav" <<'PY'
