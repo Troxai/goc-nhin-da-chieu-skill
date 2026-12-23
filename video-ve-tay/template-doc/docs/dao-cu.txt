@@ -26,7 +26,7 @@
 968: speedLines = (A: Art, p: Pt, dir: Pt, n = 3, len = 70) 
 997: person = (
 1094: house = (A: Art, x: number, y: number, s = 1, inWindow = false) =>
-1330: bank = (A: Art, cx: number, base: number, w: number, label?: Txt) 
+1330: bank = (A: Art, cx: number, base: number, w: number, label?: Txt) // fixed height 294px above base (roof peak at base - 294)
 1375: office = (A: Art, x: number, base: number, w: number, h: number, l1: Txt, l2: Txt) 
 1473: phone = (
 1521: photocopy = (A: Art, cx: number, cy: number, w: number, h: number, deg: number) 

@@ -76,21 +76,21 @@ const draw: BoardSpec['draw'] = {
   },
   C: (A: Art, cue: Cue) => {
     cue('s05');
-    point(A, 2, T.c1, 0, -325, 'green');
-    bar(A, -320, -235, 640, 42, 0.4, '#2E9E57');
-    sayC(A, T.c2, 0, -142, GREEN);
+    point(A, 2, T.c1, 0, -345, 'green');
+    bar(A, -320, -275, 640, 38, 0.4, '#2E9E57');
+    sayC(A, T.c2, 0, -182, GREEN);
     cue('s06');
-    const bk = A.grab(() => bank(A, -210, 22, 200, T.c_bk));
+    const bk = A.grab(() => bank(A, -210, 128, 200, T.c_bk));
     float(bk, 4, 96);
-    sayC(A, T.c3, -210, 88, GREEN);
-    const tag = A.grab(() => priceTag(A, 185, -35, -8, T.c4));
+    sayC(A, T.c3, -210, 186, GREEN);
+    const tag = A.grab(() => priceTag(A, 185, -20, -8, T.c4));
     pulse(tag, boxOf(tag).c, 80, 0.07, 0, 14);
-    sayC(A, T.c5, 185, 88, NAVY);
+    sayC(A, T.c5, 185, 186, NAVY);
     cue('s07');
-    sayC(A, T.c6, 0, 198, GREEN);
-    underline(A, -T.c6.width / 2, T.c6.width / 2, 226, GREEN, 5);
-    sayC(A, T.c7, 0, 295, NAVY);
-    sayC(A, T.c8, 0, 368, GREEN);
+    sayC(A, T.c6, 0, 268, GREEN);
+    underline(A, -T.c6.width / 2, T.c6.width / 2, 294, GREEN, 5);
+    sayC(A, T.c7, 0, 352, NAVY);
+    sayC(A, T.c8, 0, 412, GREEN);
   },
   D: (A: Art, cue: Cue) => {
     cue('s08');
