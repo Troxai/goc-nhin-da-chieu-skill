@@ -3,7 +3,7 @@ import { Art, SHADOW, Txt } from '../../art';
 import { ctaCell, point, title } from '../../doc/kit';
 import { grid, paperFor } from '../../doc/types';
 import { BoardSpec, Cue } from '../../plan';
-import { GREEN, NAVY, RED, alarmClock, bank, cash, crossX, flyingBill, priceTag, say, sayC, shield, underline } from '../../parts';
+import { GREEN, NAVY, RED, alarmClock, at, bank, cash, crossX, flyingBill, priceTag, say, sayC, shield, underline } from '../../parts';
 import { bar, calculator, chartUp, coins, padlock, warnSign } from '../../parts2';
 import { move, roundRect } from '../../wb/geom';
 import { boxOf, float, hop, pulse, shake } from '../../wb/loops';
@@ -36,10 +36,10 @@ const draw: BoardSpec['draw'] = {
     underline(A, -T.a2.width / 2, T.a2.width / 2, 260, RED, 6);
     pulse(q, boxOf(q).c, 90, 0.05, 0, 16);
     cue('s02');
-    const bill = A.grab(() => flyingBill(A, -265, 345, -14, true));
+    const bill = A.grab(() => flyingBill(A, -280, 345, -14, true));
     hop(bill, null, 12, 66);
-    sayC(A, T.a3, 100, 328, NAVY);
-    sayC(A, T.a4, 100, 398, RED);
+    sayC(A, T.a3, 108, 328, NAVY);
+    sayC(A, T.a4, 108, 398, RED);
   },
   B: (A: Art, cue: Cue) => {
     cue('s03');
@@ -101,18 +101,18 @@ const draw: BoardSpec['draw'] = {
   D: (A: Art, cue: Cue) => {
     cue('s09');
     point(A, 3, T.d1, 0, -330);
-    const bk = A.grab(() => bank(A, -195, -55, 210, T.d_bk));
+    const bk = A.grab(() => at(A, -195, -26, () => bank(A, 0, 0, 210, T.d_bk), 0.72));
     float(bk, 4, 94);
-    sayC(A, T.d2, -195, 14, NAVY);
-    const calc = A.grab(() => calculator(A, 110, -245, 165, 200));
+    sayC(A, T.d2, -195, 28, NAVY);
+    const calc = A.grab(() => calculator(A, 112, -216, 155, 182));
     pulse(calc, boxOf(calc).c, 90, 0.05, 0, 14);
-    sayC(A, T.d3, 192, 14, RED);
+    sayC(A, T.d3, 190, 28, RED);
     cue('s10');
-    const eq = A.grab(() => title(A, T.d4, 0, 112, 'red'));
-    underline(A, -T.d4.width / 2, T.d4.width / 2, 140, RED, 6);
+    const eq = A.grab(() => title(A, T.d4, 0, 118, 'red'));
+    underline(A, -T.d4.width / 2, T.d4.width / 2, 146, RED, 6);
     pulse(eq, boxOf(eq).c, 84, 0.06, 0, 14);
-    sayC(A, T.d5, 0, 202, NAVY);
-    bar(A, -310, 224, 620, 32, 0.95, '#E53935');
+    sayC(A, T.d5, 0, 206, NAVY);
+    bar(A, -310, 228, 620, 32, 0.95, '#E53935');
     cue('s11');
     const sh = A.grab(() => shield(A, -295, 342, 88, 102));
     pulse(sh, boxOf(sh).c, 88, 0.06, 0, 14);
