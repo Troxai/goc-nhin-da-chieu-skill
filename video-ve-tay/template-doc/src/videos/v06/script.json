@@ -1,0 +1,34 @@
+{
+  "so": 6,
+  "slug": "bom-3-trieu-ty-lai-suat-95",
+  "nhom": "VĨ MÔ",
+  "tieu_de": "Bơm gần 3 triệu tỷ ra hệ thống — sao ngân hàng vẫn trả lãi gửi tới 9,5%?",
+  "nguon": "Họp báo NHNN 23/12/2026, CafeF, Nhà Đầu Tư, VietNamNet, Cục Thống kê · Góc nhìn đa chiều",
+  "bia": ["BƠM 3 TRIỆU TỶ", "SAO LÃI *9,5%*?"],
+  "chuong": {
+    "A": { "nhan": "VĨ MÔ · DÒNG TIỀN", "tua": "BƠM *3 TRIỆU TỶ* · LÃI *9,5%*?" },
+    "B": { "nhan": "SỔ SÁCH THẬT", "tua": "HỐ LỆCH *1,5 TRIỆU TỶ*" },
+    "C": { "nhan": "TIỀN NGẮN HẠN", "tua": "OMO *2,8 TRIỆU TỶ* · 14 NGÀY" },
+    "D": { "nhan": "CƠN KHÁT VỐN DÀI", "tua": "NIÊM YẾT THẤP · CỘNG *+3,3%*" },
+    "E": { "nhan": "MẶT KHÁC", "tua": "HAI *BẪY NHỎ LẺ* CUỐI NĂM" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "HIỂU *TIỀN NGẮN* VS *DÀI*" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "THEO DÕI ĐỂ *XEM THÊM*" },
+  "sentences": [
+    { "id": "s01", "canh": "A", "text": "Nhà nước bơm gần 3 triệu tỷ ra hệ thống — sao ngân hàng vẫn trả lãi gửi tới 9,5%?" },
+    { "id": "s02", "canh": "A", "text": "Riêng ngày 23/12 lại bơm thêm hơn 24.400 tỷ đồng, vậy tiền đi đâu mà vẫn khát vốn?" },
+    { "id": "s03", "canh": "B", "text": "Nhìn vào sổ sách thật: cuối năm 2026, tổng dư nợ cho vay đã vọt lên gần 21,5 triệu tỷ đồng." },
+    { "id": "s04", "canh": "B", "text": "Dù huy động năm nay chạy kịp, nhiều năm trước vẫn để lại cái hố lệch tới 1,5 triệu tỷ giữa cho vay và tiền gửi." },
+    { "id": "s05", "canh": "B", "text": "Tín dụng trên GDP chạm 155%, cao nhất nhóm nước thu nhập trung bình thấp, vì mọi gánh vốn dài hạn vẫn dồn hết lên ngân hàng." },
+    { "id": "s06", "canh": "C", "text": "Còn hơn 2,8 triệu tỷ qua OMO và gần 20 tỷ USD hoán đổi ngoại tệ thực chất chỉ là tiền vá thanh khoản ngắn hạn." },
+    { "id": "s07", "canh": "C", "text": "Riêng gói 24.400 tỷ ngày 23/12 cũng chỉ có kỳ hạn đúng 14 ngày, đầu tháng 1/2027 là đáo hạn." },
+    { "id": "s08", "canh": "C", "text": "Thế nên vay qua đêm giữa các ngân hàng chỉ 2,6%, nhưng vay 1 tháng vắt sang năm mới đã vọt lên 8,6% một năm!" },
+    { "id": "s09", "canh": "D", "text": "Khát vốn dài khiến nhiều nhà băng niêm yết trông thấp, nhưng lại lặng lẽ cộng lãi ưu đãi bên ngoài." },
+    { "id": "s10", "canh": "D", "text": "Có nơi bảng điện ghi 5,75%, cộng thêm tới 3,3 điểm phần trăm là thành 8,6%, còn gói tích lũy chạm 9,5% một năm." },
+    { "id": "s11", "canh": "D", "text": "Dù trần vốn ngắn hạn cho vay dài hạn đã nới lên 40%, tiền gửi dân cư ổn định vẫn là thứ không gì thay thế nổi." },
+    { "id": "s12", "canh": "E", "text": "Mặt khác, đừng nghe tin bơm tiền hay thấy biển 9,5% mà mừng vội — hai cái bẫy đang chờ sẵn người nhỏ lẻ." },
+    { "id": "s13", "canh": "E", "text": "Người gửi ham lãi đỉnh hay vấp điều kiện gửi mới hoặc khóa kỳ hạn dài, rút sớm bay sạch lãi — trong khi lạm phát 11 tháng đã 4,44%." },
+    { "id": "s14", "canh": "E", "text": "Người ôm đất, cổ phiếu mơ sóng tiền rẻ cũng dễ kẹt: vốn đầu vào còn đắt thì lãi vay khó hạ sâu, giữa lúc khối ngoại rút gần 6 tỷ USD và VN-Index sát 1.600 điểm." },
+    { "id": "s15", "canh": "F", "text": "Nhìn rõ tiền ngắn hay dài hạn giúp bạn khỏi bị tiêu đề dẫn dắt. Lưu lại và theo dõi Góc nhìn đa chiều nhé!" }
+  ]
+}

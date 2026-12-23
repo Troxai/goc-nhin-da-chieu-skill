@@ -1,0 +1,49 @@
+{
+  "fonts": {
+    "title": "Oswald-Bold.ttf",
+    "hand": "Caveat-Bold.ttf"
+  },
+  "items": [
+    { "id": "a1", "text": "BƠM GẦN 3 TRIỆU TỶ", "font": "title", "size": 74 },
+    { "id": "a_nhnn", "text": "NHNN", "font": "title", "size": 34 },
+    { "id": "a_tag", "text": "LÃI 9,5%", "font": "title", "size": 36 },
+    { "id": "a2", "text": "SAO VẪN TRẢ LÃI 9,5%?", "font": "title", "size": 60 },
+    { "id": "a3", "text": "23/12: bơm thêm +24.400 tỷ", "font": "hand", "size": 46 },
+    { "id": "a4", "text": "tiền đi đâu mà vẫn khát?", "font": "hand", "size": 48 },
+
+    { "id": "b1", "text": "SỔ SÁCH CUỐI 2026", "font": "title", "size": 58 },
+    { "id": "b2", "text": "21,5 TRIỆU TỶ", "font": "title", "size": 46 },
+    { "id": "b3", "text": "Dư nợ cho vay", "font": "hand", "size": 46 },
+    { "id": "b_cv", "text": "Cho vay: 21,5", "font": "title", "size": 28 },
+    { "id": "b_tg", "text": "Tiền gửi: ~20", "font": "title", "size": 28 },
+    { "id": "b4", "text": "HỐ LỆCH 1,5 TRIỆU TỶ", "font": "title", "size": 52 },
+    { "id": "b5", "text": "cho vay vượt tiền gửi nhiều năm", "font": "hand", "size": 44 },
+    { "id": "b6", "text": "TÍN DỤNG / GDP = 155%", "font": "title", "size": 50 },
+    { "id": "b7", "text": "cao nhất nhóm thu nhập TB thấp", "font": "hand", "size": 44 },
+
+    { "id": "c1", "text": "CHỈ LÀ TIỀN VÁ NGẮN HẠN", "font": "title", "size": 46 },
+    { "id": "c2", "text": "OMO: 2,8 TRIỆU TỶ", "font": "title", "size": 38 },
+    { "id": "c3", "text": "Swap: gần 20 tỷ USD", "font": "hand", "size": 44 },
+    { "id": "c4", "text": "24.400 tỷ = ĐÚNG 14 NGÀY", "font": "title", "size": 42 },
+    { "id": "c5", "text": "đáo hạn đầu tháng 1/2027", "font": "hand", "size": 42 },
+    { "id": "c6", "text": "QUA ĐÊM: 2,6%", "font": "title", "size": 40 },
+    { "id": "c7", "text": "1 THÁNG: 8,6%/NĂM", "font": "title", "size": 40 },
+    { "id": "c8", "text": "vắt qua năm mới là vọt gấp 3!", "font": "hand", "size": 46 },
+
+    { "id": "d1", "text": "NIÊM YẾT THẤP - CỘNG NGOÀI", "font": "title", "size": 44 },
+    { "id": "d_bk", "text": "BANK", "font": "title", "size": 30 },
+    { "id": "d2", "text": "Bảng điện: 5,75%", "font": "title", "size": 38 },
+    { "id": "d3", "text": "lặng lẽ cộng ưu đãi", "font": "hand", "size": 44 },
+    { "id": "d4", "text": "5,75% + 3,3% = 8,6%", "font": "title", "size": 50 },
+    { "id": "d5", "text": "GÓI TÍCH LŨY: 9,5%/NĂM", "font": "title", "size": 44 },
+    { "id": "d6", "text": "Trần ngắn cho vay dài: 30% lên 40%", "font": "title", "size": 33 },
+    { "id": "d7", "text": "tiền gửi dân vẫn không thay thế nổi!", "font": "hand", "size": 42 },
+
+    { "id": "e1", "text": "MẶT KHÁC: 2 BẪY NHỎ LẺ", "font": "title", "size": 58 },
+    { "id": "e2", "text": "BẪY 1: HAM LÃI 9 - 9,5%", "font": "title", "size": 38 },
+    { "id": "e3", "text": "rút sớm bay lãi - CPI đã 4,44%", "font": "hand", "size": 38 },
+    { "id": "e4", "text": "BẪY 2: MƠ SÓNG TIỀN RẺ", "font": "title", "size": 38 },
+    { "id": "e5", "text": "Ngoại rút 6 tỷ USD - VNI sát 1.600", "font": "hand", "size": 36 },
+    { "id": "e6", "text": "đừng để tiêu đề dẫn dắt ví tiền!", "font": "hand", "size": 48 }
+  ]
+}
