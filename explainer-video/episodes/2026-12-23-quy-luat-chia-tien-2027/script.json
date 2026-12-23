@@ -37,14 +37,14 @@
     {
       "id": "s06",
       "chapter": "C",
-      "text_display": "Lạm phát 11 tháng năm 2026 là 4,44%, trong khi lãi tiết kiệm online 12 tháng vẫn 6,8 đến 7% mỗi năm — trừ đi vẫn lãi thực dương hơn 2,3%!",
-      "text_tts": "Lạm phát mười một tháng năm hai nghìn không trăm hai mươi sáu là bốn phẩy bốn mươi tư phần trăm, trong khi lãi tiết kiệm online mười hai tháng vẫn sáu phẩy tám đến bảy phần trăm mỗi năm, trừ đi vẫn lãi thực dương hơn hai phẩy ba phần trăm!"
+      "text_display": "Lạm phát 11 tháng là 4,44%, trong khi tiết kiệm online 12 tháng vẫn 6,8 đến 7% — trừ đi vẫn lãi thực dương hơn 2,3%!",
+      "text_tts": "Lạm phát mười một tháng là bốn phẩy bốn mươi tư phần trăm, trong khi tiết kiệm online mười hai tháng vẫn sáu phẩy tám đến bảy phần trăm, trừ đi vẫn lãi thực dương hơn hai phẩy ba phần trăm!"
     },
     {
       "id": "s07",
       "chapter": "C",
-      "text_display": "Tính nhẩm thôi: 120 triệu mang về hơn 8 triệu tiền lãi mỗi năm, gấp đôi lợi suất cho thuê chung cư hiện chỉ 2,5 đến 3,5%.",
-      "text_tts": "Tính nhẩm thôi: một trăm hai mươi triệu mang về hơn tám triệu tiền lãi mỗi năm, gấp đôi lợi suất cho thuê chung cư hiện chỉ hai phẩy năm đến ba phẩy năm phần trăm."
+      "text_display": "Tính nhẩm thôi: 120 triệu mang về hơn 8 triệu mỗi năm, gấp đôi lợi suất cho thuê chung cư chỉ 2,5 đến 3,5%.",
+      "text_tts": "Tính nhẩm thôi: một trăm hai mươi triệu mang về hơn tám triệu mỗi năm, gấp đôi lợi suất cho thuê chung cư chỉ hai phẩy năm đến ba phẩy năm phần trăm."
     },
     {
       "id": "s08",
@@ -55,50 +55,50 @@
     {
       "id": "s09",
       "chapter": "D",
-      "text_display": "Vàng miếng SJC đang chênh mua bán 4 triệu mỗi lượng, còn VN-Index như phiên 22/12 có lúc rớt hơn 24 điểm — nên phải chia nhịp, cấm tất tay.",
-      "text_tts": "Vàng miếng ét giây xi đang chênh mua bán bốn triệu mỗi lượng, còn vi en in đéc như phiên hai mươi hai tháng mười hai có lúc rớt hơn hai mươi tư điểm, nên phải chia nhịp, cấm tất tay."
+      "text_display": "Vàng SJC đang chênh 4 triệu mỗi lượng, còn VN-Index phiên 22/12 có lúc rớt 24 điểm — nên phải chia nhịp, cấm tất tay.",
+      "text_tts": "Vàng ét giây xi đang chênh bốn triệu mỗi lượng, còn vi en in đéc phiên hai mươi hai tháng mười hai có lúc rớt hai mươi tư điểm, nên phải chia nhịp, cấm tất tay."
     },
     {
       "id": "s10",
       "chapter": "D",
-      "text_display": "Mặt khác, cái bẫy đau nhất của nhỏ lẻ Việt Nam lại nằm ngay trong câu 'không bỏ trứng một giỏ'.",
-      "text_tts": "Mặt khác, cái bẫy đau nhất của nhỏ lẻ Việt Nam lại nằm ngay trong câu không bỏ trứng một giỏ."
+      "text_display": "Mặt khác, bẫy đau nhất của nhỏ lẻ Việt Nam lại nằm ngay trong câu 'không bỏ trứng một giỏ'.",
+      "text_tts": "Mặt khác, bẫy đau nhất của nhỏ lẻ Việt Nam lại nằm ngay trong câu không bỏ trứng một giỏ."
     },
     {
       "id": "s11",
       "chapter": "D",
-      "text_display": "Ôm đất nền, cổ phiếu bất động sản lẫn trái phiếu địa ốc — tưởng 3 giỏ, nhưng lãi suất neo cao là cả 3 cùng đóng băng.",
-      "text_tts": "Ôm đất nền, cổ phiếu bất động sản lẫn trái phiếu địa ốc, tưởng ba giỏ, nhưng lãi suất neo cao là cả ba cùng đóng băng."
+      "text_display": "Ôm đất nền, cổ phiếu BĐS lẫn trái phiếu địa ốc — tưởng 3 giỏ, nhưng lãi cao là cả 3 cùng đóng băng.",
+      "text_tts": "Ôm đất nền, cổ phiếu bất động sản lẫn trái phiếu địa ốc, tưởng ba giỏ, nhưng lãi cao là cả ba cùng đóng băng."
     },
     {
       "id": "s12",
       "chapter": "D",
-      "text_display": "Chưa kể vốn mỏng mà rải 5 đến 6 chỗ: riêng chênh mua bán gần 3% và phí giao dịch đã bào mòn sạch lãi cả năm.",
-      "text_tts": "Chưa kể vốn mỏng mà rải năm đến sáu chỗ: riêng chênh mua bán gần ba phần trăm và phí giao dịch đã bào mòn sạch lãi cả năm."
+      "text_display": "Vốn mỏng mà rải 5 đến 6 chỗ: riêng chênh gần 3% và phí giao dịch đã bào mòn sạch lãi cả năm.",
+      "text_tts": "Vốn mỏng mà rải năm đến sáu chỗ: riêng chênh gần ba phần trăm và phí giao dịch đã bào mòn sạch lãi cả năm."
     },
     {
       "id": "s13",
       "chapter": "E",
-      "text_display": "Trước khi xuống tiền năm 2027, cứ soi nhanh 4 câu hỏi sống còn này:",
-      "text_tts": "Trước khi xuống tiền năm hai nghìn không trăm hai mươi bảy, cứ soi nhanh bốn câu hỏi sống còn này:"
+      "text_display": "Trước khi xuống tiền năm 2027, soi nhanh 4 chốt chặn này:",
+      "text_tts": "Trước khi xuống tiền năm hai nghìn không trăm hai mươi bảy, soi nhanh bốn chốt chặn này:"
     },
     {
       "id": "s14",
       "chapter": "E",
-      "text_display": "Đủ 6 tháng phòng thân chưa? Lợi nhuận kỳ vọng có vượt nổi mốc 7% gửi ngân hàng?",
-      "text_tts": "Đủ sáu tháng phòng thân chưa? Lợi nhuận kỳ vọng có vượt nổi mốc bảy phần trăm gửi ngân hàng?"
+      "text_display": "Đủ 6 tháng phòng thân chưa? Lợi nhuận kỳ vọng có vượt 7% gửi ngân hàng?",
+      "text_tts": "Đủ sáu tháng phòng thân chưa? Lợi nhuận kỳ vọng có vượt bảy phần trăm gửi ngân hàng?"
     },
     {
       "id": "s15",
       "chapter": "E",
-      "text_display": "Phí chênh có ăn quá 3% không? Và lỡ lãi suất tăng, các rổ có rủ nhau sập chung?",
-      "text_tts": "Phí chênh có ăn quá ba phần trăm không? Và lỡ lãi suất tăng, các rổ có rủ nhau sập chung?"
+      "text_display": "Phí chênh có ăn quá 3% không? Và lãi tăng thì các rổ có sập chung?",
+      "text_tts": "Phí chênh có ăn quá ba phần trăm không? Và lãi tăng thì các rổ có sập chung?"
     },
     {
       "id": "s16",
       "chapter": "F",
-      "text_display": "Lưu ngay checklist này để mở ra soi trước mỗi lần rút ví, và theo dõi Góc nhìn đa chiều nhé!",
-      "text_tts": "Lưu ngay bảng bốn chốt chặn này để mở ra soi trước mỗi lần rút ví, và theo dõi Góc nhìn đa chiều nhé!"
+      "text_display": "Lưu ngay 4 chốt chặn này để soi trước mỗi lần rút ví, và theo dõi Góc nhìn đa chiều nhé!",
+      "text_tts": "Lưu ngay bốn chốt chặn này để soi trước mỗi lần rút ví, và theo dõi Góc nhìn đa chiều nhé!"
     }
   ]
 }

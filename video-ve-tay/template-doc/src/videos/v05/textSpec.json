@@ -1,0 +1,50 @@
+{
+  "fonts": {
+    "title": "Oswald-Bold.ttf",
+    "hand": "Caveat-Bold.ttf"
+  },
+  "items": [
+    { "id": "a1", "text": "300 TRIỆU CUỐI 2026", "font": "title", "size": 70 },
+    { "id": "a_l", "text": "Chia nhiều giỏ", "font": "hand", "size": 46 },
+    { "id": "a_bk", "text": "BANK", "font": "title", "size": 32 },
+    { "id": "a2", "text": "CHIA SAI = THUA TIẾT KIỆM!", "font": "title", "size": 54 },
+    { "id": "a3", "text": "chia sai thứ tự", "font": "hand", "size": 50 },
+    { "id": "a4", "text": "bay sạch 3 năm tiền lãi!", "font": "hand", "size": 50 },
+
+    { "id": "b1", "text": "KHIÊN DỰ PHÒNG 30%", "font": "title", "size": 58 },
+    { "id": "b2", "text": "15tr x 6 tháng", "font": "title", "size": 44 },
+    { "id": "b3", "text": "= 90 TRIỆU", "font": "title", "size": 58 },
+    { "id": "b4", "text": "Khóa vào tiết kiệm kỳ hạn ngắn", "font": "hand", "size": 48 },
+    { "id": "b5", "text": "CẤM NHÉT VÀNG / CỔ PHIẾU!", "font": "title", "size": 42 },
+    { "id": "b6", "text": "cần gấp = ép bán ngay đáy!", "font": "hand", "size": 48 },
+
+    { "id": "c1", "text": "NEO LÃI THỰC 40%", "font": "title", "size": 58 },
+    { "id": "c2", "text": "120 TRIỆU: LÃI THỰC DƯƠNG", "font": "title", "size": 46 },
+    { "id": "c_bk", "text": "BANK", "font": "title", "size": 32 },
+    { "id": "c3", "text": "6,8 - 7%/năm", "font": "title", "size": 42 },
+    { "id": "c4", "text": "CPI 4,44%", "font": "title", "size": 34 },
+    { "id": "c5", "text": "Lãi thực hơn +2,3%", "font": "title", "size": 40 },
+    { "id": "c6", "text": "120TR THU HƠN 8 TRIỆU/NĂM", "font": "title", "size": 48 },
+    { "id": "c7", "text": "Thuê chung cư: chỉ 2,5 - 3,5%/năm", "font": "title", "size": 40 },
+    { "id": "c8", "text": "tiết kiệm cao gấp đôi!", "font": "hand", "size": 52 },
+
+    { "id": "d1", "text": "TĂNG TRƯỞNG: TỐI ĐA 30%", "font": "title", "size": 52 },
+    { "id": "d2", "text": "90TR nhàn rỗi trên 3 năm", "font": "hand", "size": 44 },
+    { "id": "d3a", "text": "SJC chênh 4tr/lượng", "font": "title", "size": 34 },
+    { "id": "d3b", "text": "VN-Index rớt 24 điểm", "font": "title", "size": 34 },
+    { "id": "d4", "text": "chia nhỏ nhịp, cấm tất tay!", "font": "hand", "size": 42 },
+    { "id": "d5", "text": "MẶT KHÁC: BẪY GIỎ GIẢ", "font": "title", "size": 58 },
+    { "id": "d_b1", "text": "ĐẤT NỀN", "font": "title", "size": 30 },
+    { "id": "d_b2", "text": "CP ĐỊA ỐC", "font": "title", "size": 30 },
+    { "id": "d_b3", "text": "TRÁI PHIẾU", "font": "title", "size": 30 },
+    { "id": "d6", "text": "cùng buộc 1 dây lãi suất!", "font": "hand", "size": 44 },
+    { "id": "d7", "text": "CHIA VỤN: PHÍ GẦN 3%", "font": "title", "size": 38 },
+    { "id": "d8", "text": "bào mòn sạch lãi cả năm!", "font": "hand", "size": 44 },
+
+    { "id": "e1", "text": "4 CHỐT CHẶN 2027", "font": "title", "size": 74 },
+    { "id": "e2", "text": "1. Đủ 6 tháng phòng thân?", "font": "title", "size": 42 },
+    { "id": "e3", "text": "2. Lợi nhuận vượt 7%/năm?", "font": "title", "size": 42 },
+    { "id": "e4", "text": "3. Phí và chênh dưới 3%?", "font": "title", "size": 42 },
+    { "id": "e5", "text": "4. Khác chu kỳ lãi suất?", "font": "title", "size": 42 }
+  ]
+}
