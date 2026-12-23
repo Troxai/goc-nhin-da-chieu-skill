@@ -35,6 +35,8 @@ on:
 jobs:
   render:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -81,9 +83,14 @@ jobs:
           VID_ID="$(echo "$COMP_ID" | tr '[:upper:]' '[:lower:]')"
           cd video-ve-tay/template-doc
           python3 tools/make_text.py src/data/textSpec.json src/data/text.json
-          if [ -f "src/videos/${VID_ID}/textSpec.json" ]; then
-            python3 tools/make_text.py "src/videos/${VID_ID}/textSpec.json" "src/videos/${VID_ID}/text.json"
-          fi
+          for spec in src/videos/*/textSpec.json; do
+            [ -f "$spec" ] || continue
+            dir="$(dirname "$spec")"
+            if [ "$dir" = "src/videos/${VID_ID}" ] || [ ! -f "${dir}/text.json" ]; then
+              echo "Building ${dir}/text.json from ${spec}..."
+              python3 tools/make_text.py "$spec" "${dir}/text.json"
+            fi
+          done
           if [ -n "$VOICE_DIR" ]; then
             mkdir -p "public/${VID_ID}"
             python3 - "../../${VOICE_DIR}" "public/${VID_ID}/mix.wav" <<'PY'
@@ -140,3 +147,21 @@ jobs:
           name: ve-tay-${{ github.event.inputs.composition }}
           path: video-ve-tay/${{ github.event.inputs.template }}/out/
           retention-days: 7
+
+      - name: Commit rendered outputs back to v06 branch
+        if: ${{ success() && github.ref_name == 'feat/v06-bom-3-trieu-ty-lai-suat' }}
+        env:
+          TEMPLATE: ${{ github.event.inputs.template }}
+          COMP_ID: ${{ github.event.inputs.composition }}
+        run: |
+          VID_ID="$(echo "$COMP_ID" | tr '[:upper:]' '[:lower:]')"
+          mkdir -p video-ve-tay/template-doc/delivered
+          cp "video-ve-tay/${TEMPLATE}/out/"* video-ve-tay/template-doc/delivered/
+          ls -lh video-ve-tay/template-doc/delivered/
+          if [ -f "video-ve-tay/${TEMPLATE}/src/videos/${VID_ID}/text.json" ]; then
+            git add "video-ve-tay/${TEMPLATE}/src/videos/${VID_ID}/text.json"
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add video-ve-tay/template-doc/delivered
+          git diff --cached --quiet || (git commit -m "Auto render-ve-tay (${COMP_ID})" && git push)
