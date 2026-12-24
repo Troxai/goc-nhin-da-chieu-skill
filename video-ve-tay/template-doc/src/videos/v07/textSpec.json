@@ -1,0 +1,48 @@
+{
+  "fonts": {
+    "title": "Oswald-Bold.ttf",
+    "hand": "Caveat-Bold.ttf"
+  },
+  "items": [
+    { "id": "a1", "text": "CẮT LỖ 400 TRIỆU", "font": "title", "size": 72 },
+    { "id": "a_tag", "text": "-400 TR", "font": "title", "size": 38 },
+    { "id": "a2", "text": "đóng 600, bán 200", "font": "hand", "size": 48 },
+    { "id": "a3", "text": "SAO VẪN KHÔNG AI MUA?", "font": "title", "size": 60 },
+    { "id": "a4", "text": "cuối 2026: giảm giá khắp nơi", "font": "hand", "size": 44 },
+    { "id": "a5", "text": "KHOAN RÚT TIỀN: COI CHỪNG!", "font": "title", "size": 38 },
+
+    { "id": "b1", "text": "VÍ DỤ THẬT: BÌNH DƯƠNG", "font": "title", "size": 48 },
+    { "id": "b_hd", "text": "HĐ CĂN 65 m2", "font": "title", "size": 26 },
+    { "id": "b2", "text": "ĐÃ ĐÓNG 15% = 600 TRIỆU", "font": "title", "size": 34 },
+    { "id": "b3", "text": "RAO BÁN 200 TR (-400 TR)", "font": "title", "size": 38 },
+    { "id": "b4", "text": "thoát hàng gấp trước Tết", "font": "hand", "size": 44 },
+    { "id": "b_15", "text": "Đã đóng 15%", "font": "title", "size": 28 },
+    { "id": "b_85", "text": "Còn lại 85%", "font": "title", "size": 28 },
+    { "id": "b5", "text": "GÁNH TIẾP 85% TỚI NĂM 2028!", "font": "title", "size": 44 },
+    { "id": "b6", "text": "chưa nhận nhà đã đóng dài cổ", "font": "hand", "size": 40 },
+
+    { "id": "c1", "text": "GIẢM GIÁ NHƯNG ĐÓNG BĂNG", "font": "title", "size": 44 },
+    { "id": "c2", "text": "96 XUỐNG 83 TR/m2", "font": "title", "size": 44 },
+    { "id": "c3", "text": "bình quân cả nước: -13%", "font": "hand", "size": 44 },
+    { "id": "c4", "text": "62% MÔI GIỚI: GD GIẢM HƠN 50%", "font": "title", "size": 42 },
+    { "id": "c5", "text": "thanh khoản rớt hơn một nửa", "font": "hand", "size": 44 },
+    { "id": "c6", "text": "63% VẪN TIN ĐÂY LÀ ĐÁY!", "font": "title", "size": 44 },
+    { "id": "c7", "text": "mua xong rồi bán lại cho ai?", "font": "hand", "size": 50 },
+
+    { "id": "d1", "text": "NÚI NỢ CHỦ ĐẦU TƯ 2027", "font": "title", "size": 46 },
+    { "id": "d2", "text": "156.000 TỶ ĐÁO HẠN", "font": "title", "size": 46 },
+    { "id": "d3", "text": "trái phiếu BĐS năm 2027", "font": "hand", "size": 44 },
+    { "id": "d_tp", "text": "Tỷ trọng BĐS", "font": "title", "size": 26 },
+    { "id": "d4", "text": "CHIẾM 57% TOÀN THỊ TRƯỜNG", "font": "title", "size": 44 },
+    { "id": "d5", "text": "lãi phát hành mới: 12-13%/năm", "font": "hand", "size": 46 },
+    { "id": "d6", "text": "GIA HẠN = CHỈ DỜI NGÀY TRẢ", "font": "title", "size": 38 },
+    { "id": "d7", "text": "dự án chậm: người ôm giấy chịu!", "font": "hand", "size": 42 },
+
+    { "id": "e1", "text": "MẶT KHÁC: 2 BẪY NHỎ LẺ", "font": "title", "size": 56 },
+    { "id": "e2", "text": "BẪY 1: HAM RẺ 400 TRIỆU", "font": "title", "size": 38 },
+    { "id": "e3", "text": "lãi thả nổi 16-18%, nhà chưa nhận!", "font": "hand", "size": 38 },
+    { "id": "e4", "text": "BẪY 2: BẮT ĐÁY TRÊN GIẤY", "font": "title", "size": 38 },
+    { "id": "e5", "text": "tiền mặt: chọn nhà có sổ, cho thuê", "font": "hand", "size": 36 },
+    { "id": "e6", "text": "Ưu tiên pháp lý sạch + dòng tiền thật!", "font": "hand", "size": 44 }
+  ]
+}

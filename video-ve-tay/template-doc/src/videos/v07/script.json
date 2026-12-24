@@ -1,0 +1,34 @@
+{
+  "so": 7,
+  "slug": "bay-cat-lo-trai-phieu-bds-2027",
+  "nhom": "CẢNH BÁO",
+  "tieu_de": "Đóng 600 triệu bán lại 200 triệu — bẫy cắt lỗ BĐS & 156.000 tỷ trái phiếu đáo hạn 2027",
+  "nguon": "VietnamFinance/Znews, CafeF/Batdongsan.com.vn (21/12/2026), S&I Ratings/VietnamPlus, OCBS (23/12/2026), HoREA · Góc nhìn đa chiều",
+  "bia": ["CẮT LỖ 400TR", "COI CHỪNG *BẪY*?"],
+  "chuong": {
+    "A": { "nhan": "CẢNH BÁO · BĐS", "tua": "CẮT LỖ *400 TRIỆU* · SAO VẪN Ế?" },
+    "B": { "nhan": "VÍ DỤ CÓ THẬT", "tua": "GÁNH TIẾP *85%* TỚI 2028" },
+    "C": { "nhan": "NGHỊCH LÝ THỊ TRƯỜNG", "tua": "GIÁ GIẢM *13%* · GD RỚT *50%*" },
+    "D": { "nhan": "NÚI NỢ 2027", "tua": "*156.000 TỶ* TRÁI PHIẾU ĐÁO HẠN" },
+    "E": { "nhan": "MẶT KHÁC", "tua": "HAI *BẪY NHỎ LẺ* CUỐI NĂM" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "GIỮ *DÒNG TIỀN* MỚI THẮNG" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "THEO DÕI ĐỂ *XEM THÊM*" },
+  "sentences": [
+    { "id": "s01", "canh": "A", "text": "Đóng 600 triệu, rao bán lại chỉ 200 triệu — cắt lỗ 400 triệu sao vẫn ế?" },
+    { "id": "s02", "canh": "A", "text": "Cuối năm 2026, thấy biển giảm giá khắp nơi — khoan rút tiền, coi chừng dính bẫy!" },
+    { "id": "s03", "canh": "B", "text": "Ví dụ có thật ở Bình Dương cũ: căn 65 m² đã đóng 15%, tức 600 triệu đồng." },
+    { "id": "s04", "canh": "B", "text": "Chủ cũ bán hợp đồng 200 triệu, chịu mất đứt 400 triệu để thoát hàng trước Tết." },
+    { "id": "s05", "canh": "B", "text": "Nhưng phần chìm mới đáng sợ: người mua lại vẫn phải gánh tiếp 85% còn lại tới tận năm 2028!" },
+    { "id": "s06", "canh": "C", "text": "Nhìn rộng ra cả nước: giá rao bán bình quân đã hạ từ 96 xuống 83 triệu/m², giảm khoảng 13%." },
+    { "id": "s07", "canh": "C", "text": "Nghe thì thơm, nhưng 62% môi giới báo lượng giao dịch quý này rớt hơn một nửa!" },
+    { "id": "s08", "canh": "C", "text": "Thế mà 63% người được hỏi vẫn tin đây là đáy — bạn mua xong rồi bán lại cho ai?" },
+    { "id": "s09", "canh": "D", "text": "Đằng sau làn sóng thoát hàng còn có núi nợ của chủ đầu tư: năm 2027, 156.000 tỷ trái phiếu BĐS đáo hạn." },
+    { "id": "s10", "canh": "D", "text": "Chiếm 57% toàn thị trường, trong khi lãi vay trái phiếu mới nhiều lô vọt 12 đến 13% một năm!" },
+    { "id": "s11", "canh": "D", "text": "Đảo nợ hay gia hạn chỉ dời ngày trả — dự án chậm tiến độ thì người ôm giấy chịu trận đầu tiên." },
+    { "id": "s12", "canh": "E", "text": "Mặt khác, đừng tưởng thấy chữ cắt lỗ là hời — người nhỏ lẻ rất dễ sập hai bẫy cùng lúc!" },
+    { "id": "s13", "canh": "E", "text": "Ham rẻ 400 triệu rồi ôm trọn nghĩa vụ đóng tiếp — lỡ lãi thả nổi vọt 16 đến 18% trong khi nhà chưa nhận để cho thuê!" },
+    { "id": "s14", "canh": "E", "text": "Bắt đáy theo đám đông trên giấy thì dễ kẹt vốn — có tiền mặt sẵn, chỉ soi nhà đã có sổ và ra dòng tiền ngay." },
+    { "id": "s15", "canh": "F", "text": "Mua lúc ai cũng hoảng thì dễ, giữ được dòng tiền mới thắng. Lưu lại và theo dõi Góc nhìn đa chiều nhé!" }
+  ]
+}
