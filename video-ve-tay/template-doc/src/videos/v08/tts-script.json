@@ -1,0 +1,94 @@
+{
+  "lines": [
+    {
+      "id": "s01",
+      "canh": "A",
+      "text_display": "Có 3 tỷ đồng: gửi ngân hàng lấy 210 triệu một năm, sao nhiều người vẫn mua căn hộ cho thuê có 60 triệu?",
+      "text_tts": "Có ba tỷ đồng: gửi ngân hàng lấy hai trăm mười triệu một năm, sao nhiều người vẫn mua căn hộ cho thuê có sáu mươi triệu?"
+    },
+    {
+      "id": "s02",
+      "canh": "A",
+      "text_display": "Nghe ngược đời đúng không? Nhưng mở sổ sách cuối năm 2026 ra mới thấy rõ ai đang lời, ai đang gồng.",
+      "text_tts": "Nghe ngược đời đúng không? Nhưng mở sổ sách cuối năm hai nghìn không trăm hai mươi sáu ra mới thấy rõ ai đang lời, ai đang gồng."
+    },
+    {
+      "id": "s03",
+      "canh": "B",
+      "text_display": "Cửa thứ nhất là gửi tiết kiệm: với mức trực tuyến 7%/năm, 3 tỷ đẻ ngay 210 triệu — hơn 17 triệu mỗi tháng.",
+      "text_tts": "Cửa thứ nhất là gửi tiết kiệm: với mức trực tuyến bảy phần trăm một năm, ba tỷ đẻ ngay hai trăm mười triệu, hơn mười bảy triệu mỗi tháng."
+    },
+    {
+      "id": "s04",
+      "canh": "B",
+      "text_display": "Cuối năm 2025 lãi chỉ quanh 4,8%, giờ ai đủ điều kiện gói ưu đãi 9,2% còn cầm về tới 276 triệu một năm!",
+      "text_tts": "Cuối năm hai nghìn không trăm hai mươi lăm lãi chỉ quanh bốn phẩy tám phần trăm, giờ ai đủ điều kiện gói ưu đãi chín phẩy hai phần trăm còn cầm về tới hai trăm bảy mươi sáu triệu một năm!"
+    },
+    {
+      "id": "s05",
+      "canh": "C",
+      "text_display": "Cửa thứ hai là căn hộ 3 tỷ cho thuê: dữ liệu Savills và Batdongsan cho thấy tỷ suất toàn TP.HCM chỉ 2 đến 2,5%.",
+      "text_tts": "Cửa thứ hai là căn hộ ba tỷ cho thuê: dữ liệu Sa-vin và Bất động sản cho thấy tỷ suất toàn Thành phố Hồ Chí Minh chỉ hai đến hai phẩy năm phần trăm."
+    },
+    {
+      "id": "s06",
+      "canh": "C",
+      "text_display": "Tức cả năm thu về 60 đến 75 triệu — chừng 5 đến 6 triệu một tháng, chưa trừ phí quản lý, bảo trì và tháng trống phòng.",
+      "text_tts": "Tức cả năm thu về sáu mươi đến bảy mươi lăm triệu, chừng năm đến sáu triệu một tháng, chưa trừ phí quản lý, bảo trì và tháng trống phòng."
+    },
+    {
+      "id": "s07",
+      "canh": "C",
+      "text_display": "Chỉ riêng tiền mặt hàng năm thôi, gửi ngân hàng đang bỏ túi gấp gần 3 lần cho thuê — lệch 135 đến 150 triệu đồng!",
+      "text_tts": "Chỉ riêng tiền mặt hàng năm thôi, gửi ngân hàng đang bỏ túi gấp gần ba lần cho thuê, lệch một trăm ba mươi lăm đến một trăm năm mươi triệu đồng!"
+    },
+    {
+      "id": "s08",
+      "canh": "D",
+      "text_display": "Vậy sao người ta vẫn mua? Vì họ đặt cược vào phần tăng giá: nhà phải tăng 4,5 đến 5% mỗi năm mới ngang lãi gửi 7%.",
+      "text_tts": "Vậy sao người ta vẫn mua? Vì họ đặt cược vào phần tăng giá: nhà phải tăng bốn phẩy năm đến năm phần trăm mỗi năm mới ngang lãi gửi bảy phần trăm."
+    },
+    {
+      "id": "s09",
+      "canh": "D",
+      "text_display": "Còn so với mốc 9,2%, căn hộ phải tăng tới 7% mỗi năm — cộng phần bù rủi ro và thanh khoản, chuyên gia tính phải đạt 20 đến 22%!",
+      "text_tts": "Còn so với mốc chín phẩy hai phần trăm, căn hộ phải tăng tới bảy phần trăm mỗi năm, cộng phần bù rủi ro và thanh khoản, chuyên gia tính phải đạt hai mươi đến hai mươi hai phần trăm!"
+    },
+    {
+      "id": "s10",
+      "canh": "D",
+      "text_display": "Nghĩa là căn 3 tỷ phải sinh ra 600 triệu mỗi năm mới bõ công chôn vốn — chuyện cực khó khi thanh khoản chưa nóng lại.",
+      "text_tts": "Nghĩa là căn ba tỷ phải sinh ra sáu trăm triệu mỗi năm mới bõ công chôn vốn, chuyện cực khó khi thanh khoản chưa nóng lại."
+    },
+    {
+      "id": "s11",
+      "canh": "E",
+      "text_display": "Mặt khác, đừng vội chọn cực đoan nào — người nhỏ lẻ rất dễ sập hai bẫy đau ví ngay lúc này!",
+      "text_tts": "Mặt khác, đừng vội chọn cực đoan nào, người nhỏ lẻ rất dễ sập hai bẫy đau ví ngay lúc này!"
+    },
+    {
+      "id": "s12",
+      "canh": "E",
+      "text_display": "Bẫy một: khóa 60 đến 80% tài sản vào nhà rồi vay thêm lãi thả nổi 13 đến 15%, tiền thuê 6 triệu không đủ trả một góc tiền lãi!",
+      "text_tts": "Bẫy một: khóa sáu mươi đến tám mươi phần trăm tài sản vào nhà rồi vay thêm lãi thả nổi mười ba đến mười lăm phần trăm, tiền thuê sáu triệu không đủ trả một góc tiền lãi!"
+    },
+    {
+      "id": "s13",
+      "canh": "E",
+      "text_display": "Bẫy hai: nghe biển 9,2% tưởng dễ ăn nhưng kèm điều kiện gửi mới, trong khi lạm phát 11 tháng đã ăn mất 4,44%!",
+      "text_tts": "Bẫy hai: nghe biển chín phẩy hai phần trăm tưởng dễ ăn nhưng kèm điều kiện gửi mới, trong khi lạm phát mười một tháng đã ăn mất bốn phẩy bốn mươi tư phần trăm!"
+    },
+    {
+      "id": "s14",
+      "canh": "E",
+      "text_display": "Khi 80% dự án khu Đông đã giảm 15 đến 20% từ tháng 3, giữ tiền mặt sẵn mới cho bạn quyền mặc cả — khoảng giữa năm 2027 hãy soi lại!",
+      "text_tts": "Khi tám mươi phần trăm dự án khu Đông đã giảm mười lăm đến hai mươi phần trăm từ tháng ba, giữ tiền mặt sẵn mới cho bạn quyền mặc cả, khoảng giữa năm hai nghìn không trăm hai mươi bảy hãy soi lại!"
+    },
+    {
+      "id": "s15",
+      "canh": "F",
+      "text_display": "Có 3 tỷ không khó ở chỗ chọn nhà hay chọn ngân hàng — khó ở chỗ giữ dòng tiền sống khỏe. Lưu lại và theo dõi Góc nhìn đa chiều nhé!",
+      "text_tts": "Có ba tỷ không khó ở chỗ chọn nhà hay chọn ngân hàng, khó ở chỗ giữ dòng tiền sống khỏe. Lưu lại và theo dõi Góc nhìn đa chiều nhé!"
+    }
+  ]
+}
