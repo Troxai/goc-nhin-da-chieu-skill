@@ -1,0 +1,123 @@
+{
+  "fps": 30,
+  "frames": 4461,
+  "cues": {
+    "s01": {
+      "start": 12,
+      "end": 276,
+      "scene": 1
+    },
+    "s02": {
+      "start": 284,
+      "end": 540,
+      "scene": 1
+    },
+    "s03": {
+      "start": 548,
+      "end": 653,
+      "scene": 1
+    },
+    "s04": {
+      "start": 661,
+      "end": 783,
+      "scene": 2
+    },
+    "s05": {
+      "start": 791,
+      "end": 1038,
+      "scene": 2
+    },
+    "s06": {
+      "start": 1046,
+      "end": 1242,
+      "scene": 2
+    },
+    "s07": {
+      "start": 1250,
+      "end": 1516,
+      "scene": 2
+    },
+    "s08": {
+      "start": 1524,
+      "end": 1658,
+      "scene": 2
+    },
+    "s09": {
+      "start": 1666,
+      "end": 1829,
+      "scene": 3
+    },
+    "s10": {
+      "start": 1836,
+      "end": 2204,
+      "scene": 3
+    },
+    "s11": {
+      "start": 2212,
+      "end": 2531,
+      "scene": 3
+    },
+    "s12": {
+      "start": 2539,
+      "end": 2709,
+      "scene": 4
+    },
+    "s13": {
+      "start": 2717,
+      "end": 2961,
+      "scene": 4
+    },
+    "s14": {
+      "start": 2969,
+      "end": 3346,
+      "scene": 4
+    },
+    "s15": {
+      "start": 3353,
+      "end": 3629,
+      "scene": 5
+    },
+    "s16": {
+      "start": 3637,
+      "end": 3929,
+      "scene": 5
+    },
+    "s17": {
+      "start": 3937,
+      "end": 4199,
+      "scene": 5
+    },
+    "s18": {
+      "start": 4206,
+      "end": 4393,
+      "scene": 5
+    }
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 12,
+      "end": 653
+    },
+    {
+      "scene": 2,
+      "start": 661,
+      "end": 1658
+    },
+    {
+      "scene": 3,
+      "start": 1666,
+      "end": 2531
+    },
+    {
+      "scene": 4,
+      "start": 2539,
+      "end": 3346
+    },
+    {
+      "scene": 5,
+      "start": 3353,
+      "end": 4393
+    }
+  ]
+}
