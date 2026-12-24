@@ -1,0 +1,30 @@
+{
+  "so": 3,
+  "nhom": "NHÀ Ở XÃ HỘI",
+  "nguon": "VBHN 24/VBHN-BXD · Hiệu lực 07/04/2026",
+  "bia": ["ĐIỀU KIỆN MUA", "*NHÀ Ở XÃ HỘI* 2026"],
+  "chuong": {
+    "A": { "nhan": "HƯỚNG DẪN 2026", "tua": "4 ĐIỀU CẦN BIẾT *MUA NOXH*" },
+    "B": { "nhan": "MỤC 1 · NHÀ Ở", "tua": "CHƯA CÓ SỔ HOẶC *DƯỚI 15M²*" },
+    "C": { "nhan": "MỤC 2 · THU NHẬP", "tua": "TRẦN MỚI *25 - 35 - 50* TRIỆU" },
+    "D": { "nhan": "MỤC 3 · HỒ SƠ", "tua": "HẠN *12 THÁNG* · BỐC THĂM" },
+    "E": { "nhan": "MỤC 4 · VAY VỐN", "tua": "VAY *80%* · LÃI *5,4%*/NĂM" },
+    "F": { "nhan": "THÔNG TIN NOXH", "tua": "LƯU LẠI ĐỂ *ĐỐI CHIẾU*" }
+  },
+  "ket": { "nhan": "THÔNG TIN NOXH", "tua": "THEO DÕI ĐỂ *XEM LỊCH MỞ BÁN*" },
+  "sentences": [
+    { "id": "s01", "text": "Nếu bạn đang dự định mua Nhà ở xã hội, đây là những điều quan trọng nhất cần biết theo quy định mới áp dụng từ tháng 4 năm 2026." },
+    { "id": "s02", "text": "Chỉ cần đối chiếu lần lượt theo 4 mục sau là bạn biết ngay mình có đủ điều kiện hay không." },
+    { "id": "s03", "text": "Đầu tiên là điều kiện nhà ở: người đứng đơn và vợ hoặc chồng chưa có tên trên sổ đỏ tại tỉnh, thành có dự án." },
+    { "id": "s04", "text": "Trường hợp đã có nhà nhưng chật, bình quân dưới 15 mét vuông sàn một người vẫn được xét — UBND xã sẽ xác nhận trong vòng 7 ngày." },
+    { "id": "s05", "text": "Tiếp theo là mức thu nhập bình quân thực nhận 12 tháng liền kề." },
+    { "id": "s06", "text": "Độc thân không quá 25 triệu một tháng, độc thân nuôi con dưới 18 tuổi không quá 35 triệu, còn đã kết hôn tổng hai vợ chồng không quá 50 triệu một tháng." },
+    { "id": "s07", "text": "Người đi làm sẽ do cơ quan xác nhận; còn lao động tự do thì tự kê khai, mang ra Công an xã nơi thường trú hoặc tạm trú xác nhận trong 7 ngày." },
+    { "id": "s08", "text": "Khi chuẩn bị giấy tờ, bạn nhớ mốc 12 tháng: giấy xác nhận chỉ có giá trị trong 1 năm, nên hãy làm gần thời điểm dự án nhận hồ sơ." },
+    { "id": "s09", "text": "Mỗi người chỉ được đăng ký một dự án tại một thời điểm." },
+    { "id": "s10", "text": "Nếu số hồ sơ hợp lệ nhiều hơn số căn hộ, chủ đầu tư sẽ tổ chức bốc thăm, trong đó có ưu tiên cho người có công, người khuyết tật, tái định cư và nữ đơn thân." },
+    { "id": "s11", "text": "Về tài chính, bạn có thể vay ưu đãi tại Ngân hàng Chính sách xã hội tới 80% giá trị hợp đồng." },
+    { "id": "s12", "text": "Lãi suất hiện ở mức 5,4% một năm và thời hạn vay tối đa lên tới 25 năm." },
+    { "id": "s13", "text": "Lưu ngay video này để tự đối chiếu hồ sơ của mình, và bấm theo dõi kênh để cập nhật lịch mở bán các dự án Nhà ở xã hội mới nhất nhé." }
+  ]
+}
