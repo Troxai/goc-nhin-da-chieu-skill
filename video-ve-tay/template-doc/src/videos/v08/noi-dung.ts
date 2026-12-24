@@ -98,7 +98,7 @@ const draw: BoardSpec['draw'] = {
 
     cue('s06');
     divider(A, -4);
-    const cs = A.grab(() => cash(A, [-355, 42], 165, 82, [18, -12]));
+    const cs = A.grab(() => cash(A, [-335, 140], 165, 82, [18, -12]));
     float(cs, 5, 92);
     sayC(A, T.c4, 125, 76, RED);
     sayC(A, T.c5, 125, 136, NAVY);

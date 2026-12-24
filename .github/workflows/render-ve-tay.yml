@@ -162,7 +162,7 @@ jobs:
           v = json.load(open(f"video-ve-tay/{tpl}/src/videos/{vid}/voice.json", encoding="utf-8"))
           fps = v.get("fps", 30)
           for sc in v["scenes"]:
-              ts = max(0.0, sc["end"] / fps - 0.15)
+              ts = max(0.0, sc["end"] / fps - 1.8)
               if sc["canh"] == "F":
                   ts = max(ts, v["frames"] / fps - 0.6)
               out = f"video-ve-tay/template-doc/delivered/previews/cell_{sc['canh']}.jpg"
