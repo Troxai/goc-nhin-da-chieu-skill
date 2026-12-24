@@ -12,7 +12,7 @@
     { "id": "a5", "text": "KHOAN RÚT TIỀN: COI CHỪNG!", "font": "title", "size": 38 },
 
     { "id": "b1", "text": "VÍ DỤ THẬT: BÌNH DƯƠNG", "font": "title", "size": 48 },
-    { "id": "b_hd", "text": "HĐ CĂN 65 m2", "font": "title", "size": 26 },
+    { "id": "b_hd", "text": "HĐ 65 m2", "font": "title", "size": 26 },
     { "id": "b2", "text": "ĐÃ ĐÓNG 15% = 600 TRIỆU", "font": "title", "size": 34 },
     { "id": "b3", "text": "RAO BÁN 200 TR (-400 TR)", "font": "title", "size": 38 },
     { "id": "b4", "text": "thoát hàng gấp trước Tết", "font": "hand", "size": 44 },
