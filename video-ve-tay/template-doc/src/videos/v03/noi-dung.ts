@@ -29,14 +29,14 @@ const draw: BoardSpec['draw'] = {
   B: (A: Art, cue: Cue) => {
     cue('s03');
     point(A, 1, T.b1, 0, -330);
-    const sh = A.grab(() => shield(A, -180, 10, 125, 145));
+    const sh = A.grab(() => shield(A, -185, -35, 115, 130));
     float(sh, 4, 92);
-    sayC(A, T.b2, 140, -10, GREEN);
+    sayC(A, T.b2, 135, -35, GREEN);
     cue('s04');
-    const clk = A.grab(() => alarmClock(A, 170, 145, 72));
+    const clk = A.grab(() => alarmClock(A, 0, 115, 64));
     shake(clk, boxOf(clk).c, 3, 62, 14);
-    sayC(A, T.b3, -120, 200, RED);
-    sayC(A, T.b4, 0, 350, NAVY);
+    sayC(A, T.b3, 0, 245, RED);
+    sayC(A, T.b4, 0, 360, NAVY);
   },
   C: (A: Art, cue: Cue) => {
     cue('s05');
@@ -67,15 +67,15 @@ const draw: BoardSpec['draw'] = {
   E: (A: Art, cue: Cue) => {
     cue('s11');
     point(A, 4, T.e1, 0, -330);
-    const bk = A.grab(() => bank(A, -180, 50, 250, T.e2));
+    const bk = A.grab(() => bank(A, -185, 50, 240, T.e2));
     float(bk, 4, 94);
-    const g = A.grab(() => coins(A, 210, 65, 5, 64));
+    const g = A.grab(() => coins(A, 215, 95, 4, 54));
     pulse(g, boxOf(g).c, 82, 0.06, 0, 14);
-    sayC(A, T.e3, 0, 225, GREEN);
+    sayC(A, T.e3, 0, 235, GREEN);
     cue('s12');
-    const ch = A.grab(() => chartUp(A, 120, -180, 220, 170, GREEN));
+    const ch = A.grab(() => chartUp(A, 115, -205, 210, 145, GREEN));
     pulse(ch, boxOf(ch).c, 85, 0.05, 0, 14);
-    sayC(A, T.e4, 0, 355, NAVY);
+    sayC(A, T.e4, 0, 360, NAVY);
   },
   F: (A: Art, cue: Cue) => ctaCell(A, cue, 's13', 's13'),
 };

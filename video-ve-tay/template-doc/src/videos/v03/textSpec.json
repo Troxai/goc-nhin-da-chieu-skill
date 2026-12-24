@@ -12,7 +12,7 @@
     { "id": "b3", "text": "hoặc dưới 15m2/người", "font": "hand", "size": 58 },
     { "id": "b4", "text": "UBND xã xác nhận trong 7 ngày", "font": "hand", "size": 54 },
     { "id": "c1", "text": "ĐIỀU KIỆN THU NHẬP", "font": "title", "size": 74 },
-    { "id": "c2", "text": "25 - 35 - 50 TR", "font": "title", "size": 56 },
+    { "id": "c2", "text": "25 - 35 - 50 TR", "font": "title", "size": 46 },
     { "id": "c3", "text": "Độc thân 25tr - Nuôi con 35tr", "font": "hand", "size": 54 },
     { "id": "c4", "text": "Vợ chồng 50tr - Tự do: CA xã 7 ngày", "font": "hand", "size": 52 },
     { "id": "d1", "text": "NỘP HỒ SƠ & BỐC THĂM", "font": "title", "size": 72 },
