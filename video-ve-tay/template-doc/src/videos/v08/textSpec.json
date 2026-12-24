@@ -1,0 +1,55 @@
+{
+  "fonts": {
+    "title": "Oswald-Bold.ttf",
+    "hand": "Caveat-Bold.ttf"
+  },
+  "items": [
+    { "id": "a1", "text": "CÓ 3 TỶ ĐỒNG CUỐI 2026", "font": "title", "size": 58 },
+    { "id": "a_vs", "text": "VS", "font": "title", "size": 46 },
+    { "id": "a_bank", "text": "GỬI: 210 TR/NĂM", "font": "title", "size": 34 },
+    { "id": "a_bank_sub", "text": "(lãi online 7%/năm)", "font": "hand", "size": 36 },
+    { "id": "a_rent", "text": "THUÊ: 60 TR/NĂM", "font": "title", "size": 34 },
+    { "id": "a_rent_sub", "text": "(tỷ suất 2%/năm)", "font": "hand", "size": 36 },
+    { "id": "a2", "text": "SAO NHIỀU NGƯỜI VẪN MUA?", "font": "title", "size": 52 },
+    { "id": "a3", "text": "mở sổ sách thật cuối năm 2026", "font": "hand", "size": 46 },
+    { "id": "a4", "text": "AI ĐANG LỜI - AI ĐANG GỒNG?", "font": "title", "size": 40 },
+
+    { "id": "b1", "text": "CỬA 1: GỬI TIẾT KIỆM", "font": "title", "size": 48 },
+    { "id": "b2", "text": "LÃI ONLINE: 7%/NĂM", "font": "title", "size": 38 },
+    { "id": "b3", "text": "210 TRIỆU / NĂM", "font": "title", "size": 50 },
+    { "id": "b4", "text": "hơn 17,5 triệu mỗi tháng", "font": "hand", "size": 44 },
+    { "id": "b_25", "text": "2025: 4,8%", "font": "title", "size": 30 },
+    { "id": "b_26", "text": "2026: 9,2%", "font": "title", "size": 30 },
+    { "id": "b5", "text": "ƯU ĐÃI 9,2% = 276 TR/NĂM", "font": "title", "size": 40 },
+    { "id": "b6", "text": "(23 tr/tháng nếu đủ điều kiện)", "font": "hand", "size": 38 },
+
+    { "id": "c1", "text": "CỬA 2: CĂN HỘ 3 TỶ", "font": "title", "size": 48 },
+    { "id": "c2", "text": "TỶ SUẤT CHỈ 2 - 2,5%", "font": "title", "size": 42 },
+    { "id": "c3", "text": "TP.HCM - Savills & Batdongsan", "font": "hand", "size": 38 },
+    { "id": "c4", "text": "60 - 75 TRIỆU / NĂM", "font": "title", "size": 44 },
+    { "id": "c5", "text": "5 - 6 tr/tháng, chưa trừ phí!", "font": "hand", "size": 40 },
+    { "id": "c_gui", "text": "Gửi 7%", "font": "title", "size": 30 },
+    { "id": "c_thue", "text": "Cho thuê", "font": "title", "size": 30 },
+    { "id": "c6", "text": "GỬI ĐẺ TIỀN GẤP GẦN 3 LẦN", "font": "title", "size": 42 },
+    { "id": "c7", "text": "lệch 135 - 150 triệu đồng mỗi năm!", "font": "hand", "size": 44 },
+
+    { "id": "d1", "text": "CƯỢC VÀO TĂNG GIÁ", "font": "title", "size": 48 },
+    { "id": "d2", "text": "NGANG LÃI GỬI 7%:", "font": "title", "size": 34 },
+    { "id": "d3", "text": "TĂNG 4,5 - 5%/NĂM", "font": "title", "size": 42 },
+    { "id": "d4", "text": "chưa tính bảo trì, trống phòng", "font": "hand", "size": 36 },
+    { "id": "d_m92", "text": "Hòa 9,2%", "font": "title", "size": 28 },
+    { "id": "d_m22", "text": "Đủ bù rủi ro", "font": "title", "size": 28 },
+    { "id": "d5", "text": "SO VỚI 9,2%: PHẢI TĂNG 7%/NĂM", "font": "title", "size": 36 },
+    { "id": "d6", "text": "CỘNG RỦI RO = KỲ VỌNG 20 - 22%!", "font": "title", "size": 38 },
+    { "id": "d7", "text": "600 TRIỆU / NĂM", "font": "title", "size": 50 },
+    { "id": "d8", "text": "mới bõ công chôn 3 tỷ lúc này!", "font": "hand", "size": 42 },
+
+    { "id": "e1", "text": "MẶT KHÁC: 2 BẪY ĐAU VÍ", "font": "title", "size": 54 },
+    { "id": "e2", "text": "BẪY 1: KHÓA 60 - 80% TÀI SẢN", "font": "title", "size": 34 },
+    { "id": "e3", "text": "vay 13-15%, thuê 6 tr không đủ trả lãi!", "font": "hand", "size": 36 },
+    { "id": "e4", "text": "BẪY 2: HAM BIỂN 9,2% ĐIỀU KIỆN", "font": "title", "size": 34 },
+    { "id": "e5", "text": "gửi mới khóa kỳ hạn, CPI 11T 4,44%!", "font": "hand", "size": 36 },
+    { "id": "e6", "text": "80% KHU ĐÔNG GIẢM 15 - 20%", "font": "title", "size": 34 },
+    { "id": "e7", "text": "tiền mặt có quyền mặc cả - soi giữa 2027!", "font": "hand", "size": 34 }
+  ]
+}

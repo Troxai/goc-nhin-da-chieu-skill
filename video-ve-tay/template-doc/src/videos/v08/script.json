@@ -1,0 +1,34 @@
+{
+  "so": 8,
+  "slug": "3-ty-gui-tiet-kiem-vs-can-ho-cho-thue",
+  "nhom": "TIỀN",
+  "tieu_de": "Có 3 tỷ đồng: gửi ngân hàng lấy 210 triệu/năm hay mua căn hộ cho thuê 60 triệu?",
+  "nguon": "Dân trí (24/12/2026), Vietnam Investment Forum 2027 (23/12/2026), Savills Việt Nam, Batdongsan.com.vn, Cục Thống kê (CPI 11T/2026: 4,44%) · Góc nhìn đa chiều",
+  "bia": ["CÓ 3 TỶ ĐỒNG", "GỬI HAY *MUA NHÀ*?"],
+  "chuong": {
+    "A": { "nhan": "SO SÁNH · 3 TỶ ĐỒNG", "tua": "LÃI *210 TR* VS THUÊ *60 TR*" },
+    "B": { "nhan": "CỬA 1 · TIẾT KIỆM", "tua": "LÃI *7 - 9,2%*/NĂM" },
+    "C": { "nhan": "CỬA 2 · CĂN HỘ THUÊ", "tua": "TỶ SUẤT CHỈ *2 - 2,5%*" },
+    "D": { "nhan": "ĐIỂM HÒA VỐN ẨN", "tua": "CƯỢC TĂNG *20 - 22%*/NĂM" },
+    "E": { "nhan": "MẶT KHÁC", "tua": "HAI *BẪY ĐAU VÍ* NHỎ LẺ" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "GIỮ *DÒNG TIỀN* SỐNG KHỎE" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "THEO DÕI ĐỂ *XEM THÊM*" },
+  "sentences": [
+    { "id": "s01", "canh": "A", "text": "Có 3 tỷ đồng: gửi ngân hàng lấy 210 triệu một năm, sao nhiều người vẫn mua căn hộ cho thuê có 60 triệu?" },
+    { "id": "s02", "canh": "A", "text": "Nghe ngược đời đúng không? Nhưng mở sổ sách cuối năm 2026 ra mới thấy rõ ai đang lời, ai đang gồng." },
+    { "id": "s03", "canh": "B", "text": "Cửa thứ nhất là gửi tiết kiệm: với mức trực tuyến 7%/năm, 3 tỷ đẻ ngay 210 triệu — hơn 17 triệu mỗi tháng." },
+    { "id": "s04", "canh": "B", "text": "Cuối năm 2025 lãi chỉ quanh 4,8%, giờ ai đủ điều kiện gói ưu đãi 9,2% còn cầm về tới 276 triệu một năm!" },
+    { "id": "s05", "canh": "C", "text": "Cửa thứ hai là căn hộ 3 tỷ cho thuê: dữ liệu Savills và Batdongsan cho thấy tỷ suất toàn TP.HCM chỉ 2 đến 2,5%." },
+    { "id": "s06", "canh": "C", "text": "Tức cả năm thu về 60 đến 75 triệu — chừng 5 đến 6 triệu một tháng, chưa trừ phí quản lý, bảo trì và tháng trống phòng." },
+    { "id": "s07", "canh": "C", "text": "Chỉ riêng tiền mặt hàng năm thôi, gửi ngân hàng đang bỏ túi gấp gần 3 lần cho thuê — lệch 135 đến 150 triệu đồng!" },
+    { "id": "s08", "canh": "D", "text": "Vậy sao người ta vẫn mua? Vì họ đặt cược vào phần tăng giá: nhà phải tăng 4,5 đến 5% mỗi năm mới ngang lãi gửi 7%." },
+    { "id": "s09", "canh": "D", "text": "Còn so với mốc 9,2%, căn hộ phải tăng tới 7% mỗi năm — cộng phần bù rủi ro và thanh khoản, chuyên gia tính phải đạt 20 đến 22%!" },
+    { "id": "s10", "canh": "D", "text": "Nghĩa là căn 3 tỷ phải sinh ra 600 triệu mỗi năm mới bõ công chôn vốn — chuyện cực khó khi thanh khoản chưa nóng lại." },
+    { "id": "s11", "canh": "E", "text": "Mặt khác, đừng vội chọn cực đoan nào — người nhỏ lẻ rất dễ sập hai bẫy đau ví ngay lúc này!" },
+    { "id": "s12", "canh": "E", "text": "Bẫy một: khóa 60 đến 80% tài sản vào nhà rồi vay thêm lãi thả nổi 13 đến 15%, tiền thuê 6 triệu không đủ trả một góc tiền lãi!" },
+    { "id": "s13", "canh": "E", "text": "Bẫy hai: nghe biển 9,2% tưởng dễ ăn nhưng kèm điều kiện gửi mới, trong khi lạm phát 11 tháng đã ăn mất 4,44%!" },
+    { "id": "s14", "canh": "E", "text": "Khi 80% dự án khu Đông đã giảm 15 đến 20% từ tháng 3, giữ tiền mặt sẵn mới cho bạn quyền mặc cả — khoảng giữa năm 2027 hãy soi lại!" },
+    { "id": "s15", "canh": "F", "text": "Có 3 tỷ không khó ở chỗ chọn nhà hay chọn ngân hàng — khó ở chỗ giữ dòng tiền sống khỏe. Lưu lại và theo dõi Góc nhìn đa chiều nhé!" }
+  ]
+}
