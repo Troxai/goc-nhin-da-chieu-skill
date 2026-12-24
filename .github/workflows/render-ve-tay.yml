@@ -35,6 +35,8 @@ on:
 jobs:
   render:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -145,3 +147,29 @@ jobs:
           name: ve-tay-${{ github.event.inputs.composition }}
           path: video-ve-tay/${{ github.event.inputs.template }}/out/
           retention-days: 7
+
+      - name: Commit rendered outputs back to v07 branch
+        if: ${{ success() && github.ref_name == 'feat/v07-bay-cat-lo-trai-phieu-bds' }}
+        env:
+          TEMPLATE: ${{ github.event.inputs.template }}
+          COMP_ID: ${{ github.event.inputs.composition }}
+        run: |
+          VID_ID="$(echo "$COMP_ID" | tr '[:upper:]' '[:lower:]')"
+          mkdir -p video-ve-tay/template-doc/delivered/previews
+          cp "video-ve-tay/${TEMPLATE}/out/"* video-ve-tay/template-doc/delivered/
+          if [ -f "video-ve-tay/${TEMPLATE}/out/${COMP_ID}.mp4" ]; then
+            ffmpeg -y -loglevel error -ss 9.9 -i "video-ve-tay/${TEMPLATE}/out/${COMP_ID}.mp4" -frames:v 1 -q:v 3 video-ve-tay/template-doc/delivered/previews/cell_A.jpg
+            ffmpeg -y -loglevel error -ss 26.8 -i "video-ve-tay/${TEMPLATE}/out/${COMP_ID}.mp4" -frames:v 1 -q:v 3 video-ve-tay/template-doc/delivered/previews/cell_B.jpg
+            ffmpeg -y -loglevel error -ss 43.4 -i "video-ve-tay/${TEMPLATE}/out/${COMP_ID}.mp4" -frames:v 1 -q:v 3 video-ve-tay/template-doc/delivered/previews/cell_C.jpg
+            ffmpeg -y -loglevel error -ss 62.2 -i "video-ve-tay/${TEMPLATE}/out/${COMP_ID}.mp4" -frames:v 1 -q:v 3 video-ve-tay/template-doc/delivered/previews/cell_D.jpg
+            ffmpeg -y -loglevel error -ss 80.1 -i "video-ve-tay/${TEMPLATE}/out/${COMP_ID}.mp4" -frames:v 1 -q:v 3 video-ve-tay/template-doc/delivered/previews/cell_E.jpg
+            ffmpeg -y -loglevel error -ss 85.5 -i "video-ve-tay/${TEMPLATE}/out/${COMP_ID}.mp4" -frames:v 1 -q:v 3 video-ve-tay/template-doc/delivered/previews/cell_F.jpg
+          fi
+          ls -lh video-ve-tay/template-doc/delivered/ video-ve-tay/template-doc/delivered/previews/
+          if [ -f "video-ve-tay/${TEMPLATE}/src/videos/${VID_ID}/text.json" ]; then
+            git add "video-ve-tay/${TEMPLATE}/src/videos/${VID_ID}/text.json"
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add video-ve-tay/template-doc/delivered
+          git diff --cached --quiet || (git commit -m "Auto render-ve-tay (${COMP_ID})" && git push)
