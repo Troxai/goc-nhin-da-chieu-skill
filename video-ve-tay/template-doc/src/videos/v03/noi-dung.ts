@@ -53,16 +53,16 @@ const draw: BoardSpec['draw'] = {
   D: (A: Art, cue: Cue) => {
     cue('s08');
     point(A, 3, T.d1, 0, -330);
-    const clk = A.grab(() => alarmClock(A, -210, -40, 82));
+    const clk = A.grab(() => alarmClock(A, -220, -110, 72));
     shake(clk, boxOf(clk).c, 3, 64, 14);
-    const tag = A.grab(() => priceTag(A, 180, -40, 10, T.d2));
+    const tag = A.grab(() => priceTag(A, 175, -110, 8, T.d2));
     pulse(tag, boxOf(tag).c, 80, 0.07, 0, 14);
     cue('s09');
-    sayC(A, T.d3, 0, 195, RED);
+    sayC(A, T.d3, 0, 55, RED);
     cue('s10');
-    const bal = A.grab(() => balance(A, 0, 315, 14));
-    float(bal, 4, 90);
-    sayC(A, T.d4, 0, 415, NAVY);
+    const sh = A.grab(() => shield(A, 0, 210, 95, 110));
+    pulse(sh, boxOf(sh).c, 85, 0.06, 0, 14);
+    sayC(A, T.d4, 0, 365, NAVY);
   },
   E: (A: Art, cue: Cue) => {
     cue('s11');
