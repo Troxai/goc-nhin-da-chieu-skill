@@ -35,6 +35,8 @@ on:
 jobs:
   render:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -141,3 +143,38 @@ jobs:
           name: ve-tay-${{ github.event.inputs.composition }}
           path: video-ve-tay/${{ github.event.inputs.template }}/out/
           retention-days: 7
+
+      - name: Commit rendered outputs back to v08 branch
+        if: ${{ success() && github.ref_name == 'feat/v08-3-ty-gui-vs-cho-thue' }}
+        env:
+          TEMPLATE: ${{ github.event.inputs.template }}
+          COMP_ID: ${{ github.event.inputs.composition }}
+        run: |
+          VID_ID="$(echo "$COMP_ID" | tr '[:upper:]' '[:lower:]')"
+          mkdir -p video-ve-tay/template-doc/delivered/previews
+          cp "video-ve-tay/${TEMPLATE}/out/"* video-ve-tay/template-doc/delivered/
+          if [ -f "video-ve-tay/${TEMPLATE}/out/${COMP_ID}.mp4" ]; then
+            ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate,sample_rate -of compact "video-ve-tay/${TEMPLATE}/out/${COMP_ID}.mp4"
+            python3 - "$COMP_ID" "$VID_ID" "$TEMPLATE" <<'PY'
+          import json, subprocess, sys
+          comp, vid, tpl = sys.argv[1], sys.argv[2], sys.argv[3]
+          mp4 = f"video-ve-tay/{tpl}/out/{comp}.mp4"
+          v = json.load(open(f"video-ve-tay/{tpl}/src/videos/{vid}/voice.json", encoding="utf-8"))
+          fps = v.get("fps", 30)
+          for sc in v["scenes"]:
+              ts = max(0.0, sc["end"] / fps - 0.15)
+              if sc["canh"] == "F":
+                  ts = max(ts, v["frames"] / fps - 0.6)
+              out = f"video-ve-tay/template-doc/delivered/previews/cell_{sc['canh']}.jpg"
+              subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{ts:.2f}", "-i", mp4, "-frames:v", "1", "-q:v", "3", out], check=True)
+              print("Preview", out, f"@{ts:.2f}s")
+          PY
+          fi
+          ls -lh video-ve-tay/template-doc/delivered/ video-ve-tay/template-doc/delivered/previews/
+          if [ -f "video-ve-tay/${TEMPLATE}/src/videos/${VID_ID}/text.json" ]; then
+            git add "video-ve-tay/${TEMPLATE}/src/videos/${VID_ID}/text.json"
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add video-ve-tay/template-doc/delivered
+          git diff --cached --quiet || (git commit -m "Auto render-ve-tay (${COMP_ID})" && git push)
