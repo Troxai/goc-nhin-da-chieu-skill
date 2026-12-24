@@ -62,7 +62,7 @@ const draw: BoardSpec['draw'] = {
   },
   D: (A: Art, cue: Cue) => {
     cue('s12');
-    point(A, 3, T.d1, 0, -330);
+    point(A, [3, 4], T.d1, 0, -330);
     cue('s13');
     const clk = A.grab(() => alarmClock(A, -210, -145, 64));
     shake(clk, boxOf(clk).c, 3, 64, 14);
@@ -76,12 +76,12 @@ const draw: BoardSpec['draw'] = {
   },
   E: (A: Art, cue: Cue) => {
     cue('s15');
-    point(A, 4, T.e1, 0, -330);
-    const bk = A.grab(() => bank(A, -185, -55, 220, T.e2));
+    point(A, 5, T.e1, 0, -330);
+    const bk = A.grab(() => bank(A, -185, -35, 210, T.e2));
     float(bk, 4, 94);
-    const g = A.grab(() => coins(A, 205, -35, 4, 52));
+    const g = A.grab(() => coins(A, 205, -25, 4, 52));
     pulse(g, boxOf(g).c, 82, 0.06, 0, 14);
-    sayC(A, T.e3, 0, 125, GREEN);
+    sayC(A, T.e3, 0, 130, GREEN);
     cue('s16');
     sayC(A, T.e4, 0, 240, NAVY);
     sayC(A, T.e5, 0, 340, RED);

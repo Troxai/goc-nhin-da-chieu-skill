@@ -17,14 +17,28 @@ export const title = (A: Art, t: Txt, cx: number, y: number, tone: 'navy' | 'red
     shadow: tone === 'red' ? RED_SH : tone === 'green' ? GREEN_SH : NAVY_SH,
   });
 
-/** Numbered red disc then a title beside it, the pair centred on cx (a point's header). */
-export const point = (A: Art, n: 1 | 2 | 3 | 4 | 5 | 6, t: Txt, cx: number, y: number, tone: 'navy' | 'red' | 'green' = 'navy') => {
-  const num = T[`n${n}`];
-  const r = 54;
-  const w = r * 2 + 26 + t.width;
+type StepNum = 1 | 2 | 3 | 4 | 5 | 6;
+
+/** Numbered red disc(s) then a title beside it, the pair centred on cx (a point's header). */
+export const point = (
+  A: Art,
+  n: StepNum | [StepNum, StepNum],
+  t: Txt,
+  cx: number,
+  y: number,
+  tone: 'navy' | 'red' | 'green' = 'navy',
+) => {
+  const nums = Array.isArray(n) ? n : [n];
+  const r = nums.length > 1 ? 46 : 54;
+  const gap = 12;
+  const badgesW = nums.length * (r * 2) + (nums.length - 1) * gap;
+  const w = badgesW + 24 + t.width;
   const x0 = cx - w / 2;
-  A.badge(x0 + r, y - t.cap / 2, r, num);
-  sayC(A, t, x0 + r * 2 + 26 + t.width / 2, y, tone === 'red' ? RED : tone === 'green' ? GREEN : NAVY, {
+  nums.forEach((digit, idx) => {
+    const bx = x0 + r + idx * (r * 2 + gap);
+    A.badge(bx, y - t.cap / 2, r, T[`n${digit}`]);
+  });
+  sayC(A, t, x0 + badgesW + 24 + t.width / 2, y, tone === 'red' ? RED : tone === 'green' ? GREEN : NAVY, {
     shadow: tone === 'red' ? RED_SH : tone === 'green' ? GREEN_SH : NAVY_SH,
   });
 };
