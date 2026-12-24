@@ -1,0 +1,40 @@
+{
+  "fonts": {
+    "title": "Oswald-Bold.ttf",
+    "hand": "Caveat-Bold.ttf"
+  },
+  "items": [
+    { "id": "a1", "text": "QUY TRÌNH MUA NOXH 2026", "font": "title", "size": 70 },
+    { "id": "a2", "text": "1. Soi nhà ở & thu nhập", "font": "hand", "size": 52 },
+    { "id": "a3", "text": "2. Canh lịch Sở XD - 3. Xin xác nhận", "font": "hand", "size": 50 },
+    { "id": "a4", "text": "4. Nộp CĐT & bốc thăm - 5. Vay 5,4%", "font": "hand", "size": 50 },
+    { "id": "a5", "text": "Áp dụng từ 07/04/2026", "font": "title", "size": 48 },
+
+    { "id": "b1", "text": "ĐIỀU KIỆN NHÀ Ở", "font": "title", "size": 74 },
+    { "id": "b2", "text": "A: CHƯA CÓ SỔ ĐỎ TẠI TỈNH", "font": "title", "size": 44 },
+    { "id": "b3", "text": "B: Hoặc nhà chật dưới 15m2/người", "font": "hand", "size": 52 },
+    { "id": "b4", "text": "VD: 50m2 / 4 người = 12,5m2 (Đạt)", "font": "hand", "size": 48 },
+    { "id": "b5", "text": "50m2 / 3 người = 16,6m2 (Không đạt)", "font": "hand", "size": 46 },
+    { "id": "b6", "text": "UBND xã xác nhận trong 7 ngày", "font": "title", "size": 40 },
+
+    { "id": "c1", "text": "ĐIỀU KIỆN THU NHẬP", "font": "title", "size": 72 },
+    { "id": "c2", "text": "25 - 35 - 50 TR", "font": "title", "size": 44 },
+    { "id": "c3", "text": "Độc thân <= 25tr - Nuôi con <= 35tr", "font": "hand", "size": 50 },
+    { "id": "c4", "text": "Đã kết hôn: tổng 2 vợ chồng <= 50tr", "font": "hand", "size": 50 },
+    { "id": "c5", "text": "Đi làm: Cơ quan ký (TB 12 tháng)", "font": "hand", "size": 48 },
+    { "id": "c6", "text": "Tự do: Tự kê khai - CA xã ký 7 ngày", "font": "hand", "size": 48 },
+
+    { "id": "d1", "text": "HỒ SƠ & BỐC THĂM", "font": "title", "size": 72 },
+    { "id": "d2", "text": "HẠN 12 THÁNG", "font": "title", "size": 42 },
+    { "id": "d3", "text": "Làm gần ngày mở bán (tránh hết hạn)", "font": "hand", "size": 48 },
+    { "id": "d4", "text": "Chỉ đăng ký 1 dự án tại 1 thời điểm", "font": "hand", "size": 50 },
+    { "id": "d5", "text": "Đông hồ sơ = Bốc thăm công khai", "font": "title", "size": 42 },
+    { "id": "d6", "text": "Ưu tiên: Có công, khuyết tật, nữ đơn thân", "font": "hand", "size": 44 },
+
+    { "id": "e1", "text": "GÓI VAY NHCSXH", "font": "title", "size": 74 },
+    { "id": "e2", "text": "NHCSXH", "font": "title", "size": 32 },
+    { "id": "e3", "text": "VAY 80% - LÃI 5,4% - 25 NĂM", "font": "title", "size": 46 },
+    { "id": "e4", "text": "VD căn 1,2 tỷ: Vốn tự có 240 triệu", "font": "hand", "size": 50 },
+    { "id": "e5", "text": "Vay 960tr: tháng đầu ~7,5tr (giảm dần)", "font": "hand", "size": 48 }
+  ]
+}

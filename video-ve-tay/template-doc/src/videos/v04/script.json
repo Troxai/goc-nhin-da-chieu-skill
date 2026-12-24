@@ -1,0 +1,35 @@
+{
+  "so": 4,
+  "nhom": "NHÀ Ở XÃ HỘI",
+  "nguon": "VBHN 24/VBHN-BXD · Hiệu lực 07/04/2026",
+  "bia": ["QUY TRÌNH MUA", "*NOXH* TỪ SỐ 0"],
+  "chuong": {
+    "A": { "nhan": "TỔNG QUAN 2026", "tua": "5 BƯỚC MUA *NHÀ Ở XÃ HỘI*" },
+    "B": { "nhan": "BƯỚC 1 · NHÀ Ở", "tua": "0 SỔ ĐỎ HOẶC *DƯỚI 15M2*" },
+    "C": { "nhan": "BƯỚC 2 · THU NHẬP", "tua": "TRẦN MỚI *25 - 35 - 50* TRIỆU" },
+    "D": { "nhan": "BƯỚC 3-4 · HỒ SƠ", "tua": "HẠN *12 THÁNG* · BỐC THĂM" },
+    "E": { "nhan": "BƯỚC 5 · VAY VỐN", "tua": "VAY *80%* · LÃI *5,4%*/NĂM" },
+    "F": { "nhan": "CHECKLIST", "tua": "LƯU NGAY ĐỂ *ĐỐI CHIẾU*" }
+  },
+  "ket": { "nhan": "THÔNG TIN NOXH", "tua": "LƯU & THEO DÕI *LỊCH MỞ BÁN*" },
+  "sentences": [
+    { "id": "s01", "text": "Nếu bạn đang tìm hiểu mua Nhà ở xã hội từ con số 0, đây là trọn bộ quy trình chi tiết nhất theo quy định mới áp dụng từ 07/04/2026." },
+    { "id": "s02", "text": "Để mua được nhà, bạn chỉ cần đi qua 5 bước: soi điều kiện, canh lịch nhận hồ sơ, xin giấy xác nhận, nộp hồ sơ bốc thăm và vay ưu đãi." },
+    { "id": "s03", "text": "Hãy cùng đi chi tiết từng bước để bạn tự đối chiếu ngay trường hợp của mình nhé." },
+    { "id": "s04", "text": "Bước 1: điều kiện về nhà ở. Bạn chỉ cần thuộc 1 trong 2 trường hợp sau." },
+    { "id": "s05", "text": "Trường hợp A: người đứng đơn và vợ hoặc chồng chưa có tên trên sổ đỏ tại tỉnh, thành phố có dự án. Có nhà ở quê tỉnh khác vẫn được xét." },
+    { "id": "s06", "text": "Trường hợp B: đã có nhà nhưng chật, bình quân dưới 15 mét vuông sàn một người, tính trên những người cùng thường trú." },
+    { "id": "s07", "text": "Ví dụ: nhà 50m2 có 4 người ở thì bình quân 12,5m2/người là đủ điều kiện; còn 3 người thì 16,6m2 là không đủ." },
+    { "id": "s08", "text": "Giấy xác nhận điều kiện nhà ở sẽ do UBND cấp xã xác nhận trong vòng 7 ngày." },
+    { "id": "s09", "text": "Bước 2: điều kiện về thu nhập, áp dụng cho người thu nhập thấp đô thị, công nhân và cán bộ công chức viên chức." },
+    { "id": "s10", "text": "Mức trần mới từ 07/04/2026: độc thân không quá 25 triệu, nuôi con dưới 18 tuổi không quá 35 triệu, đã kết hôn tổng hai vợ chồng không quá 50 triệu/tháng." },
+    { "id": "s11", "text": "Tính bình quân thực nhận 12 tháng liền kề. Người đi làm do cơ quan xác nhận; lao động tự do tự kê khai, Công an xã xác nhận trong 7 ngày." },
+    { "id": "s12", "text": "Bước 3 và 4: chuẩn bị hồ sơ và quy tắc bốc thăm. Có 3 nguyên tắc bạn bắt buộc phải nhớ." },
+    { "id": "s13", "text": "Thứ nhất, giấy tờ xác nhận chỉ có giá trị 12 tháng kể từ ngày ký, nên hãy làm gần thời điểm dự án thông báo nhận hồ sơ." },
+    { "id": "s14", "text": "Thứ hai, mỗi người chỉ đăng ký 1 dự án tại 1 thời điểm. Thứ ba, hồ sơ đông hơn số căn thì bốc thăm công khai, có nhóm ưu tiên." },
+    { "id": "s15", "text": "Bước 5: gói vay ưu đãi tại Ngân hàng Chính sách xã hội tối đa 80% giá trị hợp đồng, lãi suất 5,4%/năm, tối đa 25 năm." },
+    { "id": "s16", "text": "Ví dụ mua căn 1,2 tỷ: vốn tự có 240 triệu, vay 960 triệu thì tháng đầu chỉ trả khoảng 7,5 triệu và giảm dần theo dư nợ." },
+    { "id": "s17", "text": "Trước khi dự án mở bán, hãy tự kiểm tra nhà ở, tính thu nhập 12 tháng, chuẩn bị sẵn 20% vốn tự có và canh thông báo Sở Xây dựng." },
+    { "id": "s18", "text": "Lưu ngay video này để tự đối chiếu hồ sơ và bấm theo dõi kênh để cập nhật lịch mở bán Nhà ở xã hội mới nhất nhé." }
+  ]
+}
