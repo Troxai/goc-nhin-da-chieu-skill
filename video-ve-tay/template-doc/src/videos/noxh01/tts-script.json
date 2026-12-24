@@ -1,0 +1,26 @@
+{
+  "lines": [
+    { "id": "s01", "scene": 1, "text_tts": "Nếu bạn đang tìm hiểu mua Nhà ở xã hội từ con số không, đây là trọn bộ quy trình chi tiết nhất theo quy định mới áp dụng từ ngày bảy tháng tư năm hai nghìn không trăm hai mươi sáu." },
+    { "id": "s02", "scene": 1, "text_tts": "Để mua được nhà, bạn chỉ cần đi qua năm bước: soi điều kiện nhà ở và thu nhập, canh lịch nhận hồ sơ, xin giấy xác nhận, nộp hồ sơ bốc thăm và làm thủ tục vay ưu đãi." },
+    { "id": "s03", "scene": 1, "text_tts": "Hãy cùng đi chi tiết từng bước để bạn tự đối chiếu ngay trường hợp của mình nhé." },
+
+    { "id": "s04", "scene": 2, "text_tts": "Bước một: điều kiện về nhà ở. Bạn chỉ cần thuộc một trong hai trường hợp sau." },
+    { "id": "s05", "scene": 2, "text_tts": "Trường hợp A: người đứng đơn và vợ hoặc chồng chưa có tên trên sổ đỏ tại tỉnh, thành phố có dự án. Nếu bạn có nhà ở quê thuộc tỉnh khác thì vẫn được xét." },
+    { "id": "s06", "scene": 2, "text_tts": "Trường hợp B: đã có nhà nhưng chật, diện tích bình quân dưới mười lăm mét vuông sàn một người, tính trên những người cùng đăng ký thường trú." },
+    { "id": "s07", "scene": 2, "text_tts": "Ví dụ: nhà năm mươi mét vuông có bốn người ở thì bình quân mười hai phẩy năm mét vuông một người là đủ điều kiện; còn ba người thì mười sáu phẩy sáu mét vuông là không đủ." },
+    { "id": "s08", "scene": 2, "text_tts": "Giấy xác nhận điều kiện nhà ở sẽ do Ủy ban nhân dân cấp xã xác nhận trong vòng bảy ngày." },
+
+    { "id": "s09", "scene": 3, "text_tts": "Bước hai: điều kiện về thu nhập, áp dụng cho người thu nhập thấp đô thị, công nhân và cán bộ công chức viên chức." },
+    { "id": "s10", "scene": 3, "text_tts": "Mức trần mới từ tháng tư năm hai nghìn không trăm hai mươi sáu đã nới rất rộng: độc thân không quá hai mươi lăm triệu một tháng, độc thân nuôi con dưới mười tám tuổi không quá ba mươi lăm triệu, còn đã kết hôn tổng hai vợ chồng không quá năm mươi triệu một tháng." },
+    { "id": "s11", "scene": 3, "text_tts": "Thu nhập được tính bình quân thực nhận mười hai tháng liền kề. Người có hợp đồng lao động do cơ quan xác nhận; còn lao động tự do thì tự kê khai, mang ra Công an xã nơi thường trú hoặc tạm trú xác nhận trong bảy ngày." },
+
+    { "id": "s12", "scene": 4, "text_tts": "Bước ba và bước bốn: chuẩn bị hồ sơ và quy tắc bốc thăm. Có ba nguyên tắc bạn bắt buộc phải nhớ." },
+    { "id": "s13", "scene": 4, "text_tts": "Thứ nhất, giấy tờ xác nhận chỉ có giá trị mười hai tháng kể từ ngày ký, nên hãy làm gần thời điểm dự án thông báo nhận hồ sơ, tránh làm quá sớm bị hết hạn." },
+    { "id": "s14", "scene": 4, "text_tts": "Thứ hai, tại một thời điểm mỗi người chỉ được đăng ký mua đúng một dự án duy nhất. Thứ ba, nếu hồ sơ hợp lệ nhiều hơn số căn thì tổ chức bốc thăm công khai, có ưu tiên cho người có công, người khuyết tật, tái định cư và nữ đơn thân." },
+
+    { "id": "s15", "scene": 5, "text_tts": "Bước năm: gói vay ưu đãi tại Ngân hàng Chính sách xã hội. Bạn được vay tối đa tám mươi phần trăm giá trị hợp đồng, lãi suất năm phẩy bốn phần trăm một năm, thời hạn tối đa hai mươi lăm năm." },
+    { "id": "s16", "scene": 5, "text_tts": "Nhìn vào bảng minh họa: nếu mua căn hộ một tỷ hai, bạn cần vốn tự có hai trăm bốn mươi triệu, vay chín trăm sáu mươi triệu thì tháng đầu chỉ trả khoảng bảy phẩy năm triệu và giảm dần theo dư nợ." },
+    { "id": "s17", "scene": 5, "text_tts": "Tóm lại, trước khi dự án mở bán, hãy tự kiểm tra nhà ở, tính thu nhập mười hai tháng, chuẩn bị sẵn hai mươi phần trăm vốn tự có và theo dõi thông báo chính thức từ Sở Xây dựng." },
+    { "id": "s18", "scene": 5, "text_tts": "Lưu ngay video này để tự đối chiếu hồ sơ và bấm theo dõi kênh để cập nhật lịch mở bán các dự án Nhà ở xã hội mới nhất nhé." }
+  ]
+}
