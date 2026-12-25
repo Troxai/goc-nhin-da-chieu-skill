@@ -33,7 +33,63 @@ on:
         default: ""
 
 jobs:
+  export_qc:
+    if: ${{ startsWith(github.event.inputs.frames, 'EXPORT_') }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Parse run id
+        id: meta
+        run: echo "run_id=${{ github.event.inputs.frames }}" | sed 's/EXPORT_//' >> "$GITHUB_OUTPUT"
+
+      - name: Download existing rendered artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: ve-tay-${{ github.event.inputs.composition }}
+          path: /tmp/qc_art
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: ${{ steps.meta.outputs.run_id }}
+
+      - name: Extract QC frames and ffprobe info
+        run: |
+          ls -lh /tmp/qc_art
+          COMP="${{ github.event.inputs.composition }}"
+          MP4="/tmp/qc_art/${COMP}.mp4"
+          mkdir -p /tmp/qc_out
+          cp "$MP4" "/tmp/qc_out/${COMP}.mp4"
+          cp "/tmp/qc_art/BIA-${COMP}.jpg" "/tmp/qc_out/BIA-${COMP}.jpg"
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate -of default=noprint_wrappers=1 "$MP4" > /tmp/qc_out/probe.txt
+          ffmpeg -y -loglevel error -ss 28.5 -i "$MP4" -frames:v 1 -q:v 3 /tmp/qc_out/qc_A.jpg
+          ffmpeg -y -loglevel error -ss 48.2 -i "$MP4" -frames:v 1 -q:v 3 /tmp/qc_out/qc_B.jpg
+          ffmpeg -y -loglevel error -ss 69.8 -i "$MP4" -frames:v 1 -q:v 3 /tmp/qc_out/qc_C.jpg
+          ffmpeg -y -loglevel error -ss 90.6 -i "$MP4" -frames:v 1 -q:v 3 /tmp/qc_out/qc_D.jpg
+          ffmpeg -y -loglevel error -ss 109.5 -i "$MP4" -frames:v 1 -q:v 3 /tmp/qc_out/qc_E.jpg
+          ffmpeg -y -loglevel error -ss 118.2 -i "$MP4" -frames:v 1 -q:v 3 /tmp/qc_out/qc_F.jpg
+          ffmpeg -y -loglevel error -ss 120.2 -i "$MP4" -frames:v 1 -q:v 3 /tmp/qc_out/qc_END.jpg
+          ls -lh /tmp/qc_out
+
+      - name: Commit outputs to temporary delivery branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan tmp/v09-delivery
+          git rm -rf . >/dev/null 2>&1 || true
+          rm -rf * .github .agents .gitignore
+          cp /tmp/qc_out/* .
+          git add -A
+          git commit -m "Temporary V09 QC & delivery bundle"
+          git push -f origin tmp/v09-delivery
+
   render:
+    if: ${{ !startsWith(github.event.inputs.frames, 'EXPORT_') }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
