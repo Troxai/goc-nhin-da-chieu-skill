@@ -1,0 +1,48 @@
+{
+  "fonts": {
+    "title": "Oswald-Bold.ttf",
+    "hand": "Caveat-Bold.ttf"
+  },
+  "items": [
+    { "id": "a1", "text": "BTC -64%: SỢ NHẤT?", "font": "title", "size": 74 },
+    { "id": "a_bk", "text": "BANK", "font": "title", "size": 30 },
+    { "id": "a2", "text": "KHÓA TÀI KHOẢN NGÂN HÀNG!", "font": "title", "size": 52 },
+    { "id": "a3", "text": "125K còn 48K - ETF rút 7,67 tỷ USD", "font": "hand", "size": 48 },
+    { "id": "a4", "text": "Thanh khoản: 63 về 32 tỷ USD/ngày", "font": "hand", "size": 46 },
+    { "id": "a5", "text": "4 CHỐT CHẶN SỐNG CÒN 2027", "font": "title", "size": 50 },
+
+    { "id": "b1", "text": "DÒNG TIỀN P2P", "font": "title", "size": 74 },
+    { "id": "b_bk", "text": "NH", "font": "title", "size": 32 },
+    { "id": "b2", "text": "2.003 TK BỊ KHÓA", "font": "title", "size": 46 },
+    { "id": "b3", "text": "tại 36 ngân hàng", "font": "hand", "size": 50 },
+    { "id": "b4", "text": "> 3.000 TỶ ĐỒNG", "font": "title", "size": 44 },
+    { "id": "b5", "text": "1.000 USD", "font": "title", "size": 40 },
+    { "id": "b6", "text": "NĐ 427 (01/12): Ví ngủ 6T - 15 dấu hiệu", "font": "hand", "size": 46 },
+
+    { "id": "c1", "text": "THUẾ & SÀN NỘI", "font": "title", "size": 72 },
+    { "id": "c_doc", "text": "TT 32", "font": "title", "size": 36 },
+    { "id": "c2", "text": "BÁN NỘP 0,1%/LẦN", "font": "title", "size": 44 },
+    { "id": "c3", "text": "lỗ hay lãi đều tính!", "font": "hand", "size": 50 },
+    { "id": "c4", "text": "5 ứng viên - chuẩn 10.000 tỷ", "font": "hand", "size": 46 },
+    { "id": "c5", "text": "HẠN 6 THÁNG CHUYỂN VỀ", "font": "title", "size": 40 },
+    { "id": "c6", "text": "Cá nhân phạt 15-25tr", "font": "title", "size": 42 },
+    { "id": "c7", "text": "tổ chức tối đa 200 triệu", "font": "hand", "size": 48 },
+
+    { "id": "d1", "text": "DỮ LIỆU & TÁCH VÍ", "font": "title", "size": 64 },
+    { "id": "d2", "text": "TT 165: Báo cáo 15h/ngày", "font": "hand", "size": 46 },
+    { "id": "d3", "text": "LƯU TỐI THIỂU 10 NĂM", "font": "title", "size": 40 },
+    { "id": "d4", "text": "Binance hack 6,3 tỷ USD", "font": "title", "size": 42 },
+    { "id": "d5", "text": "đừng nhốt chung 1 rổ!", "font": "hand", "size": 48 },
+    { "id": "d6", "text": "Chỉ tiền nhàn rỗi!", "font": "title", "size": 46 },
+    { "id": "d7", "text": "không vay - không đụng chi tiêu", "font": "hand", "size": 44 },
+
+    { "id": "e1", "text": "MẶT KHÁC: BẪY NHỎ LẺ", "font": "title", "size": 68 },
+    { "id": "e2", "text": "không nằm ở 0,1% thuế!", "font": "hand", "size": 50 },
+    { "id": "e3", "text": "1. Ham USDT rẻ chợ đen", "font": "title", "size": 42 },
+    { "id": "e4", "text": "dính tiền bẩn = khóa TK lương!", "font": "hand", "size": 44 },
+    { "id": "e5", "text": "-64%", "font": "title", "size": 44 },
+    { "id": "e6", "text": "2. Vội bắt đáy sớm", "font": "title", "size": 42 },
+    { "id": "e7", "text": "ETF Mỹ vẫn rút ròng!", "font": "hand", "size": 48 },
+    { "id": "e8", "text": "Lãi chưa thấy - tiền đã kẹt!", "font": "title", "size": 48 }
+  ]
+}

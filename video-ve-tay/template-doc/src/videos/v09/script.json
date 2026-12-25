@@ -1,0 +1,35 @@
+{
+  "so": 9,
+  "slug": "bitcoin-4-chot-chan-2027",
+  "nhom": "BITCOIN",
+  "tieu_de": "Bitcoin mất 64% vẫn chưa đáng sợ bằng khóa tài khoản: 4 chốt chặn 2027",
+  "nguon": "CoinGecko, SoSoValue, Bộ Công an, VnExpress (25/12/2026), NĐ 427 & 284, TT 32 & 165/2026",
+  "bia": ["BTC -64% VẪN", "*SỢ KHÓA TK?*"],
+  "chuong": {
+    "A": { "nhan": "BITCOIN 2026", "tua": "BTC *-64%* · SỢ *KHÓA TK*?" },
+    "B": { "nhan": "CHỐT 1 · DÒNG TIỀN", "tua": "BẪY *P2P* & MỐC *1.000 USD*" },
+    "C": { "nhan": "CHỐT 2 · THUẾ & LUẬT", "tua": "THUẾ *0,1%* · HẠN *6 THÁNG*" },
+    "D": { "nhan": "CHỐT 3-4 · DỮ LIỆU", "tua": "LƯU *10 NĂM* · *TÁCH VÍ*" },
+    "E": { "nhan": "MẶT KHÁC", "tua": "2 BẪY *NHỎ LẺ* VIỆT NAM" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "LƯU ĐỂ *SOÁT VÍ*" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "THEO DÕI ĐỂ *XEM THÊM*" },
+  "sentences": [
+    { "id": "s01", "canh": "A", "text": "Bitcoin mất hơn 64% từ đỉnh, nhưng thứ làm nhiều người Việt run nhất năm nay lại không phải giá rơi — mà là tài khoản ngân hàng bỗng dưng bị khóa trắng." },
+    { "id": "s02", "canh": "A", "text": "Từ đỉnh gần 125.000 USD cuối 2025, giá rơi về quanh 48.000 USD; các quỹ ETF Bitcoin Mỹ rút ròng 7,67 tỷ USD trong năm 2026." },
+    { "id": "s03", "canh": "A", "text": "Thanh khoản toàn cầu sụt một nửa, từ 63 tỷ xuống 32 tỷ USD mỗi ngày. Nếu vẫn giữ tiền số bước sang 2027, nhớ kỹ 4 chốt chặn này." },
+    { "id": "s04", "canh": "B", "text": "Chốt 1 là dòng tiền ra vào. Chuyên án mua bán USDT chợ đen ở Hải Phòng từng phong tỏa 2.003 tài khoản tại 36 ngân hàng, hơn 3.000 tỷ đồng." },
+    { "id": "s05", "canh": "B", "text": "Từ 01/12/2026, Nghị định 427 buộc định danh ví mới hoặc ví ngủ đông 6 tháng khi giao dịch từ 1.000 USD/ngày, kèm 15 dấu hiệu đáng ngờ." },
+    { "id": "s06", "canh": "C", "text": "Chốt 2 là thuế và hạn chót sàn nội. Theo Thông tư 32, qua sàn cấp phép, mỗi lần bán bạn nộp 0,1% giá trị — lỗ hay lãi đều tính." },
+    { "id": "s07", "canh": "C", "text": "Hiện 5 ứng viên đang chạy đua xin phép theo chuẩn vốn 10.000 tỷ. Từ lúc sàn đầu tiên mở cửa, bạn chỉ có đúng 6 tháng để chuyển tài sản về." },
+    { "id": "s08", "canh": "C", "text": "Cố bám sàn chui sau mốc đó, cá nhân có thể bị phạt 15–25 triệu đồng, tổ chức tối đa 200 triệu." },
+    { "id": "s09", "canh": "D", "text": "Chốt 3 là dữ liệu minh bạch. Từ 18/12/2026, Thông tư 165 buộc sàn báo cáo giao dịch lúc 15h mỗi ngày và lưu hồ sơ tối thiểu 10 năm." },
+    { "id": "s10", "canh": "D", "text": "Chốt 4 là tách ví. Ngay sàn lớn nhất thế giới Binance còn bị tin tặc lấy mất 6,3 tỷ USD hồi tháng 10, nên tiền lớn đừng nhốt chung một rổ." },
+    { "id": "s11", "canh": "D", "text": "Chỉ dùng tiền nhàn rỗi, tuyệt đối không vay mượn và không chạm vào tiền sinh hoạt gia đình." },
+    { "id": "s12", "canh": "E", "text": "Mặt khác, cái bẫy đau ví nhất của nhỏ lẻ Việt Nam không nằm ở 0,1% thuế, mà nằm ở hai thói quen chết người này." },
+    { "id": "s13", "canh": "E", "text": "Một là ham mua USDT chợ đen rẻ hơn vài trăm đồng một đô. Lỡ dính tiền bẩn, cả tài khoản lương cũng bị đóng băng ngay lập tức." },
+    { "id": "s14", "canh": "E", "text": "Hai là vội bắt đáy khi nghe tin hồi giá, trong khi dòng tiền tổ chức Mỹ vẫn đang rút ròng chưa quay lại." },
+    { "id": "s15", "canh": "F", "text": "Trước khi chuyển thêm dù chỉ 1.000 USD, hãy lưu ngay 4 chốt chặn này để tự soát ví." },
+    { "id": "s16", "canh": "F", "text": "Và theo dõi Góc nhìn đa chiều để đón các phân tích dòng tiền mới nhất nhé." }
+  ]
+}
