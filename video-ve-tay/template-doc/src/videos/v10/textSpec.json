@@ -1,0 +1,60 @@
+{
+  "fonts": {
+    "title": "Oswald-Bold.ttf",
+    "hand": "Caveat-Bold.ttf"
+  },
+  "items": [
+    { "id": "a1", "text": "VÀNG -35%: LỖ 55TR", "font": "title", "size": 68 },
+    { "id": "a_sjc", "text": "SJC", "font": "title", "size": 40 },
+    { "id": "a_bk", "text": "NHTW", "font": "title", "size": 30 },
+    { "id": "a2", "text": "LỖ 55 TRIỆU!", "font": "title", "size": 44 },
+    { "id": "a3", "text": "185,5 còn 130,4tr", "font": "hand", "size": 40 },
+    { "id": "a4", "text": "GOM x5,6 LẦN!", "font": "title", "size": 44 },
+    { "id": "a5", "text": "321 tấn quý 3", "font": "hand", "size": 40 },
+    { "id": "a6", "text": "Thế giới sập mạnh mà SJC vẫn đắt?", "font": "hand", "size": 46 },
+    { "id": "a7", "text": "CHÊNH TỚI 21 TRIỆU/LƯỢNG!", "font": "title", "size": 50 },
+
+    { "id": "b1", "text": "CÚ SẬP THẾ GIỚI", "font": "title", "size": 68 },
+    { "id": "b2", "text": "5.595 USD (T1)", "font": "hand", "size": 38 },
+    { "id": "b3", "text": "3.635 USD (-35%)", "font": "title", "size": 38 },
+    { "id": "b4", "text": "Cú giảm năm mạnh nhất từ 2013", "font": "hand", "size": 46 },
+    { "id": "b_fed", "text": "FED", "font": "title", "size": 34 },
+    { "id": "b5", "text": "Lạm phát lõi Mỹ: 3,4%", "font": "hand", "size": 44 },
+    { "id": "b6", "text": "Lãi Mỹ: 4,00-4,25%", "font": "title", "size": 42 },
+    { "id": "b7", "text": "TIỀN RÚT SANG USD!", "font": "title", "size": 40 },
+
+    { "id": "c1", "text": "SỔ TAY CÁ MẬP", "font": "title", "size": 68 },
+    { "id": "c_q1", "text": "57t", "font": "title", "size": 36 },
+    { "id": "c_q2", "text": "296t", "font": "title", "size": 36 },
+    { "id": "c_q3", "text": "321t", "font": "title", "size": 38 },
+    { "id": "c_l1", "text": "Q1 đỉnh", "font": "hand", "size": 36 },
+    { "id": "c_l2", "text": "Q2 sập", "font": "hand", "size": 36 },
+    { "id": "c_l3", "text": "Q3 gom", "font": "hand", "size": 36 },
+    { "id": "c2", "text": "x5,6 LẦN!", "font": "title", "size": 50 },
+    { "id": "c3", "text": "ETF Q3: +211t", "font": "hand", "size": 40 },
+    { "id": "c4", "text": "Mỏ đào mới: 1,6%/năm", "font": "title", "size": 42 },
+    { "id": "c5", "text": "TAY TO CẦM LÁI GIÁ!", "font": "title", "size": 44 },
+
+    { "id": "d1", "text": "NGHỊCH LÝ SJC", "font": "title", "size": 68 },
+    { "id": "d2", "text": "Thế giới quy đổi (25/12)", "font": "hand", "size": 42 },
+    { "id": "d3", "text": "114,3tr", "font": "title", "size": 40 },
+    { "id": "d4", "text": "Vàng miếng SJC bán ra", "font": "hand", "size": 42 },
+    { "id": "d5", "text": "135,5tr", "font": "title", "size": 40 },
+    { "id": "d6", "text": "ĐẮT HƠN 20-21 TRIỆU!", "font": "title", "size": 48 },
+    { "id": "d_doc", "text": "NĐ 232", "font": "title", "size": 32 },
+    { "id": "d7", "text": "11 hồ sơ xin phép", "font": "title", "size": 42 },
+    { "id": "d8", "text": "Chưa mở van nhập khẩu", "font": "hand", "size": 42 },
+    { "id": "d9", "text": "nên giá còn neo cao!", "font": "hand", "size": 40 },
+
+    { "id": "e1", "text": "MẶT KHÁC: 2 BẪY VN", "font": "title", "size": 64 },
+    { "id": "e2", "text": "Phố Wall hô 4.500-5.000 USD (2027)", "font": "hand", "size": 42 },
+    { "id": "e3", "text": "VỘI ÔM SJC = DÍNH BẪY!", "font": "title", "size": 42 },
+    { "id": "e4", "text": "1. Phí kép: 21tr + biên 4-5tr", "font": "title", "size": 38 },
+    { "id": "e5", "text": "T6/2024: bay 14tr/tuần!", "font": "hand", "size": 42 },
+    { "id": "e6", "text": "2. 15 năm: +7,3%/năm", "font": "title", "size": 40 },
+    { "id": "e7", "text": "Thua VN-Index (10,3%/năm)", "font": "hand", "size": 40 },
+    { "id": "e8", "text": "ĐỈNH 2011: 12,5 NĂM HÒA VỐN!", "font": "title", "size": 44 },
+
+    { "id": "f1", "text": "Gửi 9T: 193tr (+62tr)", "font": "hand", "size": 40 }
+  ]
+}
