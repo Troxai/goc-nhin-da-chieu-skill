@@ -1,0 +1,34 @@
+{
+  "so": 10,
+  "slug": "vang-sap-35-tay-to-gom-5-6-lan",
+  "nhom": "VÀNG",
+  "tieu_de": "Vàng sập 35%, lỗ 55 triệu/lượng — sao tay to lại gom gấp 5,6 lần?",
+  "nguon": "Dân Việt, VietNamNet, Vietnam+ (25/12/2026), TCBS Research & WGC (14/12/2026), NĐ 232",
+  "bia": ["LỖ 55 TRIỆU", "*TAY TO* GOM?"],
+  "chuong": {
+    "A": { "nhan": "VÀNG · DÒNG TIỀN", "tua": "LỖ *55 TRIỆU* · AI ĐANG *GOM*?" },
+    "B": { "nhan": "CÚ SẬP THẾ GIỚI", "tua": "LÃI *MỸ* · RƠI *35%*" },
+    "C": { "nhan": "SỔ TAY CÁ MẬP", "tua": "GOM GẤP *5,6 LẦN*" },
+    "D": { "nhan": "NGHỊCH LÝ SJC", "tua": "CHÊNH *20-21 TRIỆU*" },
+    "E": { "nhan": "MẶT KHÁC", "tua": "2 BẪY *NHỎ LẺ* VN" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "LƯU *3 CHỐT* DÒNG TIỀN" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "THEO DÕI ĐỂ *XEM THÊM*" },
+  "sentences": [
+    { "id": "s01", "canh": "A", "text": "Mua vàng Vía Thần Tài 185,5 triệu, đúng 300 ngày sau bán lại lỗ gọn 55 triệu!" },
+    { "id": "s02", "canh": "A", "text": "Dân mình đứng hình, nhưng ngân hàng trung ương lại gom gấp 5,6 lần lúc đỉnh." },
+    { "id": "s03", "canh": "A", "text": "Sao thế giới sập 35% mà SJC vẫn đắt hơn 21 triệu?" },
+    { "id": "s04", "canh": "B", "text": "Từ đỉnh 5.595 USD, vàng rơi về 3.635 USD — tệ nhất từ 2013." },
+    { "id": "s05", "canh": "B", "text": "Lạm phát Mỹ 3,4%, Fed nâng lãi lên 4,25%, tiền lớn rút sang USD." },
+    { "id": "s06", "canh": "C", "text": "Nhưng cá mập rất tỉnh: quý 1 giá đỉnh, họ chỉ mua 57 tấn." },
+    { "id": "s07", "canh": "C", "text": "Quý 2, quý 3 giá sập, họ gom 296 rồi 321 tấn; quỹ ETF mua thêm 211 tấn." },
+    { "id": "s08", "canh": "C", "text": "Mỏ đào mới chỉ 1,6%/năm — tay to mới cầm lái giá vàng." },
+    { "id": "s09", "canh": "D", "text": "Ở Việt Nam, thế giới quy đổi hơn 114 triệu, nhưng SJC vẫn bán 135,5 triệu." },
+    { "id": "s10", "canh": "D", "text": "Nghị định 232 bỏ độc quyền trên giấy, chưa mở van nhập nên vẫn chênh 21 triệu." },
+    { "id": "s11", "canh": "E", "text": "Mặt khác, nghe Phố Wall hô 5.000 USD năm sau mà vội ôm SJC là dính hai bẫy." },
+    { "id": "s12", "canh": "E", "text": "Một là phí kép: chênh 21 triệu cộng biên 4–5 triệu; tháng 6/2024 từng bay 14 triệu một tuần." },
+    { "id": "s13", "canh": "E", "text": "Hai là 15 năm vàng chỉ tăng 7,3%/năm, thua VN-Index; đỉnh 2011 mất 12,5 năm hòa vốn." },
+    { "id": "s14", "canh": "F", "text": "Cùng 185,5 triệu, gửi ngân hàng 9 tháng đã cầm hơn 193 triệu. Lưu ngay 3 chốt này!" },
+    { "id": "s15", "canh": "F", "text": "Và theo dõi Góc nhìn đa chiều để đón các phân tích dòng tiền mới nhất nhé." }
+  ]
+}
