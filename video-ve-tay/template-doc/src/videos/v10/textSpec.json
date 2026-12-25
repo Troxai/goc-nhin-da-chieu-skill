@@ -6,7 +6,7 @@
   "items": [
     { "id": "a1", "text": "VÀNG -35%: LỖ 55TR", "font": "title", "size": 68 },
     { "id": "a_sjc", "text": "SJC", "font": "title", "size": 40 },
-    { "id": "a_bk", "text": "NHTW", "font": "title", "size": 30 },
+    { "id": "a_bk", "text": "NHTW", "font": "title", "size": 20 },
     { "id": "a2", "text": "LỖ 55 TRIỆU!", "font": "title", "size": 44 },
     { "id": "a3", "text": "185,5 còn 130,4tr", "font": "hand", "size": 40 },
     { "id": "a4", "text": "GOM x5,6 LẦN!", "font": "title", "size": 44 },
@@ -16,9 +16,9 @@
 
     { "id": "b1", "text": "CÚ SẬP THẾ GIỚI", "font": "title", "size": 68 },
     { "id": "b2", "text": "5.595 USD (T1)", "font": "hand", "size": 38 },
-    { "id": "b3", "text": "3.635 USD (-35%)", "font": "title", "size": 38 },
+    { "id": "b3", "text": "3.635 USD (-35%)", "font": "title", "size": 34 },
     { "id": "b4", "text": "Cú giảm năm mạnh nhất từ 2013", "font": "hand", "size": 46 },
-    { "id": "b_fed", "text": "FED", "font": "title", "size": 34 },
+    { "id": "b_fed", "text": "FED", "font": "title", "size": 22 },
     { "id": "b5", "text": "Lạm phát lõi Mỹ: 3,4%", "font": "hand", "size": 44 },
     { "id": "b6", "text": "Lãi Mỹ: 4,00-4,25%", "font": "title", "size": 42 },
     { "id": "b7", "text": "TIỀN RÚT SANG USD!", "font": "title", "size": 40 },

@@ -119,7 +119,7 @@ const draw: BoardSpec['draw'] = {
     title(A, T.b1, 0, -345, 'navy');
     chartDown(A, -345, -278, 690, 236);
     sayC(A, T.b2, -170, -234, NAVY);
-    sayC(A, T.b3, 168, -86, RED);
+    sayC(A, T.b3, 165, -196, RED);
     sayC(A, T.b4, 0, 16, RED);
     cue('s05');
     const fed = A.grab(() => bank(A, -230, 355, 185, T.b_fed));
@@ -167,10 +167,10 @@ const draw: BoardSpec['draw'] = {
   D: (A: Art, cue: Cue) => {
     cue('s09');
     title(A, T.d1, 0, -340, 'red');
-    sayC(A, T.d2, -118, -210, NAVY);
+    sayC(A, T.d2, -118, -218, NAVY);
     bar(A, -350, -178, 460, 44, 0.72, lin('#5AA9FF', '#2C5A93', 0));
     sayC(A, T.d3, 240, -144, NAVY);
-    sayC(A, T.d4, -118, -78, RED);
+    sayC(A, T.d4, -118, -86, RED);
     bar(A, -350, -46, 460, 44, 0.94, lin('#FF8A65', '#D32F2F', 0));
     sayC(A, T.d5, 240, -12, RED);
     const gap = A.grab(() => title(A, T.d6, 0, 82, 'red'));
@@ -212,7 +212,7 @@ const draw: BoardSpec['draw'] = {
 
   F: (A: Art, cue: Cue) => {
     cue('s14');
-    sayC(A, T.f1, 150, -285, GREEN);
+    sayC(A, T.f1, 150, -292, GREEN);
     ctaCell(A, cue, 's14', 's15');
   },
 };
