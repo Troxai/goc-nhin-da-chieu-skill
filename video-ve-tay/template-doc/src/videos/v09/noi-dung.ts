@@ -55,11 +55,11 @@ const draw: BoardSpec['draw'] = {
     sayC(A, T.b3, 195, -62, NAVY);
     sayC(A, T.b4, 195, 22, RED);
     cue('s05');
-    const clk = A.grab(() => alarmClock(A, -220, 205, 58));
+    const clk = A.grab(() => alarmClock(A, -220, 218, 56));
     shake(clk, boxOf(clk).c, 3, 62, 14);
-    const tag = A.grab(() => priceTag(A, 175, 198, -6, T.b5));
+    const tag = A.grab(() => priceTag(A, 185, 224, -4, T.b5));
     pulse(tag, boxOf(tag).c, 82, 0.07, 0, 14);
-    sayC(A, T.b6, 0, 336, NAVY);
+    sayC(A, T.b6, 0, 344, NAVY);
   },
   C: (A: Art, cue: Cue) => {
     cue('s06');
@@ -88,19 +88,19 @@ const draw: BoardSpec['draw'] = {
   D: (A: Art, cue: Cue) => {
     cue('s09');
     point(A, [3, 4], T.d1, 0, -325);
-    const clk = A.grab(() => alarmClock(A, -230, -145, 56));
+    const clk = A.grab(() => alarmClock(A, -230, -162, 50));
     shake(clk, boxOf(clk).c, 3, 64, 14);
-    sayC(A, T.d2, 145, -168, NAVY);
-    sayC(A, T.d3, 145, -90, GREEN);
+    sayC(A, T.d2, 145, -180, NAVY);
+    sayC(A, T.d3, 145, -104, GREEN);
     cue('s10');
-    const sh = A.grab(() => shield(A, -230, 72, 108, 122));
+    const sh = A.grab(() => shield(A, -230, 56, 98, 110));
     pulse(sh, boxOf(sh).c, 84, 0.06, 0, 14);
-    sayC(A, T.d4, 145, 52, RED);
-    sayC(A, T.d5, 145, 130, NAVY);
+    sayC(A, T.d4, 145, 38, RED);
+    sayC(A, T.d5, 145, 116, NAVY);
     cue('s11');
-    const money = A.grab(() => cash(A, [-325, 232], 168, 86, [20, -12]));
+    const money = A.grab(() => cash(A, [-320, 336], 165, 76, [20, -12]));
     float(money, 5, 92);
-    sayC(A, T.d6, 145, 265, GREEN);
+    sayC(A, T.d6, 145, 266, GREEN);
     sayC(A, T.d7, 145, 344, RED);
   },
   E: (A: Art, cue: Cue) => {
@@ -108,17 +108,17 @@ const draw: BoardSpec['draw'] = {
     title(A, T.e1, 0, -325, 'red');
     sayC(A, T.e2, 0, -232, NAVY);
     cue('s13');
-    const lk = A.grab(() => padlock(A, -225, -75, 0.8));
+    const lk = A.grab(() => padlock(A, -225, -88, 0.78));
     shake(lk, boxOf(lk).c, 3, 64, 14);
-    sayC(A, T.e3, 155, -102, RED);
-    sayC(A, T.e4, 155, -24, NAVY);
+    sayC(A, T.e3, 155, -110, RED);
+    sayC(A, T.e4, 155, -34, NAVY);
     cue('s14');
-    const tag = A.grab(() => priceTag(A, -210, 152, -8, T.e5));
+    const tag = A.grab(() => priceTag(A, -210, 178, -5, T.e5));
     pulse(tag, boxOf(tag).c, 82, 0.07, 0, 14);
-    sayC(A, T.e6, 165, 132, RED);
-    sayC(A, T.e7, 165, 212, NAVY);
-    const end = A.grab(() => sayC(A, T.e8, 0, 342, RED));
-    underline(A, -T.e8.width / 2, T.e8.width / 2, 366, RED, 5);
+    sayC(A, T.e6, 165, 154, RED);
+    sayC(A, T.e7, 165, 232, NAVY);
+    const end = A.grab(() => sayC(A, T.e8, 0, 354, RED));
+    underline(A, -T.e8.width / 2, T.e8.width / 2, 378, RED, 5);
     pulse(end, boxOf(end).c, 86, 0.06, 0, 16);
   },
   F: (A: Art, cue: Cue) => ctaCell(A, cue, 's15', 's16'),
