@@ -1,0 +1,68 @@
+{
+  "fonts": {
+    "title": "Oswald-Bold.ttf",
+    "hand": "Caveat-Bold.ttf"
+  },
+  "items": [
+    { "id": "a1", "text": "USD TĂNG MẠNH, ÔM VẪN LỖ?", "font": "title", "size": 56 },
+    { "id": "a_dxy", "text": "DXY: +7,9%", "font": "title", "size": 40 },
+    { "id": "a_dxy2", "text": "Thế giới phát sốt", "font": "hand", "size": 34 },
+    { "id": "a_vn", "text": "USD VN: -1,1%", "font": "title", "size": 40 },
+    { "id": "a_vn2", "text": "Ôm đầu năm: lỗ", "font": "hand", "size": 34 },
+    { "id": "a_gia", "text": "VCB BÁN: 26.100 Đ / USD", "font": "title", "size": 46 },
+    { "id": "a_low", "text": "Thấp hơn đầu năm gần 300 đồng", "font": "hand", "size": 40 },
+    { "id": "a_q", "text": "1 TỶ: GỬI VND HAY ÔM USD?", "font": "title", "size": 48 },
+
+    { "id": "b1", "text": "BÀN CÂN 1 TỶ ĐỒNG", "font": "title", "size": 60 },
+    { "id": "b_vnd", "text": "GỬI VND (12T)", "font": "title", "size": 38 },
+    { "id": "b_vnd_bk", "text": "BANK", "font": "title", "size": 24 },
+    { "id": "b_vnd_r", "text": "7% / NĂM", "font": "title", "size": 50 },
+    { "id": "b_vnd_v", "text": "+70 TRIỆU LÃI", "font": "title", "size": 38 },
+    { "id": "b_vnd_ok", "text": "Cầm chắc 1,07 tỷ", "font": "hand", "size": 36 },
+    { "id": "b_usd", "text": "ÔM USD (VN)", "font": "title", "size": 38 },
+    { "id": "b_usd_tag", "text": "USD", "font": "title", "size": 28 },
+    { "id": "b_usd_r", "text": "0% / NĂM", "font": "title", "size": 50 },
+    { "id": "b_usd_v", "text": "LỖ NGAY ~16 TR", "font": "title", "size": 38 },
+    { "id": "b_usd_sp", "text": "Chênh 410 đ / USD", "font": "hand", "size": 36 },
+    { "id": "b_gap", "text": "LỆCH NHAU ~86 TRIỆU NĂM ĐẦU!", "font": "title", "size": 44 },
+
+    { "id": "c1", "text": "MUỐN HÒA VỐN VỚI 7%?", "font": "title", "size": 58 },
+    { "id": "c_sub1", "text": "Ôm 1 tỷ USD, sau 1 năm", "font": "hand", "size": 40 },
+    { "id": "c_sub2", "text": "cần thu về 1 tỷ 70 triệu", "font": "title", "size": 40 },
+    { "id": "c_sub3", "text": "(= gửi tiết kiệm 7%/năm)", "font": "hand", "size": 36 },
+    { "id": "c_buy", "text": "Ngân hàng phải MUA: 27.930 đ", "font": "title", "size": 36 },
+    { "id": "c_sell", "text": "GIÁ BÁN: 28.340 Đ (+8,6%)", "font": "title", "size": 44 },
+    { "id": "c_v1", "text": "26.100", "font": "title", "size": 32 },
+    { "id": "c_v2", "text": "26.400", "font": "title", "size": 32 },
+    { "id": "c_v3", "text": "28.340", "font": "title", "size": 32 },
+    { "id": "c_k1", "text": "Hiện tại", "font": "hand", "size": 34 },
+    { "id": "c_k2", "text": "Dự báo Q1", "font": "hand", "size": 34 },
+    { "id": "c_k3", "text": "Hòa vốn", "font": "hand", "size": 34 },
+    { "id": "c_end", "text": "Kể cả tăng 3% (26.880 đ) vẫn thua!", "font": "hand", "size": 38 },
+
+    { "id": "d1", "text": "SAO USD KHÓ TĂNG SỐC?", "font": "title", "size": 58 },
+    { "id": "d_fed", "text": "Áp lực: Fed nâng lãi Mỹ lên 4,25%", "font": "title", "size": 36 },
+    { "id": "d_sup", "text": "Nhưng 3 lực đỡ ngoại tệ rất dày:", "font": "hand", "size": 38 },
+    { "id": "d_l1", "text": "FDI giải ngân 2026", "font": "hand", "size": 36 },
+    { "id": "d_v1", "text": "26,8 tỷ $", "font": "title", "size": 34 },
+    { "id": "d_l2", "text": "Kiều hối đổ về trước Tết", "font": "hand", "size": 36 },
+    { "id": "d_v2", "text": "Tăng mạnh", "font": "title", "size": 32 },
+    { "id": "d_l3", "text": "Xuất siêu tháng 11/2026", "font": "hand", "size": 36 },
+    { "id": "d_v3", "text": "+4,2 tỷ $", "font": "title", "size": 34 },
+    { "id": "d_out", "text": "HẠ NHIỆT 5 PHIÊN LIỀN", "font": "title", "size": 44 },
+    { "id": "d_out2", "text": "Dự báo 2027: 25.900 - 26.400 đ", "font": "hand", "size": 36 },
+
+    { "id": "e1", "text": "MẶT KHÁC: 2 BẪY ĐAU VÍ", "font": "title", "size": 60 },
+    { "id": "e_sub", "text": "Đừng nghe vậy rồi chủ quan!", "font": "hand", "size": 40 },
+    { "id": "e_t1", "text": "1. MUA USD CHỢ ĐEN", "font": "title", "size": 38 },
+    { "id": "e_t1a", "text": "Phạt 20 - 30 triệu (với 1 tỷ)", "font": "hand", "size": 36 },
+    { "id": "e_t1b", "text": "Tịch thu sạch tiền (NĐ 340)", "font": "title", "size": 30 },
+    { "id": "e_t2", "text": "2. DỒN 1 TỶ VÌ LÃI 9,1%", "font": "title", "size": 38 },
+    { "id": "e_t2a", "text": "Trần BHTG mới: 350 triệu", "font": "hand", "size": 36 },
+    { "id": "e_t2b", "text": "Gộp mọi sổ cùng 1 ngân hàng", "font": "title", "size": 28 },
+    { "id": "e_end", "text": "650 TRIỆU VƯỢT TRẦN RỦI RO!", "font": "title", "size": 42 },
+
+    { "id": "f1", "text": "CPI 11T: 4,44% / năm", "font": "hand", "size": 38 },
+    { "id": "f2", "text": "Chia dưới 300tr / ngân hàng!", "font": "title", "size": 34 }
+  ]
+}
