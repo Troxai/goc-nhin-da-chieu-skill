@@ -3,7 +3,7 @@ import { Art, Txt, lin } from '../../art';
 import { ctaCell, title } from '../../doc/kit';
 import { grid, paperFor } from '../../doc/types';
 import { BoardSpec, Cue } from '../../plan';
-import { GREEN, NAVY, RED, bank, sayC, underline } from '../../parts';
+import { GREEN, NAVY, RED, at, bank, sayC, underline } from '../../parts';
 import { bar, coins, warnSign } from '../../parts2';
 import { Pt, move, roundRect } from '../../wb/geom';
 import { boxOf, float, pulse, shake } from '../../wb/loops';
@@ -156,7 +156,7 @@ const draw: BoardSpec['draw'] = {
     title(A, T.c1, 0, -345, 'green');
     sayC(A, T.c_sub, 0, -264, NAVY);
     cue('s07');
-    const bk = A.grab(() => bank(A, -225, -28, 165, T.c_ctck));
+    const bk = A.grab(() => at(A, -225, 22, () => bank(A, 0, 0, 185, T.c_ctck), 0.72));
     float(bk, 4, 92);
     const val = A.grab(() => title(A, T.c_val, 145, -142, 'green'));
     pulse(val, boxOf(val).c, 80, 0.05, 0, 14);
@@ -189,20 +189,20 @@ const draw: BoardSpec['draw'] = {
   D: (A: Art, cue: Cue) => {
     cue('s09');
     title(A, T.d1, 0, -345, 'red');
-    sayC(A, T.d_l1, -350 + T.d_l1.width / 2, -220, NAVY);
-    bar(A, -350, -198, 490, 42, 0.34, lin('#FCA5A5', '#DC2626', 0));
-    sayC(A, T.d_v1, 260, -162, RED);
+    sayC(A, T.d_l1, -350 + T.d_l1.width / 2, -236, NAVY);
+    bar(A, -350, -214, 490, 42, 0.34, lin('#FCA5A5', '#DC2626', 0));
+    sayC(A, T.d_v1, 260, -178, RED);
 
-    sayC(A, T.d_l2, -350 + T.d_l2.width / 2, -110, RED);
-    bar(A, -350, -88, 490, 44, 0.96, lin('#FF8A65', '#B91C1C', 0));
-    sayC(A, T.d_v2, 260, -52, RED);
+    sayC(A, T.d_l2, -350 + T.d_l2.width / 2, -122, RED);
+    bar(A, -350, -100, 490, 44, 0.96, lin('#FF8A65', '#B91C1C', 0));
+    sayC(A, T.d_v2, 260, -64, RED);
 
-    const out = A.grab(() => title(A, T.d_out, 0, 40, 'red'));
-    underline(A, -T.d_out.width / 2, T.d_out.width / 2, 66, RED, 5);
+    const out = A.grab(() => title(A, T.d_out, 0, 24, 'red'));
+    underline(A, -T.d_out.width / 2, T.d_out.width / 2, 50, RED, 5);
     pulse(out, boxOf(out).c, 84, 0.05, 0, 14);
 
     cue('s10');
-    const bk = A.grab(() => bank(A, -230, 336, 175, T.d_ket));
+    const bk = A.grab(() => at(A, -230, 344, () => bank(A, 0, 0, 195, T.d_ket), 0.78));
     float(bk, 4, 94);
     sayC(A, T.d_vn, 130, 168, GREEN);
     sayC(A, T.d_us, 130, 240, NAVY);

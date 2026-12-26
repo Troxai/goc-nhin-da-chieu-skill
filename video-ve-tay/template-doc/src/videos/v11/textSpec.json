@@ -26,7 +26,7 @@
 
     { "id": "c1", "text": "AI THẮNG CHẮC?", "font": "title", "size": 66 },
     { "id": "c_sub", "text": "Nhỏ lẻ lo lắng, nhà cái thu lãi đều", "font": "hand", "size": 42 },
-    { "id": "c_ctck", "text": "CTCK", "font": "title", "size": 22 },
+    { "id": "c_ctck", "text": "CTCK", "font": "title", "size": 28 },
     { "id": "c_val", "text": "12.843 TỶ", "font": "title", "size": 52 },
     { "id": "c_lbl", "text": "Lãi margin riêng Q3", "font": "hand", "size": 40 },
     { "id": "c_yoy", "text": "+37% CÙNG KỲ", "font": "title", "size": 36 },
@@ -44,7 +44,7 @@
     { "id": "d_l2", "text": "Lũy kế 5 năm bán ròng", "font": "hand", "size": 38 },
     { "id": "d_v2", "text": "-17 tỷ $", "font": "title", "size": 36 },
     { "id": "d_out", "text": "RÚT MẠNH KHỎI SÀN!", "font": "title", "size": 46 },
-    { "id": "d_ket", "text": "BANK", "font": "title", "size": 22 },
+    { "id": "d_ket", "text": "BANK", "font": "title", "size": 28 },
     { "id": "d_vn", "text": "Tiền gửi VN: 8-9%", "font": "title", "size": 40 },
     { "id": "d_us", "text": "Lãi Fed Mỹ: 4,25%", "font": "title", "size": 40 },
     { "id": "d_to", "text": "Tiền lớn về két an toàn!", "font": "hand", "size": 40 },
