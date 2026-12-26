@@ -1,0 +1,63 @@
+{
+  "fonts": {
+    "title": "Oswald-Bold.ttf",
+    "hand": "Caveat-Bold.ttf"
+  },
+  "items": [
+    { "id": "a1", "text": "NỢ MARGIN KỶ LỤC", "font": "title", "size": 66 },
+    { "id": "a_gd", "text": "GD -64%", "font": "title", "size": 46 },
+    { "id": "a_gd2", "text": "HoSE cạn tiền", "font": "hand", "size": 38 },
+    { "id": "a_mg", "text": "MARGIN", "font": "title", "size": 24 },
+    { "id": "a_no", "text": "457.500 TỶ", "font": "title", "size": 44 },
+    { "id": "a_no2", "text": "Đỉnh lịch sử!", "font": "hand", "size": 38 },
+    { "id": "a_vni", "text": "VN-INDEX: -70Đ (1.573)", "font": "title", "size": 42 },
+    { "id": "a_low", "text": "Thủng 1.600 - đáy 16 tháng", "font": "hand", "size": 40 },
+    { "id": "a_q", "text": "AI ÔM ĐỐNG NỢ NÀY?", "font": "title", "size": 48 },
+
+    { "id": "b1", "text": "NGHỊCH LÝ DÒNG TIỀN", "font": "title", "size": 64 },
+    { "id": "b_top", "text": "Đỉnh Q3/2025", "font": "hand", "size": 36 },
+    { "id": "b_bot", "text": "Q3/26: 14.800 tỷ", "font": "title", "size": 32 },
+    { "id": "b_sub", "text": "Bay 63,6% (25/12 khớp chỉ 9.126 tỷ)", "font": "hand", "size": 40 },
+    { "id": "b_l1", "text": "Thanh khoản 1 phiên", "font": "hand", "size": 36 },
+    { "id": "b_v1", "text": "14,8k tỷ", "font": "title", "size": 36 },
+    { "id": "b_l2", "text": "Tổng nợ Margin Q3", "font": "hand", "size": 36 },
+    { "id": "b_v2", "text": "457,5k tỷ", "font": "title", "size": 36 },
+    { "id": "b_x30", "text": "GẤP HƠN 30 LẦN 1 PHIÊN!", "font": "title", "size": 46 },
+
+    { "id": "c1", "text": "AI THẮNG CHẮC?", "font": "title", "size": 66 },
+    { "id": "c_sub", "text": "Nhỏ lẻ lo lắng, nhà cái thu lãi đều", "font": "hand", "size": 42 },
+    { "id": "c_ctck", "text": "CTCK", "font": "title", "size": 22 },
+    { "id": "c_val", "text": "12.843 TỶ", "font": "title", "size": 52 },
+    { "id": "c_lbl", "text": "Lãi margin riêng Q3", "font": "hand", "size": 40 },
+    { "id": "c_yoy", "text": "+37% CÙNG KỲ", "font": "title", "size": 36 },
+    { "id": "c_m1", "text": "-57%", "font": "title", "size": 34 },
+    { "id": "c_m2", "text": "-43%", "font": "title", "size": 34 },
+    { "id": "c_m3", "text": "52% LN", "font": "title", "size": 34 },
+    { "id": "c_k1", "text": "Môi giới", "font": "hand", "size": 36 },
+    { "id": "c_k2", "text": "Lãi ngành", "font": "hand", "size": 36 },
+    { "id": "c_k3", "text": "Gánh lãi", "font": "hand", "size": 36 },
+    { "id": "c_end", "text": "Lãi margin gánh hơn nửa lợi nhuận gộp!", "font": "hand", "size": 38 },
+
+    { "id": "d1", "text": "TIỀN LỚN ĐI ĐÂU?", "font": "title", "size": 66 },
+    { "id": "d_l1", "text": "Khối ngoại 11T/2026", "font": "hand", "size": 38 },
+    { "id": "d_v1", "text": "-5,34 tỷ $", "font": "title", "size": 34 },
+    { "id": "d_l2", "text": "Lũy kế 5 năm bán ròng", "font": "hand", "size": 38 },
+    { "id": "d_v2", "text": "-17 tỷ $", "font": "title", "size": 36 },
+    { "id": "d_out", "text": "RÚT MẠNH KHỎI SÀN!", "font": "title", "size": 46 },
+    { "id": "d_ket", "text": "BANK", "font": "title", "size": 22 },
+    { "id": "d_vn", "text": "Tiền gửi VN: 8-9%", "font": "title", "size": 40 },
+    { "id": "d_us", "text": "Lãi Fed Mỹ: 4,25%", "font": "title", "size": 40 },
+    { "id": "d_to", "text": "Tiền lớn về két an toàn!", "font": "hand", "size": 40 },
+
+    { "id": "e1", "text": "MẶT KHÁC: 2 BẪY", "font": "title", "size": 64 },
+    { "id": "e2", "text": "VN-Index giảm 12% từ đầu năm", "font": "hand", "size": 40 },
+    { "id": "e3", "text": "VAY MARGIN BẮT ĐÁY = RỦI RO!", "font": "title", "size": 38 },
+    { "id": "e4", "text": "1. BẪY LÃI: 12-14%/NĂM", "font": "title", "size": 38 },
+    { "id": "e5", "text": "Vay 100tr: mất 12-14tr/năm", "font": "hand", "size": 38 },
+    { "id": "e6", "text": "2. CALL MARGIN (1-1)", "font": "title", "size": 38 },
+    { "id": "e7", "text": "Giá rơi 20% = bay 40% vốn", "font": "hand", "size": 38 },
+    { "id": "e8", "text": "DỄ BỊ BÁN THÁO ĐÚNG ĐÁY!", "font": "title", "size": 44 },
+
+    { "id": "f1", "text": "Phòng thủ: 80% tiền mặt", "font": "hand", "size": 38 }
+  ]
+}
