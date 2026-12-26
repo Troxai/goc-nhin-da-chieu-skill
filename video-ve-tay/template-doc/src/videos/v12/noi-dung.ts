@@ -210,8 +210,8 @@ const draw: Record<string, (A: Art, cue: Cue) => void> = {
 
   F: (A: Art, cue: Cue) => {
     cue('s14');
-    sayC(A, T.f1, 150, -318, NAVY);
-    sayC(A, T.f2, 150, -262, GREEN);
+    sayC(A, T.f1, 150, -354, NAVY);
+    sayC(A, T.f2, 150, -298, GREEN);
     ctaCell(A, cue, 's14', 's15');
   },
 };
