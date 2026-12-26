@@ -1,0 +1,34 @@
+{
+  "so": 11,
+  "slug": "bay-margin-457k-ty-thanh-khoan-bay-64",
+  "nhom": "CẢNH BÁO",
+  "tieu_de": "Thanh khoản bay 64%, nợ margin lập kỷ lục 457.500 tỷ — bẫy bắt đáy trước Tết 2027",
+  "nguon": "VietNamNet, VnEconomy, Thời báo Tài chính VN (25/12/2026), FiinTrade, TCBS Research / Tạp chí Kinh tế - Tài chính (06/11/2026)",
+  "bia": ["NỢ 457K TỶ", "BẪY *BẮT ĐÁY*?"],
+  "chuong": {
+    "A": { "nhan": "CẢNH BÁO · CHỨNG KHOÁN", "tua": "GD *-64%* · NỢ *457.500 TỶ*" },
+    "B": { "nhan": "NGHỊCH LÝ DÒNG TIỀN", "tua": "NỢ GẤP *30 LẦN* THANH KHOẢN" },
+    "C": { "nhan": "AI THẮNG CHẮC?", "tua": "LÃI MARGIN *12.843 TỶ*" },
+    "D": { "nhan": "TIỀN LỚN ĐI ĐÂU?", "tua": "KHỐI NGOẠI RÚT *17 TỶ USD*" },
+    "E": { "nhan": "MẶT KHÁC", "tua": "2 BẪY *ĐAU VÍ* NHỎ LẺ" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "LƯU *2 BẪY* TRƯỚC TẾT" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "THEO DÕI ĐỂ *XEM THÊM*" },
+  "sentences": [
+    { "id": "s01", "canh": "A", "text": "Giao dịch bốc hơi 64%, nhưng dân mình vẫn vay kỷ lục 457.500 tỷ để đánh chứng!" },
+    { "id": "s02", "canh": "A", "text": "Tuần qua VN-Index mất 70 điểm, thủng mốc 1.600 — thấp nhất 16 tháng qua." },
+    { "id": "s03", "canh": "A", "text": "Tiền to đang rút chạy, vậy ai đang ôm đống nợ khổng lồ này?" },
+    { "id": "s04", "canh": "B", "text": "Thanh khoản sàn HoSE từ đỉnh tụt 64%, quý 3 chỉ còn 14.800 tỷ mỗi phiên; có hôm khớp chưa tới 10.000 tỷ." },
+    { "id": "s05", "canh": "B", "text": "Thế mà nợ vay margin lại tăng vọt lên 457.500 tỷ — gấp hơn 30 lần thanh khoản một ngày!" },
+    { "id": "s06", "canh": "C", "text": "Chưa biết nhà đầu tư lãi lỗ ra sao, nhưng nhà cái thì vẫn thu đậm từng ngày." },
+    { "id": "s07", "canh": "C", "text": "Riêng quý 3, các công ty chứng khoán thu tới 12.843 tỷ tiền lãi margin — tăng 37% so với năm ngoái." },
+    { "id": "s08", "canh": "C", "text": "Môi giới rớt 57%, lợi nhuận cả ngành giảm 43%, nhưng lãi margin vẫn gánh hơn nửa lợi nhuận gộp." },
+    { "id": "s09", "canh": "D", "text": "Trong khi nhỏ lẻ cố gồng, khối ngoại đã bán ròng 5,34 tỷ USD trong 11 tháng — 5 năm rút tới 17 tỷ USD." },
+    { "id": "s10", "canh": "D", "text": "Lãi gửi ngân hàng kỳ hạn dài đã lên 8–9%, còn Fed nâng lãi Mỹ lên 4,25% — tiền lớn đang đổ về két an toàn." },
+    { "id": "s11", "canh": "E", "text": "Mặt khác, thấy cổ phiếu giảm gần 12% từ đầu năm mà vay margin bắt đáy trước Tết 2027 là dính hai cái bẫy." },
+    { "id": "s12", "canh": "E", "text": "Cái bẫy lãi vay: vay 100 triệu lãi 12–14%, chưa kịp hòa vốn đã mất gọn 12–14 triệu một năm cho nhà cái." },
+    { "id": "s13", "canh": "E", "text": "Đáng sợ hơn là call margin: giá rơi 20% trên vốn vay 1-1 thì tiền thịt bay 40%, dễ bị bán tháo đúng đáy khi sàn vắng khách!" },
+    { "id": "s14", "canh": "F", "text": "Nhiều chuyên gia đang khuyên phòng thủ, giữ 80% tiền mặt chờ tín hiệu. Lưu ngay 2 bẫy này!" },
+    { "id": "s15", "canh": "F", "text": "Và theo dõi Góc nhìn đa chiều để đón các phân tích dòng tiền mới nhất nhé." }
+  ]
+}
