@@ -15,19 +15,85 @@ const ease = Easing.bezier(0.22, 1, 0.36, 1);
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 
 const FULL_BOX: Box = { x: 0, y: 0, w: FRAME.w, h: FRAME.h, r: 0 };
-/** Shift camera center slightly upward so main drawing stays above TikTok/Reels bottom UI safe zone. */
-const SAFE_Y_OFFSET = 80;
+/** Shift camera center upward so main drawing sits cleanly above dynamic subtitles & TikTok/Reels bottom UI. */
+const SAFE_Y_OFFSET = 115;
 
-/** Full-screen 9:16 whiteboard (Web5Ngay style): clean paper, real hand drawing, no subtitles or extra UI chrome. */
+/** High-contrast Frame-0 Hook Flash Card (frames 0..44 = 1.47s) so Shorts/Reels never open on blank cream paper. */
+const HookIntro: React.FC<{ v: DocVideo; frame: number }> = ({ v, frame }) => {
+  if (frame > 46) return null;
+  const out = interpolate(frame, [30, 44], [0, 1], { ...clamp, easing: ease });
+  const pop = interpolate(frame, [0, 6], [0.95, 1], { ...clamp, easing: ease });
+  const lines = v.script.bia.map((l) => l.toUpperCase());
+  const size = Math.min(132, coverSize(lines));
+  return (
+    <AbsoluteFill
+      style={{
+        background: 'linear-gradient(170deg, #1E4D8C 0%, #0F2850 55%, #091834 100%)',
+        opacity: 1 - out,
+        transform: `translateY(${-out * 90}px)`,
+        pointerEvents: 'none',
+        display: 'flex',
+        flexDirection: 'column',
+        alignItems: 'center',
+        justifyContent: 'center',
+        padding: '0 48px',
+        gap: 34,
+      }}
+    >
+      <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
+        <Avatar size={64} />
+        <span style={{ color: C.cream, fontWeight: 800, fontSize: 32, letterSpacing: '0.06em' }}>
+          {KENH.ten.toUpperCase()}
+        </span>
+        <span
+          style={{
+            background: NHOM[v.script.nhom] ?? C.gold,
+            color: C.navy,
+            fontWeight: 900,
+            fontSize: 24,
+            letterSpacing: '0.05em',
+            padding: '6px 16px',
+            borderRadius: 22,
+          }}
+        >
+          {v.script.nhom}
+        </span>
+      </div>
+      <div
+        style={{
+          textAlign: 'center',
+          color: C.cream,
+          fontWeight: 900,
+          fontSize: size,
+          lineHeight: 1.18,
+          letterSpacing: '-0.01em',
+          textShadow: '0 8px 28px rgba(0,0,0,0.45)',
+          transform: `scale(${pop})`,
+        }}
+      >
+        {lines.map((l, i) => (
+          <div key={i}>
+            <Runs words={parseWords(l)} hi="#FFCB52" />
+          </div>
+        ))}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+/** Full-screen 9:16 whiteboard optimized for Shorts/Reels: Frame-0 Hook Flash Card, clean hand drawing, and dynamic keyword subtitles. */
 export const VideoDoc: React.FC<{ id: string }> = ({ id }) => {
   const v = VIDEOS[id];
   const plan = planOf(v);
   const frame = useCurrentFrame();
+  const chunks = useMemo(() => allChunks(v), [v]);
   return (
     <AbsoluteFill style={{ backgroundColor: '#EFE8DB', overflow: 'hidden', fontFamily: SANS }}>
       <Audio src={staticFile(`${id}/mix.wav`)} />
       <BoardCard v={v} plan={plan} frame={frame} box={FULL_BOX} fullScreen yOffset={SAFE_Y_OFFSET} />
       <PenHand plan={plan} frame={frame} box={FULL_BOX} yOffset={SAFE_Y_OFFSET} />
+      <Subtitle chunks={chunks} frame={frame} />
+      <HookIntro v={v} frame={frame} />
     </AbsoluteFill>
   );
 };
@@ -316,24 +382,25 @@ const Subtitle: React.FC<{ chunks: Chunk[]; frame: number }> = ({ chunks, frame 
   const c = chunks[k];
   const pop = interpolate(frame, [c.from, c.from + 5], [0, 1], { ...clamp, easing: ease });
   return (
-    <div style={{ position: 'absolute', left: 40, right: 40, top: CARD.y + CARD.h + 64, display: 'flex', justifyContent: 'center' }}>
+    <div style={{ position: 'absolute', left: 36, right: 36, top: 1455, display: 'flex', justifyContent: 'center', pointerEvents: 'none' }}>
       <div
         style={{
-          background: C.cream,
-          color: C.navy,
-          fontWeight: 700,
-          fontSize: 46,
-          lineHeight: 1.18,
-          padding: '12px 30px 14px',
-          borderRadius: 18,
-          boxShadow: '0 10px 26px rgba(0,0,0,0.35)',
+          background: 'rgba(13, 30, 62, 0.92)',
+          color: '#FFFFFF',
+          fontWeight: 800,
+          fontSize: 44,
+          lineHeight: 1.2,
+          padding: '14px 30px 16px',
+          borderRadius: 20,
+          border: '2px solid rgba(255, 203, 82, 0.45)',
+          boxShadow: '0 12px 28px rgba(0,0,0,0.32)',
           textAlign: 'center',
           maxWidth: 960,
-          scale: String(0.94 + 0.06 * pop),
+          transform: `scale(${0.94 + 0.06 * pop})`,
           opacity: 0.5 + 0.5 * pop,
         }}
       >
-        <Runs words={c.words} hi={C.red} hiWeight={900} />
+        <Runs words={c.words} hi="#FFCB52" hiWeight={900} />
       </div>
     </div>
   );
