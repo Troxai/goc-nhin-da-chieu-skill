@@ -1,0 +1,34 @@
+{
+  "so": 12,
+  "slug": "1-ty-gui-vnd-vs-om-usd-2027",
+  "nhom": "TIỀN",
+  "tieu_de": "Đô la thế giới tăng gần 8%, sao ôm USD ở Việt Nam lại lỗ? 1 tỷ cuối năm chọn VND hay USD?",
+  "nguon": "VnExpress (25/12/2026), Tạp chí Kinh tế - Tài chính (26/12/2026), Vietnam+ (16/12/2026), Báo Chính phủ (03/12/2026), Cục Thống kê (03/12/2026), Nghị định 340/2025/NĐ-CP",
+  "bia": ["1 TỶ CUỐI NĂM", "*VND* HAY *USD*?"],
+  "chuong": {
+    "A": { "nhan": "SO SÁNH · TỶ GIÁ", "tua": "USD TĂNG *8%* · ÔM VẪN *LỖ*?" },
+    "B": { "nhan": "BÀN CÂN 1 TỶ", "tua": "*VND 7%* VS *USD 0%*" },
+    "C": { "nhan": "MỐC HÒA VỐN", "tua": "PHẢI VƯỢT *28.340 Đ*/USD" },
+    "D": { "nhan": "CUNG CẦU USD", "tua": "FDI *26,8 TỶ* · XUẤT SIÊU *4,2 TỶ*" },
+    "E": { "nhan": "MẶT KHÁC", "tua": "HAI *BẪY ĐAU VÍ* NHỎ LẺ" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "CHIA DƯỚI *300TR*/NGÂN HÀNG" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "LƯU & THEO DÕI *DÒNG TIỀN*" },
+  "sentences": [
+    { "id": "s01", "canh": "A", "text": "Cả thế giới phát sốt vì đồng đô la tăng gần 8% năm 2026, nhưng ở Việt Nam, ai ôm USD từ đầu năm lại đang lỗ." },
+    { "id": "s02", "canh": "A", "text": "Cuối tháng 12, giá bán USD tại ngân hàng quanh 26.100 đồng, vẫn thấp hơn đầu năm gần 300 đồng một đô!" },
+    { "id": "s03", "canh": "A", "text": "Vậy cuối năm cầm 1 tỷ tiền nhàn rỗi, nên gửi tiết kiệm VND hay đổi sang USD cất két?" },
+    { "id": "s04", "canh": "B", "text": "Đặt hẳn 1 tỷ lên bàn cân cho dễ tính. Gửi tiết kiệm 12 tháng niêm yết 7%, bạn cầm chắc 70 triệu tiền lãi." },
+    { "id": "s05", "canh": "B", "text": "Còn gửi USD ở ngân hàng Việt Nam hưởng lãi 0%. Vừa mua vào đã mất chênh lệch 410 đồng một đô, bay ngay gần 16 triệu!" },
+    { "id": "s06", "canh": "C", "text": "Bấm máy tính xem: muốn ôm 1 tỷ tiền đô mà 1 năm sau thu về đúng 1 tỷ 70 triệu ngang gửi ngân hàng thì cần gì?" },
+    { "id": "s07", "canh": "C", "text": "Giá ngân hàng mua vào phải vọt lên 27.930 đồng, tức giá bán vượt 28.340 đồng, tăng gần 8,6%!" },
+    { "id": "s08", "canh": "C", "text": "Trong khi năm 2027, các ngân hàng lớn chỉ dự báo quanh 25.900 - 26.400 đồng, tăng 3% cũng thua xa!" },
+    { "id": "s09", "canh": "D", "text": "Dù Fed vừa nâng lãi Mỹ lên 4,25% và để ngỏ tăng tiếp, nhưng FDI giải ngân vẫn đạt 26,8 tỷ USD, cộng kiều hối đổ về trước Tết." },
+    { "id": "s10", "canh": "D", "text": "Tháng 11 vừa rồi Việt Nam cũng quay lại xuất siêu 4,2 tỷ USD, kéo tỷ giá cuối năm hạ nhiệt hẳn sau 5 phiên giảm liền." },
+    { "id": "s11", "canh": "E", "text": "Mặt khác, đừng nghe vậy rồi chủ quan. Hai cái bẫy đau ví này dân mình dính nhiều nhất!" },
+    { "id": "s12", "canh": "E", "text": "Một là lén mua đô chợ đen cho tiện, không cần giấy tờ: với 1 tỷ đồng, bạn bị phạt 20-30 triệu và tịch thu sạch cả tỷ theo Nghị định 340." },
+    { "id": "s13", "canh": "E", "text": "Hai là ham biển lãi 9,1% rồi dồn hết 1 tỷ vào 1 sổ: nhớ trần bảo hiểm tiền gửi mới chỉ 350 triệu, tính gộp mọi sổ cùng 1 ngân hàng." },
+    { "id": "s14", "canh": "F", "text": "Lạm phát 11 tháng đã 4,44%, nên chia dưới 300 triệu mỗi nhà băng cho chắc. Lưu ngay nhé!" },
+    { "id": "s15", "canh": "F", "text": "Và bấm theo dõi Góc nhìn đa chiều để đón các phân tích dòng tiền mới nhất trước Tết." }
+  ]
+}
