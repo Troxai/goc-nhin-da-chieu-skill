@@ -1,10 +1,1 @@
-Traceback (most recent call last):
-  File "/home/runner/work/goc-nhin-da-chieu-skill/goc-nhin-da-chieu-skill/social-video/scripts/publish_youtube.py", line 62, in <module>
-    _, res = req.next_chunk()
-             ^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/_helpers.py", line 130, in positional_wrapper
-    return wrapped(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/http.py", line 1136, in next_chunk
-    raise ResumableUploadError(resp, content)
-googleapiclient.errors.ResumableUploadError: <HttpError 400 when requesting None returned "The request metadata specifies an invalid video description.". Details: "[{'message': 'The request metadata specifies an invalid video description.', 'domain': 'youtube.video', 'reason': 'invalidDescription', 'location': 'body.snippet.description', 'locationType': 'other'}]">
+{"platform": "youtube", "id": "ihmg26gdgWY", "url": "https://youtube.com/shorts/ihmg26gdgWY", "privacy": "public", "publishAt": "", "thumbnail_uploaded": true}
