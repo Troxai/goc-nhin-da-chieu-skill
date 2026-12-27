@@ -14,7 +14,7 @@
 Lỗ 580 nghìn tỷ, quỹ Mỹ rút 7,5 tỷ đô: sao cá mập vẫn gom 855K BTC? #Shorts
 
 **Mô tả (Description):**
-Xem trong `post.json` -> `youtube.description`.
+Xem trong `post.json` → `youtube.description`.
 
 **Tags:**
 Góc nhìn đa chiều, Bitcoin 2026, Strategy MicroStrategy 855000 BTC, cơ chế dòng tiền Bitcoin, ETF Bitcoin rút vốn, bẫy margin crypto, thông tư 57 NHNN, thuế crypto 0,1%, tài chính cá nhân, đầu tư tiền số Việt Nam, Shorts
@@ -27,7 +27,7 @@ Góc nhìn đa chiều, Bitcoin 2026, Strategy MicroStrategy 855000 BTC, cơ ch�
 Lỗ giấy 580 nghìn tỷ, quỹ Mỹ rút 7,5 tỷ đô — sao cá mập vẫn gom 182.500 Bitcoin?
 
 **Caption:**
-Xem trong `post.json` -> `facebook.description`.
+Xem trong `post.json` → `facebook.description`.
 
 ---
 
