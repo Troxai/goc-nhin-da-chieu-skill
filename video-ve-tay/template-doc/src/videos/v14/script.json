@@ -1,0 +1,34 @@
+{
+  "so": 14,
+  "slug": "ca-map-strategy-lo-giay-580k-ty-gom-855k-bitcoin",
+  "nhom": "BITCOIN",
+  "tieu_de": "Lỗ giấy 580 nghìn tỷ, quỹ Mỹ rút 7,5 tỷ đô — sao cá mập vẫn gom 182.500 Bitcoin?",
+  "nguon": "SEC Form 8-K Strategy Inc (21/12/2026), FinanceFeeds (26/12/2026), Bitkub/Bitcoin.com (25/12/2026), CryptoNews (26/12/2026), Macrotrends (26/12/2026), Thông tư 57/2026/TT-NHNN (01/12/2026), Thông tư 32/2026/TT-BTC, Nghị định 284/2026/NĐ-CP",
+  "bia": ["LỖ *580K TỶ*", "SAO CÁ MẬP VẪN", "GOM *855K BTC*?"],
+  "chuong": {
+    "A": { "nhan": "CƠ CHẾ · BITCOIN", "tua": "LỖ *580K TỶ* · VẪN GOM *182,5K BTC*" },
+    "B": { "nhan": "HỒ SƠ SEC 21/12", "tua": "CHỈ *11%* CHẢY VÀO *BITCOIN*" },
+    "C": { "nhan": "CÚ LẬT MẶT", "tua": "PHA LOÃNG *+39%* · BTC/CP *-8,7%*" },
+    "D": { "nhan": "VÌ SAO CHƯA CHÁY?", "tua": "KÉT *$4,74B* · CẦM CỰ *35 THÁNG*" },
+    "E": { "nhan": "MẶT KHÁC", "tua": "HAI *BẪY ĐAU VÍ* NHỎ LẺ VN" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "XEM *TIỀN ĐẾN TỪ ĐÂU*" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "LƯU & THEO DÕI *DÒNG TIỀN*" },
+  "sentences": [
+    { "id": "s01", "canh": "A", "text": "Lỗ giấy 580 nghìn tỷ đồng, ETF Mỹ rút hơn 7 tỷ đô — sao cá mập vẫn gom thêm 182.500 Bitcoin?" },
+    { "id": "s02", "canh": "A", "text": "Strategy đang ôm 855.000 BTC, hơn 4% tổng cung toàn cầu. Giá vốn trung bình 75.340 USD/BTC." },
+    { "id": "s03", "canh": "A", "text": "Cuối tháng 12, BTC rơi quanh 49.350 USD (-43% đầu năm). Muốn hòa vốn phải tăng +52,7%. Tiền đâu họ vẫn mua?" },
+    { "id": "s04", "canh": "B", "text": "Hồ sơ SEC ngày 21/12 tiết lộ: tuần qua họ bán 10,9 triệu cổ phiếu, thu ròng 629,5 triệu USD." },
+    { "id": "s05", "canh": "B", "text": "Nhưng chỉ 10,9% (68,3 triệu USD) chảy vào mua 1.500 BTC ở giá 45.551 USD!" },
+    { "id": "s06", "canh": "B", "text": "Tới 52,2% (328,3 triệu USD) mua lại cổ phiếu ưu đãi để cắt gánh cổ tức 12%/năm. Còn 37% nhét két tiền mặt!" },
+    { "id": "s07", "canh": "C", "text": "Bất ngờ hơn: mùa hè 2026, chính cá mập này từng âm thầm bán 6.948 BTC để xoay tiền trả cổ tức." },
+    { "id": "s08", "canh": "C", "text": "Kho BTC cả năm tăng +27%, nhưng cổ phiếu pha loãng vọt +39% — BTC trên mỗi cổ phiếu lại giảm 8,7%!" },
+    { "id": "s09", "canh": "D", "text": "Khác hẳn chơi margin, họ dựng quỹ dự phòng 3,66 tỷ USD (tổng tiền mặt 4,74 tỷ) để trả cổ tức & lãi 1,26 tỷ/năm." },
+    { "id": "s10", "canh": "D", "text": "Đủ cầm cự gần 35 tháng — nhưng là tiền bán cổ phiếu, trong khi ETF Mỹ rút kỷ lục 6,2 tỷ USD riêng tháng 11!" },
+    { "id": "s11", "canh": "E", "text": "Mặt khác, nghe cá mập gom gấp 3 lần mà nhỏ lẻ VN vội bắt đáy là cực dễ dính 2 bẫy đau ví này!" },
+    { "id": "s12", "canh": "E", "text": "Một là đánh đòn bẩy, futures theo cá mập: họ có két gần 5 tỷ đô chờ 3 năm, mình sập thêm 20% là cháy sạch." },
+    { "id": "s13", "canh": "E", "text": "Hai là mua P2P chợ đen, sàn chưa phép: Thông tư 57 siết chống rửa tiền từ 01/12 — dính tiền lạ là khóa tài khoản lương!" },
+    { "id": "s14", "canh": "F", "text": "Đừng chỉ nhìn cá mập mua bao nhiêu, hãy xem tiền đó đến từ đâu! Lưu lại để tỉnh táo trước mỗi cú bắt đáy nhé." },
+    { "id": "s15", "canh": "F", "text": "Và bấm theo dõi Góc nhìn đa chiều để đón các phân tích dòng tiền mới nhất." }
+  ]
+}
