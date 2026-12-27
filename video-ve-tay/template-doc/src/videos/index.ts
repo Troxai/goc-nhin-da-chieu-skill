@@ -5,6 +5,7 @@ import { V03 } from './v03';
 import { V04 } from './v04';
 import { V12 } from './v12';
 import { V13 } from './v13';
+import { V14 } from './v14';
 import { V99 } from './v99';
 
 /** Every vertical video of the series, by id (public/<id>/mix.wav holds its sound). */
@@ -15,5 +16,6 @@ export const VIDEOS: Record<string, DocVideo> = {
   v04: V04,
   v12: V12,
   v13: V13,
+  v14: V14,
   v99: V99,
 };
