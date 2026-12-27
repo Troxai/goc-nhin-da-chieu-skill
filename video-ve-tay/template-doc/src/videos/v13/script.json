@@ -1,0 +1,34 @@
+{
+  "so": 13,
+  "slug": "4-chot-chan-bds-2027-ton-kho-670k-ty",
+  "nhom": "BẤT ĐỘNG SẢN",
+  "tieu_de": "Tồn kho 670 nghìn tỷ, giảm 30% vẫn ế — 4 chốt chặn mua BĐS 2027!",
+  "nguon": "Tạp chí Kinh tế - Tài chính / HoREA (26/12/2026), VnExpress (21/12/2026), Dân trí (25/12/2026), Luật Đất đai, Nhà ở & Kinh doanh BĐS 2026 (01/07/2027)",
+  "bia": ["TỒN *670K TỶ*", "GIẢM *30%* VẪN Ế", "*4 CHỐT* 2027"],
+  "chuong": {
+    "A": { "nhan": "CHECKLIST · BĐS 2027", "tua": "GIẢM *30%* VẪN Ế · TỒN *+300%*" },
+    "B": { "nhan": "DÒNG TIỀN THẬT", "tua": "CĐT NỢ *555K TỶ* · MUA Ở *+1%*" },
+    "C": { "nhan": "CHỐT 1 & 2 · LUẬT MỚI", "tua": "*SỔ HỒNG* & THUẾ *0,2%*" },
+    "D": { "nhan": "CHỐT 3 & 4 · VÍ TIỀN", "tua": "TEST LÃI *15%* & *DÒNG TIỀN*" },
+    "E": { "nhan": "MẶT KHÁC", "tua": "HAI *BẪY ĐAU VÍ* NHỎ LẺ" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "QUA *4 CHỐT* MỚI XUỐNG TIỀN" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "LƯU & THEO DÕI *DÒNG TIỀN*" },
+  "sentences": [
+    { "id": "s01", "canh": "A", "text": "Nhà giảm giá 30% vẫn ế, nhưng chung cư tồn kho lại vọt hơn 300%!" },
+    { "id": "s02", "canh": "A", "text": "Cả nước đang tồn 137.404 căn/nền, tổng giá trị vượt 670.034 tỷ đồng." },
+    { "id": "s03", "canh": "A", "text": "Vậy mà chung cư mới ở Hà Nội, TP.HCM vẫn neo 90–115 triệu/m². Có nên bắt đáy lúc này?" },
+    { "id": "s04", "canh": "B", "text": "Soi dòng tiền mới rõ: tín dụng kinh doanh BĐS tăng 19,59%, còn vay mua nhà ở thực chỉ nhích 1,02%." },
+    { "id": "s05", "canh": "B", "text": "104 doanh nghiệp trên sàn gánh 555.652 tỷ nợ vay, tiền lãi vọt 40%, 63,6% CĐT bí dòng tiền." },
+    { "id": "s06", "canh": "C", "text": "3 luật BĐS mới hiệu lực từ 01/07/2027 đang đổi luật chơi. Hãy khóa chặt 4 chốt chặn sau." },
+    { "id": "s07", "canh": "C", "text": "Chốt 1: chỉ mua nhà đã bàn giao, có sổ hồng. Luật mới cấm thu tiền giữ chỗ (booking) dưới mọi hình thức." },
+    { "id": "s08", "canh": "C", "text": "Chốt 2: né CĐT nợ dày. Lần đầu đất bỏ hoang bị đánh thuế 0,2%, bỏ luôn trần phạt 60 tháng." },
+    { "id": "s09", "canh": "D", "text": "Chốt 3: tính thẳng lãi thả nổi 13–16%. Vay 1,5 tỷ, hết ưu đãi tiền lãi nhảy từ 12,5 lên 18,75 triệu/tháng, chưa tính gốc." },
+    { "id": "s10", "canh": "D", "text": "Chốt 4: ưu tiên nhà ở thực, cho thuê được ngay, tránh ôm đất chờ quy hoạch trên giấy." },
+    { "id": "s11", "canh": "E", "text": "Mặt khác, đừng nghe giảm giá rồi vội lao vào! Hai cái bẫy này nhỏ lẻ dính đau nhất." },
+    { "id": "s12", "canh": "E", "text": "Một là ham đất tỉnh xa cắt lỗ 20%: đứng thanh khoản, không vay vẫn chôn vốn." },
+    { "id": "s13", "canh": "E", "text": "Hai là vay 60–70% vì tưởng ưu đãi 1 năm nhẹ nhàng, sang năm 2 lãi nhảy 2 con số là hụt hơi ngay." },
+    { "id": "s14", "canh": "F", "text": "Chưa qua đủ 4 chốt thì giữ tiền mặt cho chắc. Lưu ngay lại trước khi xuống tiền nhé!" },
+    { "id": "s15", "canh": "F", "text": "Và bấm theo dõi Góc nhìn đa chiều để đón các phân tích dòng tiền mới nhất." }
+  ]
+}
