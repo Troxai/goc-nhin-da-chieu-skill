@@ -1,0 +1,35 @@
+{
+  "so": 15,
+  "slug": "bay-bac-sap-66-lo-82-trieu-kg-2026",
+  "nhom": "CẢNH BÁO",
+  "tieu_de": "Bạc sập 66%, mất đứt 82 triệu/kg — bẫy mua bạc thay vàng tại Việt Nam!",
+  "nguon": "Lao Động (26–27/12/2026), Nhân Dân (31/1 & 23/12/2026), VnExpress (30/1/2026), Phú Quý Group (26/12/2026), Nhịp sống kinh doanh (24/12/2026), CafeF (15/11 & 11/12/2026), Metals Focus · Góc nhìn đa chiều",
+  "bia": ["BẠC SẬP *66%*", "LỖ *82 TRIỆU*/KG"],
+  "chuong": {
+    "A": { "nhan": "CẢNH BÁO · BẠC", "tua": "SẬP *66%* · MẤT *82 TRIỆU*/KG" },
+    "B": { "nhan": "THỰC TẾ TRONG NƯỚC", "tua": "123 TRIỆU RỚT *41 TRIỆU*/KG" },
+    "C": { "nhan": "VÌ SAO SẬP NẶNG?", "tua": "BẠC RƠI *GẤP ĐÔI* VÀNG!" },
+    "D": { "nhan": "MẶT KHÁC · TẠI VN", "tua": "*3 LỚP BẪY* ÍT AI TÍNH" },
+    "E": { "nhan": "NGHỊCH LÝ VỀ BỜ", "tua": "CẦN TĂNG *+199%* (GẤP 3)" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "GIỮ *TIỀN THẬT* MỚI KHÓ" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "THEO DÕI ĐỂ *XEM THÊM*" },
+  "sentences": [
+    { "id": "s01", "canh": "A", "text": "Tháng 1 còn xếp hàng xuyên đêm gom bạc chờ đổi đời, cuối tháng 12 đã mất đứt 82 triệu/kg!" },
+    { "id": "s02", "canh": "A", "text": "Giá bạc thế giới rơi thẳng từ 125 về 42,5 USD/ounce, bốc hơi tới 66%!" },
+    { "id": "s03", "canh": "B", "text": "Tại Việt Nam, bạc thỏi 1kg lập đỉnh gần 123 triệu cuối tháng 1, rồi chỉ 1 ngày đã rớt hơn 25 triệu." },
+    { "id": "s04", "canh": "B", "text": "Đến cuối tháng 12, giá thu mua quanh 41 triệu — ngay cả người mua 6 tháng trước vẫn bay hơn 26 triệu!" },
+    { "id": "s05", "canh": "B", "text": "Khổ nỗi lúc đó cứ thấy 1 lượng vàng đổi gần 90 lượng bạc, nhiều người tưởng rẻ hơn vàng nên gom lướt sóng." },
+    { "id": "s06", "canh": "C", "text": "Nhưng nhìn cả năm 2026: vàng thế giới rơi khoảng 33%, còn bạc sập gấp đôi!" },
+    { "id": "s07", "canh": "C", "text": "Khác vàng trú ẩn, bạc gánh thêm áp lực công nghiệp; khi Mỹ giữ lãi suất cứng rắn, USD mạnh, bạc bị đập hai đầu." },
+    { "id": "s08", "canh": "C", "text": "Thậm chí tháng 12 báo đăng thế giới thiếu 23.000 tấn bạc, giá vẫn nằm bẹp vì các quỹ lớn rút ròng 45 triệu ounce!" },
+    { "id": "s09", "canh": "D", "text": "Mặt khác, cái đau ví nhất với nhỏ lẻ Việt Nam không chỉ vì giá rơi, mà còn 3 lớp bẫy ít ai tính trước!" },
+    { "id": "s10", "canh": "D", "text": "Lớp 1: cộng 10% VAT và 1% thuế nhập khẩu, bạc trong nước đắt hơn thế giới tới 6,5 triệu/kg!" },
+    { "id": "s11", "canh": "D", "text": "Lớp 2: chênh mua bán ngốn ngay 3–4%+, lại thêm hãng nào thu của hãng đó, bán nơi khác dễ bị ép giá." },
+    { "id": "s12", "canh": "E", "text": "Lớp 3 nặng nhất là tâm lý chưa bán chưa lỗ, cứ ôm gồng hoặc vay tiền bắt đáy." },
+    { "id": "s13", "canh": "E", "text": "Thử bấm máy tính: từ 41 triệu lên lại đỉnh 123 triệu, bạc phải tăng gần 200% — tức gấp 3 lần!" },
+    { "id": "s14", "canh": "E", "text": "Đừng bỏ tiền sinh hoạt hay vay nợ vào tài sản dao động gấp đôi vàng. Nếu giữ, chỉ dành phần nhỏ tiền nhàn rỗi nằm được vài năm." },
+    { "id": "s15", "canh": "F", "text": "Mua theo đám đông thì dễ, thoát ra không cháy ví mới khó. Lưu ngay bảng tính này để tỉnh táo trước mọi cơn sốt!" },
+    { "id": "s16", "canh": "F", "text": "Và bấm theo dõi Góc nhìn đa chiều để đón các phân tích dòng tiền mới nhất nhé." }
+  ]
+}
