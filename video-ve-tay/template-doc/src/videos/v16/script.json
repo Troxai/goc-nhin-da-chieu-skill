@@ -1,0 +1,35 @@
+{
+  "so": 16,
+  "slug": "500-trieu-tra-no-vs-gui-tiet-kiem-2026",
+  "nhom": "SO SÁNH",
+  "tieu_de": "Có 500 triệu cuối năm: trả bớt nợ nhà lãi 14% hay gửi tiết kiệm 8,4%?",
+  "nguon": "VietNamNet (28/12/2026), Dân trí (28/12/2026), Báo cáo HoREA 2026, Techcombank biểu lãi suất thẻ tín dụng (08/2026), Tragola (18/12/2026) · Góc nhìn đa chiều",
+  "bia": ["500 TRIỆU *CUỐI NĂM*", "TRẢ NỢ HAY *GỬI 8,4%*?"],
+  "chuong": {
+    "A": { "nhan": "SO SÁNH · 500 TRIỆU", "tua": "TRẢ NỢ *14%* VS GỬI *8,4%*?" },
+    "B": { "nhan": "ĐẶT LÊN BÀN CÂN", "tua": "GỬI *34–42TR* · VAY *13–15%*" },
+    "C": { "nhan": "BẤM MÁY DÒNG TIỀN", "tua": "LỖ RÒNG *28–36 TRIỆU*/NĂM" },
+    "D": { "nhan": "MẶT KHÁC · TẠI VN", "tua": "VÉT SẠCH = *BẪY 25–40%*" },
+    "E": { "nhan": "CÁCH TÁCH ĐÔI VÍ", "tua": "GIỮ *150TR* · TRẢ *350TR*" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "NGỦ NGON *MỚI LÀ LÃI*" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "THEO DÕI ĐỂ *XEM THÊM*" },
+  "sentences": [
+    { "id": "s01", "canh": "A", "text": "Cầm 500 triệu thưởng Tết, nghe lãi gửi 8,4% hời lắm nên ôm sổ tiết kiệm — nhưng mỗi năm bạn vẫn tự tay mất không gần 30 triệu!" },
+    { "id": "s02", "canh": "A", "text": "Hôm nay ta bấm thẳng máy tính: có 500 triệu cuối năm 2026, nên trả nợ mua nhà hay gửi tiết kiệm?" },
+    { "id": "s03", "canh": "B", "text": "Đem gửi tiết kiệm: cuối tháng 12, nhóm ngân hàng lớn niêm yết 12 tháng 6,8%, gửi 500 triệu được 34 triệu một năm." },
+    { "id": "s04", "canh": "B", "text": "Săn được chứng chỉ tiền gửi ưu đãi 8,4% thì quy năm cũng tầm 42 triệu — nghe êm tai mà không lo mất vốn." },
+    { "id": "s05", "canh": "B", "text": "Nhưng đem trả nợ mới giật mình: báo cáo HoREA ghi nhận lãi vay mua nhà thả nổi đã lên 13 đến 15% một năm!" },
+    { "id": "s06", "canh": "C", "text": "Lấy mức giữa 14% thôi: trả bớt 500 triệu nợ gốc là bạn bớt được 70 triệu tiền lãi ngay trong năm tới!" },
+    { "id": "s07", "canh": "C", "text": "Ôm sổ 8,4% mà gồng nợ 14%, mỗi năm bạn lỗ ròng 28 triệu; còn gửi 6,8% thì bay đứt 36 triệu tiền oan." },
+    { "id": "s08", "canh": "C", "text": "Kể cả trừ phí phạt trả trước 3%, tức mất 15 triệu năm đầu, bạn vẫn nhẹ ròng 55 triệu — hơn gửi tiết kiệm 13 đến 21 triệu!" },
+    { "id": "s09", "canh": "D", "text": "Mặt khác, đừng nghe xong là vét sạch 500 triệu quẳng hết cho ngân hàng — ở Việt Nam có 2 cái bẫy cực đau ví!" },
+    { "id": "s10", "canh": "D", "text": "Bẫy đầu tiên: tiền đã trả gốc thì không rút ngược lại được; lỡ năm 2027 mất việc hay ốm đau mà ví về 0 đồng..." },
+    { "id": "s11", "canh": "D", "text": "...bí quá quẹt thẻ tín dụng lãi 25 đến 40% một năm hay vay nóng, thì đắt gấp đôi, gấp ba lãi nhà!" },
+    { "id": "s12", "canh": "E", "text": "Còn một bẫy nữa: ai đang vay gói ưu đãi 8,5 đến 9% mà vẫn chịu phạt 3% trả sớm, năm đầu coi như lỗ ngược 15 triệu!" },
+    { "id": "s13", "canh": "E", "text": "Bởi vậy, cách khôn nhất là tách đôi: giữ 150 triệu bằng 6 tháng sinh hoạt gửi kỳ hạn ngắn 6 tháng làm áo giáp." },
+    { "id": "s14", "canh": "E", "text": "Còn 350 triệu mới đập thẳng vào nợ gốc đã hết ưu đãi, phí phạt thấp — nhẹ ngay 49 triệu tiền lãi mà đêm vẫn ngủ ngon!" },
+    { "id": "s15", "canh": "F", "text": "Giữ nợ đắt mà ôm lãi rẻ là làm giàu cho ngân hàng, còn tất tay trả nợ là tự cởi áo giáp. Lưu ngay bảng tính này nhé!" },
+    { "id": "s16", "canh": "F", "text": "Và bấm theo dõi Góc nhìn đa chiều để đón các phân tích dòng tiền mới nhất." }
+  ]
+}
