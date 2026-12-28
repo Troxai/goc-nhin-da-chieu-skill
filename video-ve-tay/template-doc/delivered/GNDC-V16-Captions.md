@@ -38,7 +38,7 @@ Lưu lại bảng tính này & chia sẻ ngay nhé! Cuối năm nay bạn chọn
 Cầm 500 triệu thưởng Tết, nghe lãi gửi ưu đãi 8,4%/năm tưởng hời — nhưng nếu đang gánh nợ vay mua nhà thả nổi 13–15%/năm, mỗi năm bạn vẫn tự tay mất không gần 30 đến 36 triệu đồng!
 
 Bấm thẳng máy tính so kè 1:1 giữa gửi tiết kiệm và trả bớt nợ gốc cuối năm 2026:
-• Cửa gửi tiết kiệm (28/12/2026): Nhóm Big 4 (Vietcombank, BIDV, VietinBank) niêm yết 12 tháng 6,8%/năm -> gửi 500 triệu được 34 triệu/năm. Nếu săn được chứng chỉ tiền gửi ưu đãi 8,4%/năm (MB kỳ hạn 6 tháng từ 100 triệu) thì quy năm tầm 42 triệu.
+• Cửa gửi tiết kiệm (28/12/2026): Nhóm Big 4 (Vietcombank, BIDV, VietinBank) niêm yết 12 tháng 6,8%/năm → gửi 500 triệu được 34 triệu/năm. Nếu săn được chứng chỉ tiền gửi ưu đãi 8,4%/năm (MB kỳ hạn 6 tháng từ 100 triệu) thì quy năm tầm 42 triệu.
 • Cửa trả bớt nợ mua nhà (HoREA 2026): Lãi vay thả nổi sau ưu đãi đã lên 13–15%/năm (nhiều hợp đồng lên tới 13–16%/năm). Lấy mức giữa 14%: trả bớt 500 triệu gốc giúp nhẹ ngay 70 triệu tiền lãi/năm!
 • Chênh lệch đau ví: Ôm sổ 8,4% mà gồng nợ 14% là lỗ ròng 28 triệu/năm; còn gửi Big 4 6,8% thì bay đứt 36 triệu/năm tiền oan. Kể cả chịu phí phạt trả trước hạn 3% (15 triệu năm đầu), bạn vẫn nhẹ ròng 55 triệu — hơn gửi tiết kiệm từ 13 đến 21 triệu!
 
@@ -48,7 +48,7 @@ Bấm thẳng máy tính so kè 1:1 giữa gửi tiết kiệm và trả bớt n
 
 ✅ Cách khôn nhất — Quy tắc "Tách đôi 500 triệu":
 • Giữ lại 150 triệu (đủ 6 tháng sinh hoạt phí) gửi kỳ hạn ngắn 6 tháng làm áo giáp dự phòng.
-• Đưa 350 triệu còn lại đập thẳng vào khoản vay đã hết ưu đãi (lãi trên 12%) và phí phạt thấp (0–1%) -> nhẹ ngay 49 triệu tiền lãi/năm mà đêm vẫn ngủ ngon!
+• Đưa 350 triệu còn lại đập thẳng vào khoản vay đã hết ưu đãi (lãi trên 12%) và phí phạt thấp (0–1%) → nhẹ ngay 49 triệu tiền lãi/năm mà đêm vẫn ngủ ngon!
 
 Nguồn số liệu (28/12/2026): VietNamNet (28/12/2026), Báo Dân trí (28/12/2026 - Báo cáo HoREA 2026), Phụ lục lãi suất thẻ tín dụng Techcombank (08/2026), Tragola (18/12/2026). Nội dung tham khảo, không phải lời khuyên tài chính cá nhân. Giọng đọc AI.
 
