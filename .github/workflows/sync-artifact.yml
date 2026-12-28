@@ -1,0 +1,47 @@
+name: Sync Rendered Artifact to Branch
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Workflow run ID containing rendered artifact"
+        required: true
+      artifact_name:
+        description: "Artifact name (e.g. ve-tay-V15)"
+        required: true
+      composition:
+        description: "Composition ID (e.g. V15)"
+        required: true
+      deliver_dir:
+        description: "Target directory in repo"
+        required: false
+        default: "video-ve-tay/template-doc/delivered"
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download artifact and generate QC sheet
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.event.inputs.run_id }}
+          ART_NAME: ${{ github.event.inputs.artifact_name }}
+          COMP_ID: ${{ github.event.inputs.composition }}
+          DELIVER_DIR: ${{ github.event.inputs.deliver_dir }}
+        run: |
+          mkdir -p "$DELIVER_DIR"
+          gh run download "$RUN_ID" -n "$ART_NAME" -D "$DELIVER_DIR"
+          if [ -f "$DELIVER_DIR/BIA-${COMP_ID}.jpg" ]; then
+            cp "$DELIVER_DIR/BIA-${COMP_ID}.jpg" "$DELIVER_DIR/thumbnail.jpg"
+          fi
+          ls -lh "$DELIVER_DIR"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "$DELIVER_DIR"
+          git diff --cached --quiet || (git commit -m "Auto sync artifact (${COMP_ID} from run ${RUN_ID})" && git push)
