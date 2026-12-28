@@ -1,0 +1,61 @@
+{
+  "fonts": {
+    "title": "Oswald-Bold.ttf",
+    "hand": "Caveat-Bold.ttf"
+  },
+  "items": [
+    { "id": "a1", "text": "MẤT KHÔNG 30TR/NĂM!", "font": "title", "size": 68 },
+    { "id": "a2", "text": "500 TRIỆU", "font": "title", "size": 38 },
+    { "id": "a3", "text": "GỬI 8,4%/NĂM", "font": "title", "size": 46 },
+    { "id": "a4", "text": "tưởng hời lắm!", "font": "hand", "size": 46 },
+    { "id": "a5", "text": "TRẢ NỢ HAY GỬI TIẾT KIỆM?", "font": "title", "size": 52 },
+    { "id": "a6", "text": "bấm máy tính cuối năm 2026", "font": "hand", "size": 48 },
+    { "id": "a7", "text": "SO KÈ 1:1 TRÊN GIẤY", "font": "title", "size": 42 },
+
+    { "id": "b1", "text": "ĐẶT LÊN BÀN CÂN", "font": "title", "size": 66 },
+    { "id": "b2", "text": "GỬI TIẾT KIỆM", "font": "title", "size": 40 },
+    { "id": "b3", "text": "BIG 4 (12T): 6,8%", "font": "title", "size": 32 },
+    { "id": "b4", "text": "= 34 triệu / năm", "font": "hand", "size": 44 },
+    { "id": "b5", "text": "ƯU ĐÃI CCTG: 8,4%", "font": "title", "size": 30 },
+    { "id": "b6", "text": "tối đa tầm 42 triệu", "font": "hand", "size": 44 },
+    { "id": "b7", "text": "NỢ VAY MUA NHÀ", "font": "title", "size": 40 },
+    { "id": "b8", "text": "THẢ NỔI 13-15%", "font": "title", "size": 36 },
+    { "id": "b9", "text": "theo HoREA 2026", "font": "hand", "size": 42 },
+    { "id": "b10", "text": "14% VAY VS 6,8-8,4% GỬI", "font": "title", "size": 48 },
+    { "id": "b11", "text": "chênh tới gần gấp đôi!", "font": "hand", "size": 46 },
+
+    { "id": "c1", "text": "TRÊN 500 TRIỆU / NĂM", "font": "title", "size": 62 },
+    { "id": "c2", "text": "34TR", "font": "title", "size": 38 },
+    { "id": "c3", "text": "Gửi 6,8%", "font": "hand", "size": 38 },
+    { "id": "c4", "text": "42TR", "font": "title", "size": 38 },
+    { "id": "c5", "text": "Gửi 8,4%", "font": "hand", "size": 38 },
+    { "id": "c6", "text": "70TR", "font": "title", "size": 42 },
+    { "id": "c7", "text": "Trả 14%", "font": "hand", "size": 38 },
+    { "id": "c8", "text": "VS 8,4%: LỖ 28TR/NĂM", "font": "title", "size": 32 },
+    { "id": "c9", "text": "VS 6,8%: LỖ 36TR/NĂM", "font": "title", "size": 32 },
+    { "id": "c10", "text": "TRỪ PHẠT 3% (15TR) = NHẸ 55TR", "font": "title", "size": 38 },
+    { "id": "c11", "text": "hơn gửi tiết kiệm 13-21 triệu/năm!", "font": "hand", "size": 40 },
+
+    { "id": "d1", "text": "MẶT KHÁC: 2 CÁI BẪY!", "font": "title", "size": 64 },
+    { "id": "d2", "text": "đừng vét sạch 500 triệu trả nợ ngay!", "font": "hand", "size": 48 },
+    { "id": "d3", "text": "BẪY 1: VÍ VỀ 0 ĐỒNG", "font": "title", "size": 46 },
+    { "id": "d4", "text": "Trả gốc rồi không rút lại được", "font": "hand", "size": 42 },
+    { "id": "d5", "text": "2027: mất việc, ốm đau...", "font": "hand", "size": 42 },
+    { "id": "d6", "text": "QUẸT THẺ / VAY NÓNG", "font": "title", "size": 42 },
+    { "id": "d7", "text": "LÃI 25-40% / NĂM", "font": "title", "size": 56 },
+    { "id": "d8", "text": "đắt gấp 2-3 lần nợ nhà!", "font": "hand", "size": 42 },
+
+    { "id": "e1", "text": "BẪY 2: TRẢ SAI LÚC", "font": "title", "size": 52 },
+    { "id": "e2", "text": "ĐANG ƯU ĐÃI 8,5-9% + PHẠT 3%", "font": "title", "size": 40 },
+    { "id": "e3", "text": "năm đầu coi như lỗ ngược 15 triệu!", "font": "hand", "size": 46 },
+    { "id": "e4", "text": "CÁCH KHÔN: TÁCH ĐÔI 500TR", "font": "title", "size": 50 },
+    { "id": "e5", "text": "150 TRIỆU", "font": "title", "size": 42 },
+    { "id": "e6", "text": "6 tháng sinh hoạt", "font": "hand", "size": 34 },
+    { "id": "e7", "text": "gửi ngắn = áo giáp", "font": "hand", "size": 32 },
+    { "id": "e8", "text": "350 TRIỆU", "font": "title", "size": 46 },
+    { "id": "e9", "text": "đập nợ gốc hết ưu đãi (trên 12%)", "font": "hand", "size": 34 },
+    { "id": "e10", "text": "chọn lúc phí phạt thấp (0-1%)", "font": "hand", "size": 32 },
+    { "id": "e11", "text": "NHẸ 49 TRIỆU / NĂM", "font": "title", "size": 54 },
+    { "id": "e12", "text": "vừa cắt lỗ, vừa ngủ ngon!", "font": "hand", "size": 48 }
+  ]
+}
