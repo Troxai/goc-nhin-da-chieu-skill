@@ -20,7 +20,7 @@ on:
         required: true
         default: "1"
       frames:
-        description: "Khoảng frame (để trống = render cả bài, vd: 0-150 để test nhanh)"
+        description: "Khoảng frame (để trống = render cả bài, vd: 0-150 để test nhanh; sync:<run_id> để đồng bộ artifact cũ)"
         required: false
         default: ""
       render_cover:
@@ -34,7 +34,7 @@ on:
       commit_back:
         description: "Tự commit kết quả ngược lại nhánh? (true/false)"
         required: false
-        default: "false"
+        default: "true"
       deliver_dir:
         description: "Thư mục commit kết quả (vd: video-ve-tay/template-doc/delivered)"
         required: false
@@ -45,26 +45,52 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      actions: read
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Sync existing artifact (skip render)
+        if: ${{ startsWith(github.event.inputs.frames, 'sync:') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FRAMES_VAL: ${{ github.event.inputs.frames }}
+          COMP_ID: ${{ github.event.inputs.composition }}
+          DELIVER_DIR: ${{ github.event.inputs.deliver_dir }}
+        run: |
+          RUN_ID="${FRAMES_VAL#sync:}"
+          DIR="${DELIVER_DIR:-video-ve-tay/template-doc/delivered}"
+          mkdir -p "$DIR"
+          gh run download "$RUN_ID" -n "ve-tay-${COMP_ID}" -D "$DIR"
+          if [ -f "$DIR/BIA-${COMP_ID}.jpg" ]; then
+            cp "$DIR/BIA-${COMP_ID}.jpg" "$DIR/thumbnail.jpg"
+          fi
+          ls -lh "$DIR"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "$DIR"
+          git diff --cached --quiet || (git commit -m "Auto render-ve-tay (${COMP_ID})" && git push)
+
       - name: Setup Node.js
+        if: ${{ !startsWith(github.event.inputs.frames, 'sync:') }}
         uses: actions/setup-node@v4
         with:
           node-version: "22"
 
       - name: Setup Python
+        if: ${{ !startsWith(github.event.inputs.frames, 'sync:') }}
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Install system deps (ffmpeg) and python imaging deps
+        if: ${{ !startsWith(github.event.inputs.frames, 'sync:') }}
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q fonttools opencv-contrib-python-headless pillow numpy
 
       - name: Install Oswald-Bold and Caveat-Bold fonts for make_text.py
+        if: ${{ !startsWith(github.event.inputs.frames, 'sync:') }}
         run: |
           mkdir -p video-ve-tay/template-doc/fonts
           python3 - <<'PY'
@@ -83,7 +109,7 @@ jobs:
           ls -lh video-ve-tay/template-doc/fonts/
 
       - name: Build handwritten text paths & mix.wav (template-doc)
-        if: ${{ github.event.inputs.template == 'template-doc' }}
+        if: ${{ !startsWith(github.event.inputs.frames, 'sync:') && github.event.inputs.template == 'template-doc' }}
         env:
           COMP_ID: ${{ github.event.inputs.composition }}
           VOICE_DIR: ${{ github.event.inputs.voice_dir }}
@@ -120,10 +146,12 @@ jobs:
           fi
 
       - name: Install Remotion dependencies
+        if: ${{ !startsWith(github.event.inputs.frames, 'sync:') }}
         working-directory: video-ve-tay/${{ github.event.inputs.template }}
         run: npm ci
 
       - name: Render video
+        if: ${{ !startsWith(github.event.inputs.frames, 'sync:') }}
         working-directory: video-ve-tay/${{ github.event.inputs.template }}
         run: |
           set -o pipefail
@@ -138,7 +166,7 @@ jobs:
             $FRAMES_ARG 2>&1 | tee /tmp/render.log
 
       - name: Render cover image (template-doc)
-        if: ${{ github.event.inputs.template == 'template-doc' && github.event.inputs.render_cover == 'true' }}
+        if: ${{ !startsWith(github.event.inputs.frames, 'sync:') && github.event.inputs.template == 'template-doc' && github.event.inputs.render_cover == 'true' }}
         working-directory: video-ve-tay/template-doc
         run: |
           npx remotion still src/index.ts "BIA-${{ github.event.inputs.composition }}" "out/BIA-${{ github.event.inputs.composition }}.jpg" \
@@ -147,6 +175,7 @@ jobs:
             --gl=swangle
 
       - name: Upload rendered artifacts
+        if: ${{ !startsWith(github.event.inputs.frames, 'sync:') }}
         uses: actions/upload-artifact@v4
         with:
           name: ve-tay-${{ github.event.inputs.composition }}
@@ -154,35 +183,37 @@ jobs:
           retention-days: 7
 
       - name: Commit rendered outputs back to branch (optional)
-        if: ${{ success() && github.event.inputs.commit_back == 'true' }}
+        if: ${{ !startsWith(github.event.inputs.frames, 'sync:') && success() && (github.event.inputs.commit_back == 'true' || github.event.inputs.commit_back == '') }}
         env:
           TEMPLATE: ${{ github.event.inputs.template }}
           COMP_ID: ${{ github.event.inputs.composition }}
           DELIVER_DIR: ${{ github.event.inputs.deliver_dir }}
         run: |
           VID_ID="$(echo "$COMP_ID" | tr '[:upper:]' '[:lower:]')"
-          mkdir -p "$DELIVER_DIR"
-          cp "video-ve-tay/${TEMPLATE}/out/"* "$DELIVER_DIR/"
-          if [ -f "$DELIVER_DIR/BIA-${COMP_ID}.jpg" ]; then
-            cp "$DELIVER_DIR/BIA-${COMP_ID}.jpg" "$DELIVER_DIR/thumbnail.jpg"
+          DIR="${DELIVER_DIR:-video-ve-tay/template-doc/delivered}"
+          mkdir -p "$DIR"
+          cp "video-ve-tay/${TEMPLATE}/out/"* "$DIR/"
+          if [ -f "$DIR/BIA-${COMP_ID}.jpg" ]; then
+            cp "$DIR/BIA-${COMP_ID}.jpg" "$DIR/thumbnail.jpg"
           fi
           if [ -f "video-ve-tay/${TEMPLATE}/src/videos/${VID_ID}/text.json" ]; then
             git add "video-ve-tay/${TEMPLATE}/src/videos/${VID_ID}/text.json"
           fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add "$DELIVER_DIR"
+          git add "$DIR"
           git diff --cached --quiet || (git commit -m "Auto render-ve-tay (${COMP_ID})" && git push)
 
       - name: Commit render failure log (optional)
-        if: ${{ failure() && github.event.inputs.commit_back == 'true' }}
+        if: ${{ !startsWith(github.event.inputs.frames, 'sync:') && failure() && (github.event.inputs.commit_back == 'true' || github.event.inputs.commit_back == '') }}
         env:
           COMP_ID: ${{ github.event.inputs.composition }}
           DELIVER_DIR: ${{ github.event.inputs.deliver_dir }}
         run: |
-          mkdir -p "$DELIVER_DIR"
-          tail -n 200 /tmp/render.log > "$DELIVER_DIR/render-error.log" 2>/dev/null || echo "No render.log" > "$DELIVER_DIR/render-error.log"
+          DIR="${DELIVER_DIR:-video-ve-tay/template-doc/delivered}"
+          mkdir -p "$DIR"
+          tail -n 200 /tmp/render.log > "$DIR/render-error.log" 2>/dev/null || echo "No render.log" > "$DIR/render-error.log"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add "$DELIVER_DIR/render-error.log"
+          git add "$DIR/render-error.log"
           git diff --cached --quiet || (git commit -m "Auto render-ve-tay error log (${COMP_ID})" && git push)
