@@ -1,0 +1,59 @@
+{
+  "fonts": {
+    "title": "fonts/Oswald-Bold.ttf",
+    "hand": "fonts/Caveat-Bold.ttf"
+  },
+  "items": [
+    { "id": "a1", "text": "NÂNG HẠNG = XẢ >140K TỶ?", "font": "title", "size": 56 },
+    { "id": "a2", "text": "FTSE 21/9/2026", "font": "title", "size": 34 },
+    { "id": "a3", "text": "mới nổi thứ cấp", "font": "hand", "size": 38 },
+    { "id": "a4", "text": "-140.199 TỶ", "font": "title", "size": 40 },
+    { "id": "a5", "text": "HoSE năm 2026!", "font": "hand", "size": 38 },
+    { "id": "a6", "text": "?", "font": "title", "size": 76 },
+    { "id": "a7", "text": "4 NĂM RÚT RÒNG: 381.075 TỶ!", "font": "title", "size": 42 },
+    { "id": "a8", "text": "Tiền ngoại đi đâu? Sao tài khoản vẫn đỏ?", "font": "hand", "size": 42 },
+    { "id": "a9", "text": "GIẢI MÃ DÒNG TIỀN 2026", "font": "title", "size": 34 },
+
+    { "id": "b1", "text": "CHUYỂN NHÀ LỆCH PHA", "font": "title", "size": 60 },
+    { "id": "b2", "text": "FTSE RUSSELL: 21/9/2026", "font": "title", "size": 38 },
+    { "id": "b3", "text": "mở cửa ~2,18 tỷ USD thụ động", "font": "hand", "size": 40 },
+    { "id": "b4", "text": "QUỸ CẬN BIÊN", "font": "title", "size": 36 },
+    { "id": "b5", "text": "XẢ NGAY 1 CỤC", "font": "title", "size": 32 },
+    { "id": "b6", "text": "rút cơ cấu danh mục", "font": "hand", "size": 34 },
+    { "id": "b7", "text": "QUỸ MỚI NỔI", "font": "title", "size": 36 },
+    { "id": "b8", "text": "MUA 4 ĐỢT", "font": "title", "size": 32 },
+    { "id": "b9", "text": "T9/26 - T3 - T6 - T9/27", "font": "hand", "size": 31 },
+    { "id": "b10", "text": "SAU 21/9: XẢ THÊM 47.000 TỶ!", "font": "title", "size": 36 },
+    { "id": "b11", "text": "tiền ra trước, tiền vào nhỏ giọt sau", "font": "hand", "size": 38 },
+
+    { "id": "c1", "text": "CÚ HÚT VỀ MỸ & AI", "font": "title", "size": 60 },
+    { "id": "c2", "text": "LÃI SUẤT MỸ NEO CAO", "font": "title", "size": 40 },
+    { "id": "c3", "text": "lợi suất USD quá hấp dẫn!", "font": "hand", "size": 40 },
+    { "id": "c4", "text": "CƠN SỐT AI · PHỐ WALL", "font": "title", "size": 30 },
+    { "id": "c5", "text": "hút sạch dòng vốn", "font": "hand", "size": 38 },
+    { "id": "c6", "text": "toàn cầu", "font": "hand", "size": 38 },
+    { "id": "c7", "text": "THỊ TRƯỜNG NHỎ (VN)", "font": "title", "size": 30 },
+    { "id": "c8", "text": "quỹ ngoại ưu tiên", "font": "hand", "size": 36 },
+    { "id": "c9", "text": "công nghệ Mỹ", "font": "hand", "size": 36 },
+    { "id": "c10", "text": "TIỀN CHẢY VỀ NƠI SINH LỜI CAO", "font": "title", "size": 36 },
+
+    { "id": "d1", "text": "VỐN NỘI GÁNH SÀN", "font": "title", "size": 60 },
+    { "id": "d2", "text": "14,67 TRIỆU TÀI KHOẢN", "font": "title", "size": 40 },
+    { "id": "d3", "text": "+2,8tr mở mới (11T · 99,8% cá nhân)", "font": "hand", "size": 33 },
+    { "id": "d4", "text": "T8/25: 46.790 TỶ", "font": "title", "size": 29 },
+    { "id": "d5", "text": "T12/26: 8.752 TỶ/PHIÊN", "font": "title", "size": 28 },
+    { "id": "d6", "text": "THANH KHOẢN BỐC HƠI 81,3%!", "font": "title", "size": 34 },
+    { "id": "d7", "text": "P/E ~10 LẦN · VN-INDEX 1.573", "font": "title", "size": 38 },
+    { "id": "d8", "text": "nhưng che giấu sự thật rất phũ!", "font": "hand", "size": 40 },
+
+    { "id": "e1", "text": "MẶT KHÁC: 2 BẪY F0", "font": "title", "size": 60 },
+    { "id": "e2", "text": "ẢO GIÁC ĐIỂM SỐ", "font": "title", "size": 42 },
+    { "id": "e3", "text": "VN-Index cả năm: -11,8%", "font": "hand", "size": 38 },
+    { "id": "e4", "text": "53% MÃ MẤT >20% GIÁ!", "font": "title", "size": 38 },
+    { "id": "e5", "text": "chỉ 14,2% cổ phiếu có lãi dương", "font": "hand", "size": 36 },
+    { "id": "e6", "text": "BẪY ĐU SÓNG IPO 2026", "font": "title", "size": 42 },
+    { "id": "e7", "text": "6 mã lên sàn: 5 mã dưới giá IPO", "font": "hand", "size": 38 },
+    { "id": "e8", "text": "100TR CÒN 53 - 62TR", "font": "title", "size": 40 },
+    { "id": "e9", "text": "đăng ký >100% vẫn bay 38 - 47%!", "font": "hand", "size": 36 }
+  ]
+}

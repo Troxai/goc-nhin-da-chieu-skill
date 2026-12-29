@@ -56,12 +56,19 @@ class VnttsAPI:
                 'User-Agent': 'gndc-tts/1.0',
             },
         )
-        try:
-            with urllib.request.urlopen(req, timeout=120) as resp:
-                return ('bytes', resp.read())
-        except Exception as e:
-            print(f'[WARN] VNTTS API failed ({e}), falling back to edge-tts...', file=sys.stderr)
-            return ('fallback', text)
+        import time
+        last_err = None
+        for attempt in range(2):
+            try:
+                with urllib.request.urlopen(req, timeout=120) as resp:
+                    return ('bytes', resp.read())
+            except Exception as e:
+                last_err = e
+                print(f'[WARN] VNTTS API attempt {attempt + 1} failed ({e})', file=sys.stderr)
+                if attempt == 0:
+                    time.sleep(3)
+        print(f'[WARN] VNTTS API failed ({last_err}), falling back to edge-tts...', file=sys.stderr)
+        return ('fallback', text)
     def save(self, data, p):
         kind, payload = data
         if kind == 'fallback':
