@@ -29,14 +29,14 @@ Vàng không sợ đắt, chỉ sợ mua sai chốt & sai nhịp. Lưu ngay bả
 
 ## 2. YouTube Shorts
 
-**Tiêu đề:** `Sập >60 triệu/lượng vẫn hô 5.000$: 4 chốt chặn mua vàng 2027! #Shorts`
+**Tiêu đề:** `Sập hơn 60 triệu/lượng vẫn hô 5.000$: 4 chốt chặn vàng 2027! #Shorts`
 
 **Mô tả:**
 Đầu năm 2026 đu đỉnh vàng miếng SJC ở 191,3 triệu đồng/lượng, sáng 29/12/2026 giá tiệm mua vào chỉ còn 130,4 triệu — mất đứt hơn 60 triệu/lượng! Vậy mà loạt ngân hàng Phố Wall vẫn dự báo vàng trở lại 5.000 USD/ounce năm 2027.
 
 Cầm thưởng Tết định bắt đáy vàng 134,4 triệu/lượng? Kiểm tra ngay 4 chốt chặn sống còn:
 
-• Giằng co thế giới (29/12/2026): Vàng giao ngay lùi về quanh 3.590 USD/oz (mất >30% từ đỉnh tháng 1). Dưới đáy có ngân hàng trung ương đỡ giá (WGC dự báo mua ròng >700 tấn năm 2027) → Bank of America, Deutsche Bank, UBS đặt cửa 5.000 USD/oz. Trên đầu có Fed (lãi suất 4–4,25%, thị trường định giá 85% cửa tăng tiếp 0,25% tháng 1/2027) → phe thận trọng (Peel Hunt, Natixis, Macquarie) chỉ dự 4.000–4.100 USD/oz.
+• Giằng co thế giới (29/12/2026): Vàng giao ngay lùi về quanh 3.590 USD/oz (mất hơn 30% từ đỉnh tháng 1). Dưới đáy có ngân hàng trung ương đỡ giá (WGC dự báo mua ròng trên 700 tấn năm 2027) → Bank of America, Deutsche Bank, UBS đặt cửa 5.000 USD/oz. Trên đầu có Fed (lãi suất 4–4,25%, thị trường định giá 85% cửa tăng tiếp 0,25% tháng 1/2027) → phe thận trọng (Peel Hunt, Natixis, Macquarie) chỉ dự 4.000–4.100 USD/oz.
 
 1️⃣ Chốt 1 — Soi chênh lệch nội – ngoại: SJC bán 134,4 triệu, cao hơn thế giới quy đổi (~113,2 triệu, chưa thuế phí) tới 21,2 triệu/lượng. Mua vào là cõng sẵn rủi ro co chênh lệch!
 2️⃣ Chốt 2 — Canh biên độ mua – bán: Đầu ngày 29/12, giá mua vào chỉ 130,4 triệu (SJC) và nhẫn PNJ 125–129,5 triệu — chênh 4 đến 4,5 triệu/lượng, bước ra khỏi tiệm đã âm 3%! Rất dễ lỗ kép nếu lướt sóng ngắn hạn.
