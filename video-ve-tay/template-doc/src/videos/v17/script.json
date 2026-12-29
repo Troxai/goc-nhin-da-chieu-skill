@@ -1,0 +1,34 @@
+{
+  "so": 17,
+  "slug": "4-chot-chan-mua-vang-2027",
+  "nhom": "VÀNG",
+  "tieu_de": "Sập hơn 60 triệu/lượng mà Phố Wall vẫn hô 5.000 đô: 4 chốt chặn mua vàng 2027!",
+  "nguon": "CafeF (29/12/2026), Báo Dân trí (27 & 29/12/2026), Thanh Niên (28/12/2026), VnEconomy (27/12/2026), Báo Chính phủ (NĐ 232/2025 & NĐ 340/2025, 01/07/2026), WGC",
+  "bia": ["SẬP *60 TRIỆU*", "ĐỪNG VỘI GOM!", "*4 CHỐT* 2027"],
+  "chuong": {
+    "A": { "nhan": "CHECKLIST · VÀNG 2027", "tua": "MẤT *>60TR* · VẪN HÔ *5.000$*?" },
+    "B": { "nhan": "GIẰNG CO THẾ GIỚI", "tua": "NHTW *700T* VS FED *4–4,25%*" },
+    "C": { "nhan": "CHỐT 1 & 2 · GIÁ THẬT", "tua": "CHÊNH *21,2TR* · BIÊN *4–4,5TR*" },
+    "D": { "nhan": "CHỐT 3 & 4 · KỶ LUẬT", "tua": "ĐỢI *FED* · CHIA *3 NHỊP*" },
+    "E": { "nhan": "MẶT KHÁC · TẠI VN", "tua": "PHẠT *20TR* & BẪY *XẾP HÀNG*" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "QUA *4 CHỐT* MỚI RA TIỆM" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "THEO DÕI ĐỂ *XEM THÊM*" },
+  "sentences": [
+    { "id": "s01", "canh": "A", "text": "Đầu năm đu đỉnh vàng 191,3 triệu, hôm nay bán ra mất đứt hơn 60 triệu/lượng — vậy mà Phố Wall vẫn hô 5.000 đô năm 2027!" },
+    { "id": "s02", "canh": "A", "text": "Cầm thưởng Tết định bắt đáy vàng 134,4 triệu? Khoan đã, đi qua đúng 4 chốt này trước khi móc ví!" },
+    { "id": "s03", "canh": "B", "text": "Thế giới sáng 29/12 rớt về quanh 3.590 đô, mất hơn 30% từ đỉnh tháng 1." },
+    { "id": "s04", "canh": "B", "text": "Một bên đỡ giá: NHTW dự báo gom vượt 700 tấn năm 2027, nên nhiều ông lớn Phố Wall vẫn đặt cửa 5.000 đô." },
+    { "id": "s05", "canh": "B", "text": "Một bên đè xuống: Fed giữ lãi 4–4,25% và 85% cửa tăng tiếp tháng 1, nên phe thận trọng chỉ dự 4.000 đô!" },
+    { "id": "s06", "canh": "C", "text": "Chốt 1: soi chênh lệch nội ngoại. SJC bán 134,4 triệu, đắt hơn thế giới quy đổi 113,2 triệu tới 21,2 triệu — mua là cõng sẵn rủi ro!" },
+    { "id": "s07", "canh": "C", "text": "Chốt 2: canh biên độ mua bán. Mua vào chỉ 130,4 triệu, chênh 4–4,5 triệu — bước ra khỏi tiệm đã âm ngay 3%!" },
+    { "id": "s08", "canh": "C", "text": "Vì vậy lướt sóng vàng vật chất cực dễ lỗ kép: giá đứng yên vẫn bay tiền chênh, còn hẹp chênh nội ngoại là đau ví." },
+    { "id": "s09", "canh": "D", "text": "Chốt 3: đợi công tắc lãi suất Mỹ. Chừng nào Fed còn căng nửa đầu 2027, vàng vẫn dễ giật mạnh trước khi bật thật." },
+    { "id": "s10", "canh": "D", "text": "Chốt 4: chia 3 nhịp gom tiền nhàn rỗi. Đừng dồn sạch quỹ dự phòng, cũng tuyệt đối đừng vay tiền để bắt đáy!" },
+    { "id": "s11", "canh": "D", "text": "Ở thị trường này, ít ai thua vì kiên nhẫn chờ đúng nhịp, đa số chỉ thua vì vội xuống tiền một cục." },
+    { "id": "s12", "canh": "E", "text": "Mặt khác, tại Việt Nam có 2 bẫy mất tiền oan: mua bán từ 20 triệu/ngày bằng tiền mặt, hoặc tiệm không phép, đều có thể bị phạt tới 20 triệu!" },
+    { "id": "s13", "canh": "E", "text": "Chưa kể thuế 0,1% tuy chưa thu nhưng đã siết chuyển khoản toàn bộ; ham xếp hàng dịp Vía Thần Tài dễ lặp lại cú đu đỉnh tháng 1!" },
+    { "id": "s14", "canh": "F", "text": "Vàng không sợ đắt, chỉ sợ mua sai chốt và sai nhịp. Lưu ngay 4 chốt chặn này trước khi cầm thưởng Tết ra tiệm nhé!" },
+    { "id": "s15", "canh": "F", "text": "Và bấm theo dõi Góc nhìn đa chiều để đón các phân tích dòng tiền mới nhất." }
+  ]
+}
