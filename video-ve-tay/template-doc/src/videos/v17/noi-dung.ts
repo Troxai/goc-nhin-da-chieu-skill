@@ -117,26 +117,26 @@ const draw: BoardSpec['draw'] = {
   },
   C: (A: Art, cue: Cue) => {
     cue('s06');
-    point(A, 1, T.c1, 0, -326, 'navy');
-    panel(A, -385, -252, 770, 198, '#FFFFFF', NAVY, 22);
-    const wBar = hBar(A, -355, -222, 340, 44, lin('#6EE7B7', '#059669', 0));
-    sayC(A, T.c2, 205, -189, GREEN);
-    const sBar = hBar(A, -355, -158, 410, 44, lin('#EF5350', '#B71C1C', 0));
-    sayC(A, T.c3, 215, -125, RED);
+    point(A, 1, T.c1, 0, -330, 'navy');
+    panel(A, -385, -258, 770, 214, '#FFFFFF', NAVY, 22);
+    const wBar = hBar(A, -355, -228, 340, 44, lin('#6EE7B7', '#059669', 0));
+    sayC(A, T.c2, 205, -195, GREEN);
+    const sBar = hBar(A, -355, -166, 410, 44, lin('#EF5350', '#B71C1C', 0));
+    sayC(A, T.c3, 215, -133, RED);
     float(wBar, 2, 96);
     pulse(sBar, boxOf(sBar).c, 84, 0.03, 0, 14);
-    const diff = pill(A, 0, -82, 560, 46, '#FEE2E2', T.c4, RED, RED);
+    const diff = pill(A, 0, -84, 560, 48, '#FEE2E2', T.c4, RED, RED);
     shake(diff, boxOf(diff).c, 2, 72, 12);
     cue('s07');
-    point(A, 2, T.c5, 0, 36, 'red');
-    panel(A, -385, 108, 770, 140, '#FEF3C7', '#D97706', 22);
-    sayC(A, T.c6, 0, 162, NAVY);
-    sayC(A, T.c7, 0, 218, RED);
+    point(A, 2, T.c5, 0, 40, 'red');
+    panel(A, -385, 112, 770, 138, '#FEF3C7', '#D97706', 22);
+    sayC(A, T.c6, 0, 166, NAVY);
+    sayC(A, T.c7, 0, 222, RED);
     cue('s08');
-    panel(A, -385, 272, 770, 110, '#FEE2E2', RED, 22);
-    calculator(A, -350, 280, 66, 94);
-    sayC(A, T.c8, 42, 314, RED);
-    sayC(A, T.c9, 42, 360, NAVY);
+    panel(A, -385, 272, 770, 114, '#FEE2E2', RED, 22);
+    calculator(A, -350, 282, 66, 94);
+    sayC(A, T.c8, 42, 316, RED);
+    sayC(A, T.c9, 42, 358, NAVY);
   },
   D: (A: Art, cue: Cue) => {
     cue('s09');
@@ -172,24 +172,24 @@ const draw: BoardSpec['draw'] = {
     underline(A, -T.e1.width / 2, T.e1.width / 2, -298, RED, 6);
     A.badge(-332, -214, 34, GT.d1);
     sayC(A, T.e2, 42, -198, RED);
-    panel(A, -385, -148, 770, 188, '#FEE2E2', RED, 22);
-    const w = warnSign(A, -268, -54, 0.5);
+    panel(A, -385, -152, 770, 198, '#FEE2E2', RED, 22);
+    const w = warnSign(A, -268, -53, 0.5);
     shake(w, boxOf(w).c, 3, 66, 12);
-    sayC(A, T.e3, 82, -96, NAVY);
+    sayC(A, T.e3, 82, -104, NAVY);
     const fine = A.grab(() => {
-      sayC(A, T.e4, 82, -34, RED);
-      underline(A, 82 - T.e4.width / 2, 82 + T.e4.width / 2, -18, RED, 5);
+      sayC(A, T.e4, 82, -40, RED);
+      underline(A, 82 - T.e4.width / 2, 82 + T.e4.width / 2, -22, RED, 5);
     });
     pulse(fine, boxOf(fine).c, 82, 0.045, 0, 14);
-    sayC(A, T.e5, 82, 16, NAVY);
+    sayC(A, T.e5, 82, 18, NAVY);
     cue('s13');
-    A.badge(-332, 92, 34, GT.d2);
-    sayC(A, T.e6, 36, 108, RED);
-    panel(A, -385, 160, 770, 212, '#FEF3C7', '#D97706', 22);
-    const lk = padlock(A, -268, 266, 0.44);
+    A.badge(-332, 100, 34, GT.d2);
+    sayC(A, T.e6, 36, 116, RED);
+    panel(A, -385, 166, 770, 212, '#FEF3C7', '#D97706', 22);
+    const lk = padlock(A, -268, 272, 0.44);
     shake(lk, boxOf(lk).c, 2.8, 70, 12);
-    sayC(A, T.e7, 80, 216, NAVY);
-    sayC(A, T.e8, 80, 276, RED);
+    sayC(A, T.e7, 80, 218, NAVY);
+    sayC(A, T.e8, 80, 278, RED);
     sayC(A, T.e9, 80, 336, NAVY);
   },
   F: (A: Art, cue: Cue) => ctaCell(A, cue, 's14', 's15'),
