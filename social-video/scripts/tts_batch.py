@@ -33,14 +33,33 @@ class EdgeTTS:
     def infer(self, text, voice, style):
         return text
     def save(self, text, p):
+        import time
         mp3 = p + '.mp3'
-        subprocess.run([sys.executable, '-m', 'edge_tts', '--voice', EDGE_VOICE, '--text', text, '--write-media', mp3], check=True)
-        to_pcm_wav(mp3, p)
+        rate = os.environ.get('EDGE_RATE', '+18%')
+        for attempt in range(6):
+            try:
+                if os.path.exists(mp3):
+                    os.remove(mp3)
+                subprocess.run([sys.executable, '-m', 'edge_tts', '--voice', EDGE_VOICE, f'--rate={rate}', '--text', text, '--write-media', mp3], check=True)
+                if os.path.exists(mp3) and os.path.getsize(mp3) > 1000:
+                    to_pcm_wav(mp3, p)
+                    time.sleep(0.8)
+                    return
+                raise RuntimeError('edge-tts produced empty file')
+            except Exception as e:
+                print(f'[WARN] edge-tts attempt {attempt + 1} failed ({e})', file=sys.stderr)
+                if attempt == 5:
+                    raise
+                time.sleep(2 + attempt * 2)
 
 class VnttsAPI:
     def __init__(self):
         self.fallback = EdgeTTS()
+        self.down = False
     def infer(self, text, voice, style):
+        if self.down:
+            return ('fallback', text)
+        import time, urllib.error
         payload = json.dumps({
             'model': VNTTS_MODEL,
             'voice': voice,
@@ -56,7 +75,6 @@ class VnttsAPI:
                 'User-Agent': 'gndc-tts/1.0',
             },
         )
-        import time
         last_err = None
         for attempt in range(2):
             try:
@@ -65,6 +83,10 @@ class VnttsAPI:
             except Exception as e:
                 last_err = e
                 print(f'[WARN] VNTTS API attempt {attempt + 1} failed ({e})', file=sys.stderr)
+                if isinstance(e, urllib.error.HTTPError) and e.code in (502, 503, 530):
+                    if attempt == 1:
+                        print('[WARN] VNTTS origin appears down; switching remaining lines to edge-tts.', file=sys.stderr)
+                        self.down = True
                 if attempt == 0:
                     time.sleep(3)
         print(f'[WARN] VNTTS API failed ({last_err}), falling back to edge-tts...', file=sys.stderr)
