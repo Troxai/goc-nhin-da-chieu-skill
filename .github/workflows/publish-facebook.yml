@@ -17,6 +17,8 @@ on:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -38,4 +40,23 @@ jobs:
           POST_JSON: ${{ github.event.inputs.post_json }}
           SCHED_TS: ${{ github.event.inputs.scheduled_unix }}
         run: |
-          python3 social-video/scripts/publish_facebook.py "$VIDEO_PATH" "$POST_JSON" "$SCHED_TS"
+          set -o pipefail
+          OUT_DIR="$(dirname "$POST_JSON")"
+          mkdir -p "$OUT_DIR"
+          python3 social-video/scripts/publish_facebook.py "$VIDEO_PATH" "$POST_JSON" "$SCHED_TS" 2>&1 | tee "$OUT_DIR/publish_facebook.log"
+
+      - name: Commit Facebook publish result
+        if: always()
+        env:
+          POST_JSON: ${{ github.event.inputs.post_json }}
+        run: |
+          OUT_DIR="$(dirname "$POST_JSON")"
+          [ -f "$OUT_DIR/publish_facebook.log" ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "$OUT_DIR/publish_facebook.log"
+          git diff --cached --quiet && exit 0
+          git commit -m "chore(publish): record Facebook publish result"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash && git push && break || sleep 3
+          done
