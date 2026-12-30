@@ -1,20 +1,16 @@
-[WARN] VNTTS API attempt 1 failed (HTTP Error 530: <none>)
-[WARN] VNTTS API attempt 2 failed (HTTP Error 530: <none>)
-[WARN] VNTTS origin appears down; switching remaining lines to edge-tts.
-[WARN] VNTTS API failed (HTTP Error 530: <none>), falling back to edge-tts...
-s01 7.32
-s02 6.77
-s03 7.73
-s04 6.89
-s05 6.46
-s06 6.05
-s07 7.03
-s08 7.32
-s09 5.78
-s10 8.33
-s11 5.69
-s12 7.54
-s13 7.42
-s14 7.73
-s15 4.7
-TOTAL 102.7
+s01 7.28
+s02 5.92
+s03 7.36
+s04 5.52
+s05 6.08
+s06 5.76
+s07 7.12
+s08 6.96
+s09 5.2
+s10 8.8
+s11 5.2
+s12 7.84
+s13 7.76
+s14 6.64
+s15 4.16
+TOTAL 97.6
