@@ -91,8 +91,8 @@ const draw: BoardSpec['draw'] = {
     const cpiBar = hBar(A, -350, 42, 296, 32, lin('#EF5350', '#B71C1C', 0));
     sayC(A, T.b7, 188, 68, RED);
     const realTxt = A.grab(() => {
-      sayC(A, T.b8, 0, 118, RED);
-      underline(A, -T.b8.width / 2, T.b8.width / 2, 126, RED, 4);
+      sayC(A, T.b8, 0, 112, RED);
+      underline(A, -T.b8.width / 2, T.b8.width / 2, 120, RED, 4);
     });
     pulse(realTxt, boxOf(realTxt).c, 82, 0.04, 0, 14);
     void nomBar;
@@ -158,7 +158,7 @@ const draw: BoardSpec['draw'] = {
     A.badge(-332, -184, 32, GT.n1);
     sayC(A, T.d3, 30, -170, RED);
     panel(A, -385, -134, 770, 212, '#FEE2E2', RED, 22);
-    const w = A.grab(() => warnSign(A, -288, -28, 0.68));
+    const w = A.grab(() => warnSign(A, -276, -24, 0.56));
     shake(w, boxOf(w).c, 2.8, 66, 12);
     sayC(A, T.d4, 78, -80, RED);
     sayC(A, T.d5, 78, -32, RED);

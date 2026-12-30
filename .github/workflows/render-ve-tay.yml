@@ -175,7 +175,7 @@ jobs:
           fps = v.get("fps", 30)
           for sc in v.get("scenes", []):
               c = sc["canh"]
-              t = max(0.0, sc["end"] / fps - 0.15)
+              t = max(sc["start"] / fps + 0.5, sc["end"] / fps - 1.8)
               out_jpg = os.path.join(d, f"qc_{c}.jpg")
               subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", mp4, "-frames:v", "1", "-q:v", "3", out_jpg], check=True)
               print("Extracted", out_jpg, "at", round(t, 2), "s")
