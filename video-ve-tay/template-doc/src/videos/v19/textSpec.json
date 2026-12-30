@@ -1,0 +1,58 @@
+{
+  "fonts": {
+    "title": "fonts/Oswald-Bold.ttf",
+    "hand": "fonts/Caveat-Bold.ttf"
+  },
+  "items": [
+    { "id": "a1", "text": "NHÀ 0 ĐỒNG = TẶNG KHÔNG?", "font": "title", "size": 54 },
+    { "id": "a2", "text": "TẶNG 4,1 TỶ + 500TR", "font": "title", "size": 31 },
+    { "id": "a3", "text": "tiền mặt rao cuối 2026!", "font": "hand", "size": 34 },
+    { "id": "a4", "text": "GÁNH NỢ 9,5 TỶ", "font": "title", "size": 34 },
+    { "id": "a5", "text": "70% giá trị căn nhà!", "font": "hand", "size": 34 },
+    { "id": "a6", "text": "?", "font": "title", "size": 74 },
+    { "id": "a7", "text": "CHUNG CƯ - SHOPHOUSE - LIỀN KỀ", "font": "title", "size": 38 },
+    { "id": "a8", "text": "Đằng sau chữ miễn phí là cái bẫy gì?", "font": "hand", "size": 42 },
+    { "id": "a9", "text": "CẢNH BÁO BẪY BĐS 2026", "font": "title", "size": 34 },
+
+    { "id": "b1", "text": "GIẢI PHẪU GIAO DỊCH THẬT", "font": "title", "size": 54 },
+    { "id": "b2", "text": "LIỀN KỀ ĐAN PHƯỢNG: 13,6 TỶ", "font": "title", "size": 36 },
+    { "id": "b3", "text": "vốn tự có 4,1 tỷ (30%)", "font": "hand", "size": 34 },
+    { "id": "b4", "text": "NỢ NGÂN HÀNG 9,5 TỶ (70%)", "font": "title", "size": 31 },
+    { "id": "b5", "text": "CHỦ CŨ: MẤT TRẮNG", "font": "title", "size": 30 },
+    { "id": "b6", "text": "biếu thêm 500tr", "font": "hand", "size": 34 },
+    { "id": "b7", "text": "BẠN: GÁNH HỘ", "font": "title", "size": 30 },
+    { "id": "b8", "text": "cục nợ 9,5 tỷ!", "font": "hand", "size": 34 },
+    { "id": "b9", "text": "GIA LÂM: CĂN HỘ 4,2 TỶ", "font": "title", "size": 36 },
+    { "id": "b10", "text": "bỏ >600tr vốn đã đóng", "font": "hand", "size": 36 },
+    { "id": "b11", "text": "thoát nợ ~3 tỷ sắp hết ân hạn!", "font": "hand", "size": 35 },
+
+    { "id": "c1", "text": "CÚ ĐẤM LÃI THẢ NỔI", "font": "title", "size": 58 },
+    { "id": "c2", "text": "NỢ 9,5 TỶ · LÃI 12 - 15%/NĂM", "font": "title", "size": 36 },
+    { "id": "c3", "text": "sau khi hết kỳ ưu đãi", "font": "hand", "size": 38 },
+    { "id": "c4", "text": "95 - 119 TRIỆU / THÁNG", "font": "title", "size": 42 },
+    { "id": "c5", "text": "riêng tiền lãi, chưa tính gốc!", "font": "hand", "size": 36 },
+    { "id": "c6", "text": "cho thuê nhà phố chỉ 2 - 3%/năm", "font": "hand", "size": 35 },
+    { "id": "c7", "text": "VÍ DỤ VAY 2 TỶ (VNEXPRESS)", "font": "title", "size": 31 },
+    { "id": "c8", "text": "ƯU ĐÃI 7,5%: 21TR/THÁNG", "font": "title", "size": 28 },
+    { "id": "c9", "text": "THẢ NỔI 15%: ~31TR/THÁNG (+44%)", "font": "title", "size": 27 },
+
+    { "id": "d1", "text": "VÌ SAO CHỦ CŨ THÁO CHẠY?", "font": "title", "size": 54 },
+    { "id": "d2", "text": "5,21 TRIỆU TỶ DƯ NỢ BĐS", "font": "title", "size": 40 },
+    { "id": "d3", "text": "chiếm 25,39% tổng tín dụng", "font": "hand", "size": 38 },
+    { "id": "d4", "text": "KD BĐS: +19,59%", "font": "title", "size": 30 },
+    { "id": "d5", "text": "MUA Ở THỰC: +1%", "font": "title", "size": 30 },
+    { "id": "d6", "text": "TIỀN ĐỔ CĐT, KHÔNG VÀO SỨC MUA!", "font": "title", "size": 32 },
+    { "id": "d7", "text": "TỒN CHUNG CƯ: >70.600 CĂN", "font": "title", "size": 38 },
+    { "id": "d8", "text": "tăng vọt hơn 300% cuối T11/2026!", "font": "hand", "size": 37 },
+
+    { "id": "e1", "text": "MẶT KHÁC: 2 BẪY NHỎ LẺ", "font": "title", "size": 56 },
+    { "id": "e2", "text": "HAM 'TẶNG 30%', QUÊN GIÁ THẬT", "font": "title", "size": 35 },
+    { "id": "e3", "text": "giá rơi 25 - 30% từ đỉnh:", "font": "hand", "size": 36 },
+    { "id": "e4", "text": "NỢ 70% VẪN MUA ĐẮT!", "font": "title", "size": 36 },
+    { "id": "e5", "text": "+ VAT, 2% bảo trì, rủi ro kẹt sổ!", "font": "hand", "size": 34 },
+    { "id": "e6", "text": "BẪY '0 ĐỒNG' TỪ CHỦ ĐẦU TƯ", "font": "title", "size": 36 },
+    { "id": "e7", "text": "ân hạn 2 - 3 năm đầu êm ru", "font": "hand", "size": 36 },
+    { "id": "e8", "text": "LÃI 15 - 18% SIẾT CỔ!", "font": "title", "size": 38 },
+    { "id": "e9", "text": "gốc + lãi ập tới lúc khó bán", "font": "hand", "size": 35 }
+  ]
+}
