@@ -1,0 +1,34 @@
+{
+  "so": 20,
+  "slug": "500-trieu-big4-5-4-vs-tu-nhan-9-1-2026",
+  "nhom": "SO SÁNH",
+  "tieu_de": "Cầm 500 triệu thưởng Tết cuối 2026: Gửi Big4 5,4% hay tư nhân 9,1%?",
+  "nguon": "VietNamNet & Lao Động (30/12/2026), Tuổi Trẻ (24/12), Cục Thống kê, Thông tư 05/2026/TT-NHNN",
+  "bia": ["500TR THƯỞNG *TẾT*", "BIG4 *5,4%* VS", "TƯ NHÂN *9,1%*?"],
+  "chuong": {
+    "A": { "nhan": "SO SÁNH · 500TR", "tua": "BIG4 *5,4%* VS TƯ NHÂN *9,1%*" },
+    "B": { "nhan": "BIỂU LÃI 30/12", "tua": "QUẦY *5,4%* · ƯU ĐÃI *9,1-10%*" },
+    "C": { "nhan": "BẤM MÁY TIỀN THẬT", "tua": "LỆCH *18,5TR* · ONLINE *+7TR*" },
+    "D": { "nhan": "MẶT KHÁC · CHỮ NHỎ", "tua": "BẪY *2.000 TỶ* & RÚT SỚM" },
+    "E": { "nhan": "BẢO HIỂM 2026", "tua": "TRẦN *350TR* · TÁCH *2 SỔ*" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "ĐỌC KỸ *CHỮ NHỎ*" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "THEO DÕI ĐỂ *XEM THÊM*" },
+  "sentences": [
+    { "id": "s01", "canh": "A", "text": "Cầm 500 triệu thưởng Tết ra quầy gửi ngân hàng lớn, tưởng an toàn nhất — nhưng cả năm bạn lại tự tay đánh rơi tới 18,5 triệu tiền lãi!" },
+    { "id": "s02", "canh": "A", "text": "Cuối năm 2026, lãi gửi giữa nhóm Big4 và ngân hàng tư nhân đang vênh nhau tới 4 đến 5%/năm. Chọn bên nào mới không mất tiền oan?" },
+    { "id": "s03", "canh": "B", "text": "Nhìn thẳng biểu lãi ngày 30/12 nhé: tại quầy cả 4 ông lớn Agribank, Vietcombank, BIDV, VietinBank cùng chốt 5,4%/năm kỳ hạn 12 tháng." },
+    { "id": "s04", "canh": "B", "text": "Với 500 triệu, cả năm nhận đúng 27 triệu — nhưng trừ lạm phát 11 tháng đã là 4,44%, lãi thực còn chưa tới 1%/năm!" },
+    { "id": "s05", "canh": "B", "text": "Trái ngược hoàn toàn, nhiều ngân hàng tư nhân và ngân hàng số tung ưu đãi 8,98% đến 9,1%, thậm chí có biển quảng cáo tới 10%/năm!" },
+    { "id": "s06", "canh": "C", "text": "Thử bấm máy tính xem lệch cỡ nào: gửi 500 triệu ở mức 9,1%, một năm cầm về 45,5 triệu — hơn tại quầy Big4 tới 18,5 triệu đồng!" },
+    { "id": "s07", "canh": "C", "text": "Nhưng bất ngờ hơn nữa: ngay ở Vietcombank, BIDV và VietinBank, chỉ cần gửi online thay vì ra quầy là lãi 12 tháng vọt từ 5,4% lên 6,8%!" },
+    { "id": "s08", "canh": "C", "text": "Đổi thao tác mất 2 phút trên app, bạn đút túi 34 triệu — tự nhiên lời thêm 7 triệu mỗi năm mà chẳng cần đổi ngân hàng!" },
+    { "id": "s09", "canh": "D", "text": "Mặt khác, đừng thấy con số 9 đến 10% là lao vào ngay — đọc kỹ phần chữ nhỏ ở Việt Nam mới thấy 3 cái bẫy rất đau ví!" },
+    { "id": "s10", "canh": "D", "text": "Bẫy đầu tiên: lãi 10% đòi gửi tối thiểu 2.000 tỷ, nơi niêm yết 9% cũng đòi 500 tỷ; còn gói 9,1% chỉ cho khách mới hoặc vài ngày cuối năm, tái tục xong rơi về quanh 6%!" },
+    { "id": "s11", "canh": "D", "text": "Chưa hết, đang hưởng ưu đãi mà kẹt tiền rút sớm là bay sạch phần thưởng; còn chứng chỉ tiền gửi khó rút ngang, dễ bị mời đổi sang sản phẩm khác." },
+    { "id": "s12", "canh": "E", "text": "Đau nhất là cái trần ít ai nhớ: từ tháng 7/2026, bảo hiểm tiền gửi tuy nâng gần gấp ba lên 350 triệu đồng, nhưng tính cả gốc lẫn lãi tại một ngân hàng!" },
+    { "id": "s13", "canh": "E", "text": "Nên khôn nhất với 500 triệu là tách đôi: chia dưới 300 triệu mỗi nơi, gửi online 6 đến 12 tháng — cả gốc lẫn lãi nằm gọn dưới ô bảo hiểm!" },
+    { "id": "s14", "canh": "F", "text": "Gửi tiết kiệm thời này, thắng thua không nằm ở tờ biển lãi suất — mà ở 2 phút đọc kỹ chữ nhỏ trước khi bấm gửi!" },
+    { "id": "s15", "canh": "F", "text": "Lưu ngay bảng so sánh này cho mùa thưởng Tết, và theo dõi Góc nhìn đa chiều để đón các phân tích dòng tiền mới nhất." }
+  ]
+}
