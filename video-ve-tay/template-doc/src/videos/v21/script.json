@@ -1,0 +1,33 @@
+{
+  "so": 21,
+  "slug": "fed-tang-lai-2027-4-chot-chan-giu-tien",
+  "nhom": "VĨ MÔ",
+  "tieu_de": "Fed vừa báo tăng lãi 2027: 4 chốt chặn giữ tiền cho năm mới!",
+  "nguon": "Biên bản họp FOMC (31/12/2026), Dân trí & Người Quan Sát (30-31/12/2026), VOV (31/12), Báo Lâm Đồng (31/12), NHNN, CBRE VN",
+  "bia": ["FED *TĂNG LÃI* 2027", "*4 CHỐT CHẶN*", "GIỮ TIỀN!"],
+  "chuong": {
+    "A": { "nhan": "VĨ MÔ · 31/12/2026", "tua": "FED *QUAY XE* TĂNG LÃI" },
+    "B": { "nhan": "CÁI GIÁ ĐÃ HIỆN", "tua": "VÀNG *-62TR* · BTC *-44%*" },
+    "C": { "nhan": "MẶT KHÁC · BẪY", "tua": "ĐỪNG *BẮT ĐÁY* SỚM" },
+    "D": { "nhan": "CHỐT CHẶN 1 & 2", "tua": "3 NGÀY LỬA & *TỶ GIÁ*" },
+    "E": { "nhan": "CHỐT CHẶN 3 & 4", "tua": "DẸP *NỢ* & CHIA *3 RỔ*" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "KHÓA CHẶT *RỦI RO*" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "THEO DÕI ĐỂ *XEM THÊM*" },
+  "sentences": [
+    { "id": "s01", "canh": "A", "text": "Đầu năm 2026, cả Phố Wall tưởng Fed sẽ giảm lãi — ai ngờ Fed quay xe tăng 2 lần lên 4% đến 4,25%!" },
+    { "id": "s02", "canh": "A", "text": "Rạng sáng 31/12, biên bản họp còn hé lộ ý định tăng mạnh 0,5% — sang 2027, dân mình giữ tiền kiểu gì?" },
+    { "id": "s03", "canh": "B", "text": "Cái giá đã hiện ngay sáng nay: ai đu đỉnh vàng miếng hồi tháng 1 giờ đang lỗ tới 62 triệu một lượng!" },
+    { "id": "s04", "canh": "B", "text": "Bitcoin từ đỉnh trên 126.000 đô bốc hơi hơn 44%, thủng luôn mốc 49.000 đô la!" },
+    { "id": "s05", "canh": "B", "text": "Dòng tiền sợ hãi chạy vào trú ẩn: lợi suất Mỹ 10 năm vượt 5%, còn tiền gửi dân cư Việt Nam lập đỉnh 10,2 triệu tỷ!" },
+    { "id": "s06", "canh": "C", "text": "Mặt khác, bẫy lớn nhất của nhỏ lẻ Việt Nam là thấy giá đỏ liền vội bắt đáy vì nghe tin sắp hạ lãi!" },
+    { "id": "s07", "canh": "C", "text": "Thực tế, thị trường cược 85% Fed tăng tiếp ngày 27/1, dù Goldman Sachs cược ngược cuối năm sau mới hạ!" },
+    { "id": "s08", "canh": "C", "text": "Lạm phát còn dai dẳng mà vay lãi thả nổi 13% đến 15% để gồng lỗ vàng hay đất là tự bóp nghẹt ví mình!" },
+    { "id": "s09", "canh": "D", "text": "Nên giữ chặt 4 chốt chặn này! Một: canh 3 ngày thử lửa đầu năm — việc làm 8/1, lạm phát 13/1, họp Fed 27/1!" },
+    { "id": "s10", "canh": "D", "text": "Hai: soi tỷ giá và lợi suất Mỹ — tỷ giá trung tâm còn trên 25.700 đồng, lợi suất trên 5% thì khoan tất tay!" },
+    { "id": "s11", "canh": "E", "text": "Ba: dẹp đòn bẩy trước khi hết ưu đãi, ưu tiên trả nợ lãi cao và giữ đệm tiền mặt 6 tháng chi tiêu!" },
+    { "id": "s12", "canh": "E", "text": "Bốn: chia tiền ba rổ rõ ràng, vì Chủ tịch Fed đã nói thẳng: ông ưu tiên giữ giá đồng tiền hơn cứu chứng khoán!" },
+    { "id": "s13", "canh": "F", "text": "Năm 2027, người thắng không phải kẻ đoán đỉnh đáy — mà là người khóa chặt rủi ro trước bão lãi suất!" },
+    { "id": "s14", "canh": "F", "text": "Lưu ngay 4 chốt chặn này cho năm mới, và theo dõi Góc nhìn đa chiều nhé." }
+  ]
+}
