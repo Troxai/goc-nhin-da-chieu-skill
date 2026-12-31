@@ -157,8 +157,8 @@ const draw: BoardSpec['draw'] = {
     });
     pulse(debt, boxOf(debt).c, 82, 0.04, 0, 14);
     sayC(A, T.c4, 92, -96, NAVY);
-    pill(A, 92, -28, 456, 56, '#FFFFFF', T.c5, RED, RED);
-    sayC(A, T.c6, 92, 26, NAVY);
+    pill(A, 92, -34, 456, 56, '#FFFFFF', T.c5, RED, RED);
+    sayC(A, T.c6, 92, 18, NAVY);
     // Bottom panel: Coupon ~11% — refinancing risk
     cue('s08');
     panel(A, -385, 72, 770, 288, '#FEF3C7', '#D97706', 22);
