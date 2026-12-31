@@ -1,7 +1,7 @@
 {
   "fonts": {
-    "title": { "file": "fonts/Oswald-Bold.ttf", "min": 18, "max": 120 },
-    "hand": { "file": "fonts/Caveat-Bold.ttf", "min": 22, "max": 80 }
+    "title": "fonts/Oswald-Bold.ttf",
+    "hand": "fonts/Caveat-Bold.ttf"
   },
   "items": [
     { "id": "a1", "text": "LÃI BĐS TĂNG 5 LẦN?!", "font": "title", "size": 50 },
@@ -18,14 +18,14 @@
 
     { "id": "b1", "text": "BÓC TÁCH DÒNG TIỀN 2026", "font": "title", "size": 48 },
     { "id": "b2", "text": "DÂN VAY MUA NHÀ", "font": "title", "size": 24 },
-    { "id": "b3", "text": "8 tháng 2026: +1%", "font": "title", "size": 27 },
-    { "id": "b4", "text": "Cả năm 2025: +27%", "font": "title", "size": 24 },
+    { "id": "b3", "text": "8 THÁNG 2026: +1%", "font": "title", "size": 27 },
+    { "id": "b4", "text": "CẢ NĂM 2025: +27%", "font": "title", "size": 24 },
     { "id": "b5", "text": "VAY CHỦ ĐẦU TƯ", "font": "title", "size": 24 },
-    { "id": "b6", "text": "8 tháng 2026: +20%", "font": "title", "size": 28 },
+    { "id": "b6", "text": "8 THÁNG 2026: +20%", "font": "title", "size": 27 },
     { "id": "b7", "text": "bỏ xa sức mua thật!", "font": "hand", "size": 29 },
     { "id": "b8", "text": "BÁN BUÔN DỰ ÁN", "font": "title", "size": 24 },
     { "id": "b9", "text": "VINHOMES: GẦN 5X", "font": "title", "size": 29 },
-    { "id": "b10", "text": "Biên gộp: 23% lên 60%", "font": "title", "size": 24 },
+    { "id": "b10", "text": "BIÊN GỘP: 23% LÊN 60%", "font": "title", "size": 23 },
     { "id": "b11", "text": "chuyển nhượng sỉ!", "font": "hand", "size": 29 },
     { "id": "b12", "text": "9 tháng đầu 2026", "font": "hand", "size": 26 },
     { "id": "b13", "text": "LOẠI TRỪ VINGROUP", "font": "title", "size": 23 },
@@ -40,7 +40,7 @@
     { "id": "c4", "text": "trái phiếu BĐS sắp đáo hạn", "font": "hand", "size": 31 },
     { "id": "c5", "text": "CHIẾM 57% TOÀN THỊ TRƯỜNG", "font": "title", "size": 25 },
     { "id": "c6", "text": "tổng toàn thị trường: 276.000 tỷ", "font": "hand", "size": 25 },
-    { "id": "c7", "text": "LÃI TRÁI PHIẾU MỚI: ~11%", "font": "title", "size": 29 },
+    { "id": "c7", "text": "LÃI TRÁI PHIẾU MỚI: 11%/NĂM", "font": "title", "size": 27 },
     { "id": "c8", "text": "bài toán sống còn 2027:", "font": "hand", "size": 32 },
     { "id": "c9", "text": "AI CÒN ĐƯỢC ĐẢO NỢ?", "font": "title", "size": 34 },
     { "id": "c10", "text": "không chỉ là câu chuyện giá bán!", "font": "hand", "size": 27 },
