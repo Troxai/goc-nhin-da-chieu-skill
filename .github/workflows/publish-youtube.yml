@@ -26,6 +26,9 @@ on:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -56,4 +59,35 @@ jobs:
           PRIVACY: ${{ github.event.inputs.privacy }}
           PUBLISH_AT: ${{ github.event.inputs.publish_at }}
         run: |
-          python3 social-video/scripts/publish_youtube.py "$VIDEO_PATH" "$POST_JSON" "$PRIVACY" "$PUBLISH_AT"
+          set -o pipefail
+          OUT_DIR="$(dirname "$POST_JSON")"
+          mkdir -p "$OUT_DIR"
+          python3 social-video/scripts/publish_youtube.py "$VIDEO_PATH" "$POST_JSON" "$PRIVACY" "$PUBLISH_AT" 2>&1 | tee "$OUT_DIR/publish_youtube.log"
+
+      - name: Save Facebook Reel result from previous run (if missing)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          POST_JSON: ${{ github.event.inputs.post_json }}
+        run: |
+          OUT_DIR="$(dirname "$POST_JSON")"
+          if [ ! -f "$OUT_DIR/publish_facebook.log" ]; then
+            gh api "repos/${{ github.repository }}/actions/jobs/164304678230/logs" 2>/dev/null | grep -o '{"platform": "facebook".*}' | tail -1 > "$OUT_DIR/publish_facebook.log" || true
+            [ -s "$OUT_DIR/publish_facebook.log" ] || rm -f "$OUT_DIR/publish_facebook.log"
+          fi
+
+      - name: Commit publish logs back to branch
+        if: always()
+        env:
+          POST_JSON: ${{ github.event.inputs.post_json }}
+        run: |
+          OUT_DIR="$(dirname "$POST_JSON")"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          [ -f "$OUT_DIR/publish_youtube.log" ] && git add "$OUT_DIR/publish_youtube.log"
+          [ -f "$OUT_DIR/publish_facebook.log" ] && git add "$OUT_DIR/publish_facebook.log"
+          git diff --cached --quiet && exit 0
+          git commit -m "chore(publish): record YouTube & Facebook publish results"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash && git push && break || sleep 3
+          done

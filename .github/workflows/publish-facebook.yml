@@ -17,6 +17,8 @@ on:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -29,7 +31,44 @@ jobs:
       - name: Install requests
         run: pip install -q requests
 
+      - name: Lookup existing Reel permalink (no re-upload)
+        if: ${{ startsWith(github.event.inputs.scheduled_unix, 'lookup:') }}
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_API: "v21.0"
+          POST_JSON: ${{ github.event.inputs.post_json }}
+        run: |
+          OUT_DIR="$(dirname "$POST_JSON")"
+          mkdir -p "$OUT_DIR"
+          python3 - <<'PY' | tee "$OUT_DIR/publish_facebook.log"
+          import json, os, requests
+          v = os.environ.get("FB_API", "v21.0")
+          page = os.environ["FB_PAGE_ID"]
+          tok = os.environ["FB_PAGE_TOKEN"]
+          post = json.load(open(os.environ["POST_JSON"], encoding="utf-8"))
+          want = post.get("facebook", {}).get("title", "")[:25]
+          r = requests.get(
+              f"https://graph.facebook.com/{v}/{page}/video_reels",
+              params={"fields": "id,permalink_url,title,description,created_time", "limit": 10, "access_token": tok},
+              timeout=30,
+          )
+          r.raise_for_status()
+          items = r.json().get("data", [])
+          picked = None
+          for it in items:
+              if want and want in (it.get("title", "") + " " + it.get("description", "")):
+                  picked = it
+                  break
+          if not picked and items:
+              picked = items[0]
+          p = picked.get("permalink_url", "") if picked else ""
+          url = ("https://facebook.com" + p) if p.startswith("/") else p
+          print(json.dumps({"platform": "facebook", "id": picked.get("id", "") if picked else "", "url": url, "created_time": picked.get("created_time", "") if picked else "", "matched_title": (picked.get("title", "") or "")[:60] if picked else ""}, ensure_ascii=False))
+          PY
+
       - name: Publish Reel to Facebook Page (Goc Nhin Da Chieu)
+        if: ${{ !startsWith(github.event.inputs.scheduled_unix, 'lookup:') }}
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
@@ -38,4 +77,23 @@ jobs:
           POST_JSON: ${{ github.event.inputs.post_json }}
           SCHED_TS: ${{ github.event.inputs.scheduled_unix }}
         run: |
-          python3 social-video/scripts/publish_facebook.py "$VIDEO_PATH" "$POST_JSON" "$SCHED_TS"
+          set -o pipefail
+          OUT_DIR="$(dirname "$POST_JSON")"
+          mkdir -p "$OUT_DIR"
+          python3 social-video/scripts/publish_facebook.py "$VIDEO_PATH" "$POST_JSON" "$SCHED_TS" 2>&1 | tee "$OUT_DIR/publish_facebook.log"
+
+      - name: Commit Facebook publish result
+        if: always()
+        env:
+          POST_JSON: ${{ github.event.inputs.post_json }}
+        run: |
+          OUT_DIR="$(dirname "$POST_JSON")"
+          [ -f "$OUT_DIR/publish_facebook.log" ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "$OUT_DIR/publish_facebook.log"
+          git diff --cached --quiet && exit 0
+          git commit -m "chore(publish): record Facebook publish result"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash && git push && break || sleep 3
+          done

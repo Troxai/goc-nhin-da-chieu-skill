@@ -35,11 +35,29 @@ on:
 jobs:
   render:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Reuse existing rendered artifact (if frames=reuse:<run_id>)
+        if: ${{ startsWith(github.event.inputs.frames, 'reuse:') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TEMPLATE: ${{ github.event.inputs.template }}
+          COMP_ID: ${{ github.event.inputs.composition }}
+          FRAMES_IN: ${{ github.event.inputs.frames }}
+        run: |
+          RUN_ID="${FRAMES_IN#reuse:}"
+          OUT_DIR="video-ve-tay/${TEMPLATE}/out"
+          mkdir -p "$OUT_DIR"
+          gh run download "$RUN_ID" -n "ve-tay-${COMP_ID}" -D "$OUT_DIR"
+          ls -lh "$OUT_DIR"
+
       - name: Setup Node.js
+        if: ${{ !startsWith(github.event.inputs.frames, 'reuse:') }}
         uses: actions/setup-node@v4
         with:
           node-version: "22"
@@ -52,9 +70,12 @@ jobs:
       - name: Install system deps (ffmpeg) and python imaging deps
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q fonttools opencv-contrib-python-headless pillow numpy
+          if [ "${{ startsWith(github.event.inputs.frames, 'reuse:') }}" != "true" ]; then
+            pip install -q fonttools opencv-contrib-python-headless pillow numpy
+          fi
 
       - name: Install Oswald-Bold and Caveat-Bold fonts for make_text.py
+        if: ${{ !startsWith(github.event.inputs.frames, 'reuse:') }}
         run: |
           mkdir -p video-ve-tay/template-doc/fonts
           python3 - <<'PY'
@@ -73,7 +94,7 @@ jobs:
           ls -lh video-ve-tay/template-doc/fonts/
 
       - name: Build handwritten text paths & mix.wav (template-doc)
-        if: ${{ github.event.inputs.template == 'template-doc' }}
+        if: ${{ github.event.inputs.template == 'template-doc' && !startsWith(github.event.inputs.frames, 'reuse:') }}
         env:
           COMP_ID: ${{ github.event.inputs.composition }}
           VOICE_DIR: ${{ github.event.inputs.voice_dir }}
@@ -110,10 +131,12 @@ jobs:
           fi
 
       - name: Install Remotion dependencies
+        if: ${{ !startsWith(github.event.inputs.frames, 'reuse:') }}
         working-directory: video-ve-tay/${{ github.event.inputs.template }}
         run: npm ci
 
       - name: Render video
+        if: ${{ !startsWith(github.event.inputs.frames, 'reuse:') }}
         working-directory: video-ve-tay/${{ github.event.inputs.template }}
         run: |
           mkdir -p out
@@ -127,7 +150,7 @@ jobs:
             $FRAMES_ARG
 
       - name: Render cover image (template-doc)
-        if: ${{ github.event.inputs.template == 'template-doc' && github.event.inputs.render_cover == 'true' }}
+        if: ${{ github.event.inputs.template == 'template-doc' && github.event.inputs.render_cover == 'true' && !startsWith(github.event.inputs.frames, 'reuse:') }}
         working-directory: video-ve-tay/template-doc
         run: |
           npx remotion still src/index.ts "BIA-${{ github.event.inputs.composition }}" "out/BIA-${{ github.event.inputs.composition }}.jpg" \
@@ -136,8 +159,45 @@ jobs:
             --gl=swangle
 
       - name: Upload rendered artifacts
+        if: ${{ !startsWith(github.event.inputs.frames, 'reuse:') }}
         uses: actions/upload-artifact@v4
         with:
           name: ve-tay-${{ github.event.inputs.composition }}
           path: video-ve-tay/${{ github.event.inputs.template }}/out/
           retention-days: 7
+
+      - name: Extract 6-cell QC frames and commit delivered outputs back to branch
+        if: ${{ success() && github.event.inputs.template == 'template-doc' && github.event.inputs.render_cover == 'true' }}
+        env:
+          TEMPLATE: ${{ github.event.inputs.template }}
+          COMP_ID: ${{ github.event.inputs.composition }}
+        run: |
+          VID_ID="$(echo "$COMP_ID" | tr '[:upper:]' '[:lower:]')"
+          DIR="video-ve-tay/${TEMPLATE}/delivered/${VID_ID}"
+          OUT_DIR="video-ve-tay/${TEMPLATE}/out"
+          mkdir -p "$DIR"
+          cp "$OUT_DIR/"* "$DIR/"
+          if [ -f "$DIR/BIA-${COMP_ID}.jpg" ]; then
+            cp "$DIR/BIA-${COMP_ID}.jpg" "$DIR/thumbnail.jpg"
+          fi
+          if [ -f "$OUT_DIR/${COMP_ID}.mp4" ] && [ -f "video-ve-tay/${TEMPLATE}/src/videos/${VID_ID}/voice.json" ]; then
+            python3 - "$OUT_DIR/${COMP_ID}.mp4" "video-ve-tay/${TEMPLATE}/src/videos/${VID_ID}/voice.json" "$DIR" <<'PY'
+          import json, os, subprocess, sys
+          mp4, vjson, d = sys.argv[1], sys.argv[2], sys.argv[3]
+          v = json.load(open(vjson, encoding="utf-8"))
+          fps = v.get("fps", 30)
+          for sc in v.get("scenes", []):
+              c = sc["canh"]
+              t = max(sc["start"] / fps + 0.5, sc["end"] / fps - 1.2)
+              out_jpg = os.path.join(d, f"qc_{c}.jpg")
+              subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", mp4, "-frames:v", "1", "-q:v", "3", out_jpg], check=True)
+              print("Extracted", out_jpg, "at", round(t, 2), "s")
+          PY
+          fi
+          if [ -f "video-ve-tay/${TEMPLATE}/src/videos/${VID_ID}/text.json" ]; then
+            git add "video-ve-tay/${TEMPLATE}/src/videos/${VID_ID}/text.json"
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "$DIR"
+          git diff --cached --quiet || (git commit -m "Auto render-ve-tay (${COMP_ID})" && git push)

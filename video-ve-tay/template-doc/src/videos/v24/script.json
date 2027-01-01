@@ -1,0 +1,34 @@
+{
+  "so": 24,
+  "slug": "vang-mieng-sjc-vs-vang-nhan-9999-2027",
+  "nhom": "SO SÁNH",
+  "tieu_de": "Vàng miếng SJC vs Vàng nhẫn 9999 (1/1/2027): Bỏ độc quyền rồi, sao nhẫn đắt hơn miếng 800.000 đ?",
+  "nguon": "Báo Nhân Dân, Lao Động, CafeF, Tuổi Trẻ (01/01/2027), Vietnam Business Insider (31/12/2026), NĐ 232/2025 & NĐ 390/2026",
+  "bia": ["*SJC* VS *NHẪN 9999*", "NHẪN ĐẮT HƠN *800K*", "BẪY *20 TRIỆU*"],
+  "chuong": {
+    "A": { "nhan": "SO SÁNH · 01/01/2027", "tua": "NHẪN *ĐẮT HƠN* SJC 800K" },
+    "B": { "nhan": "BẢNG GIÁ & ĐỌ 1 TỶ", "tua": "MIẾNG *846TR* · NHẪN *866TR*" },
+    "C": { "nhan": "CÚ RƠI NĂM 2026", "tua": "MẤT *63,3TR* · ÂM NGAY *30TR*" },
+    "D": { "nhan": "MẶT KHÁC · 2 PHÍ NGẦM", "tua": "ĐẮT HƠN TG *20–21TR*" },
+    "E": { "nhan": "LUẬT MỚI & CÁCH CHỌN", "tua": "CHUYỂN KHOẢN TỪ *5 TRIỆU*" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "LƯU TRƯỚC *THẦN TÀI*" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "THEO DÕI ĐỂ *XEM THÊM*" },
+  "sentences": [
+    { "id": "s01", "canh": "A", "text": "Tưởng vàng miếng SJC luôn đắt hơn vàng nhẫn? Sáng 1/1/2027, vàng nhẫn BTMC lại bán 133,9 triệu/lượng — đắt hơn SJC 800.000 đồng!" },
+    { "id": "s02", "canh": "A", "text": "Nhà nước đã bỏ độc quyền vàng miếng từ 10/2025, vậy mà sáng đầu năm mới, chuyện mua miếng hay mua nhẫn vẫn làm bao người rối não!" },
+    { "id": "s03", "canh": "B", "text": "Đặt lên bàn cân ngày đầu năm: vàng miếng SJC mua 129,1 — bán 133,1 triệu/lượng, chênh mua bán tròn 4 triệu!" },
+    { "id": "s04", "canh": "B", "text": "Bên kia, vàng nhẫn chia 3 kịch bản: BTMC 133,9 triệu, nhẫn SJC 132,9 triệu, còn PNJ bán 130,5 nhưng giãn chênh tới 4,5 triệu!" },
+    { "id": "s05", "canh": "B", "text": "So ví cả năm 2026: 1 tỷ mua vàng miếng SJC đầu năm (152,8 triệu), cuối năm chỉ còn 846 triệu — lỗ 154 triệu!" },
+    { "id": "s06", "canh": "B", "text": "Cùng 1 tỷ đó, ôm vàng nhẫn SJC còn 866 triệu — vẫn lỗ nặng nhưng giữ lại được hơn vàng miếng đúng 20 triệu đồng!" },
+    { "id": "s07", "canh": "C", "text": "Vàng thế giới rơi 36% từ đỉnh 5.595 USD; còn trong nước, ai đu đỉnh SJC 191,3 triệu bán đáy cuối năm mất 63,3 triệu/lượng!" },
+    { "id": "s08", "canh": "C", "text": "Đau ví hơn, cầm 1 tỷ vào tiệm lúc này chỉ mua được 7,5 lượng — chưa mang về két, chênh 4 triệu đã cắn ngay 30 triệu đồng!" },
+    { "id": "s09", "canh": "D", "text": "Mặt khác, cái bẫy lớn nhất của người mua vàng Việt Nam chẳng nằm ở miếng hay nhẫn — mà ở 2 chi phí ngầm ít ai cộng!" },
+    { "id": "s10", "canh": "D", "text": "Một là vàng thế giới chốt năm khoảng 113 triệu quy đổi — dù ôm SJC hay nhẫn BTMC, bạn vẫn trả đắt hơn 20–21 triệu/lượng!" },
+    { "id": "s11", "canh": "D", "text": "Hai là tưởng nhẫn tròn dễ bán, nhưng mang khác hãng dễ bị ép giá, mất phí kiểm định — nhiều hãng cũng giãn chênh ngang SJC!" },
+    { "id": "s12", "canh": "E", "text": "Luật chơi đã siết: dù 11 đơn vị xin phép làm vàng miếng và thuế 0,1% chưa thu ngay, từ 16/10/2026 mua bán từ 5 triệu/ngày bắt buộc chuyển khoản!" },
+    { "id": "s13", "canh": "E", "text": "Giữ trên 2 năm, cần bán đâu cũng nhận thì chọn SJC; gom từng chỉ ở đúng 1 hãng lớn thì chọn nhẫn — giới hạn 5–15% tài sản phòng thủ!" },
+    { "id": "s14", "canh": "F", "text": "Vàng miếng hay vàng nhẫn không tự sinh lời — thắng thua nằm ở lúc cộng đủ phí chênh, giữ kỷ luật và cấm vay tiền mua vàng!" },
+    { "id": "s15", "canh": "F", "text": "Lưu ngay bảng so sánh này trước ngày vía Thần Tài, và theo dõi Góc nhìn đa chiều để đón các phân tích dòng tiền mới nhất nhé!" }
+  ]
+}
