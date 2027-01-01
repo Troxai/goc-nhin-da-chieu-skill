@@ -1,0 +1,34 @@
+{
+  "so": 23,
+  "slug": "bay-hop-nhat-hose-hnx-84-ma-nam-san",
+  "nhom": "CẢNH BÁO",
+  "tieu_de": "Ngày đầu hợp nhất HoSE – HNX: 84 cổ phiếu nằm sàn, bẫy 'chuyển sàn đón sóng'!",
+  "nguon": "VietnamFinance (26–28/12/2026), HoSE & VNX (25/12/2026), PHS Research & Báo Pháp Luật (29/12/2026)",
+  "bia": ["*84 MÃ* NẰM SÀN", "CHỈ *22/299* MÃ", "BẪY *CHUYỂN SÀN*"],
+  "chuong": {
+    "A": { "nhan": "CẢNH BÁO · HỢP NHẤT", "tua": "HOSE–HNX: *84 MÃ* NẰM SÀN" },
+    "B": { "nhan": "PHÂN BẢNG 712 MÃ", "tua": "CHỈ *22/299* VÀO BẢNG CHÍNH" },
+    "C": { "nhan": "PHIÊN 28/12/2026", "tua": "SÁNG *+8* · CHIỀU *-16,2*" },
+    "D": { "nhan": "MẶT KHÁC · 2 BẪY", "tua": "QUỸ NGOẠI & *TIN ĐỒN*" },
+    "E": { "nhan": "BIÊN ĐỘ ±7%", "tua": "3 CHỐT *TRÁNH ÚP BÔ*" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "LƯU ĐỂ *SOÁT MÃ*" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "THEO DÕI ĐỂ *XEM THÊM*" },
+  "sentences": [
+    { "id": "s01", "canh": "A", "text": "Cứ tưởng chuyển sang sàn lớn TP.HCM là cổ phiếu bay vút — ai ngờ ngay ngày đầu hợp nhất 28/12, 84 mã nằm sàn la liệt!" },
+    { "id": "s02", "canh": "A", "text": "Gần 300 mã từ sàn Hà Nội mang theo 420.000 tỷ đồng vừa 'chuyển nhà'. Sao tin vui lịch sử lại biến thành phiên xả hàng?" },
+    { "id": "s03", "canh": "B", "text": "Mở bảng phân loại ra mới giật mình: trong 299 mã chuyển từ HNX sang, chỉ đúng 22 mã — tức 7,4% — được xếp vào Bảng Chính!" },
+    { "id": "s04", "canh": "B", "text": "Còn 277 mã — hơn 92% — rơi thẳng vào Bảng Tiêu chuẩn, kéo tổng số cổ phiếu toàn sàn HoSE lên 712 mã." },
+    { "id": "s05", "canh": "B", "text": "Trớ trêu nhất là vốn hóa to vẫn trượt hạng như thường: NVB hơn 46.500 tỷ, PVI hơn 15.400 tỷ đều vắng mặt ở Bảng Chính!" },
+    { "id": "s06", "canh": "B", "text": "Điển hình là KSV hơn 25.500 tỷ: cổ đông nhà nước nắm 98,06%, phần tự do chỉ 58 tỷ — chưa tới 1/8 chuẩn 500 tỷ!" },
+    { "id": "s07", "canh": "C", "text": "Sáng 28/12 mở cửa hưng phấn, VN-Index bật tăng gần 8 điểm — nhưng vừa qua 13h30, bán tháo ồ ạt kéo chỉ số mất 16,2 điểm về 1.556,94!" },
+    { "id": "s08", "canh": "C", "text": "Toàn thị trường 453 mã đỏ, 84 mã nằm sàn — dù một mình VIC gánh gần 11 điểm và khối ngoại mua ròng nhẹ 189 tỷ đồng." },
+    { "id": "s09", "canh": "D", "text": "Mặt khác, cái bẫy đau ví nhất của nhỏ lẻ Việt Nam không nằm ở bảng điện đỏ — mà ở hai ảo tưởng cực dễ dính khi nghe tin lớn!" },
+    { "id": "s10", "canh": "D", "text": "Một là tưởng 'lọt Bảng Chính là tiền ngoại tự chảy vào'. Thực tế, vào Prime Board không mặc nhiên lọt rổ ETF — mỗi quỹ vẫn lọc riêng!" },
+    { "id": "s11", "canh": "D", "text": "Hai là đua mua theo tin đồn: như BAB tăng nóng 63% một tháng trước ngày chuyển sàn, trong lúc người thân lãnh đạo bán và đăng ký bán 11,35 triệu cổ phiếu — phiên chào sân nằm sàn gần 7%!" },
+    { "id": "s12", "canh": "E", "text": "Thêm đòn chí mạng: hàng chuyển từ HNX sang bị siết biên độ từ ±10% xuống ±7%, cùng loạt mã lớn rớt gần hết biên độ — ai căng margin rất dễ kẹt thanh khoản!" },
+    { "id": "s13", "canh": "E", "text": "Nên gặp game lớn, nhớ đúng 3 việc: soát xem có lọt Bảng Chính và free-float không, tránh mã kéo nóng trên 30% trước ngày G, và cấm vay margin đua phiên đầu!" },
+    { "id": "s14", "canh": "F", "text": "Trên sàn chứng khoán, tin tốt mà ai cũng thấy trước ngày ra mắt — thường là lúc dòng tiền lớn chốt lời, chứ không phải lúc bạn lao vào!" },
+    { "id": "s15", "canh": "F", "text": "Lưu ngay bài học ngày hợp nhất này cho mùa sóng 2027, và theo dõi Góc nhìn đa chiều để đón các phân tích dòng tiền mới nhất nhé." }
+  ]
+}
