@@ -1,0 +1,39 @@
+{
+  "fonts": {
+    "title": "Oswald-Bold.ttf",
+    "hand": "Caveat-Bold.ttf"
+  },
+  "items": [
+    { "id": "a1", "text": "DXY TĂNG +8,56%", "font": "title", "size": 76 },
+    { "id": "a2", "text": "Đỉnh gần 2 năm", "font": "hand", "size": 52 },
+    { "id": "a3", "text": "Fed lãi 4,25%/năm", "font": "hand", "size": 52 },
+    { "id": "a4", "text": "USD VCB: -207 ĐỒNG", "font": "title", "size": 70 },
+    { "id": "a5", "text": "Đứt chuỗi 4 năm tăng liên tiếp!", "font": "hand", "size": 56 },
+
+    { "id": "b1", "text": "BÀN TAY NHÀ ĐIỀU HÀNH", "font": "title", "size": 62 },
+    { "id": "b2", "text": "28.080Đ", "font": "title", "size": 42 },
+    { "id": "b3", "text": "Tháng 3 nóng vì vàng & Trung Đông", "font": "hand", "size": 50 },
+    { "id": "b4", "text": "NHNN", "font": "title", "size": 34 },
+    { "id": "b5", "text": "20 tỷ USD = 480k tỷ", "font": "title", "size": 40 },
+    { "id": "b6", "text": "Kiều hối ~10 tỷ USD - 11/11 mua ròng!", "font": "hand", "size": 50 },
+
+    { "id": "c1", "text": "VŨ KHÍ LÃI SUẤT", "font": "title", "size": 74 },
+    { "id": "c2", "text": "Muốn dân buông đô: VNĐ phải ngon!", "font": "hand", "size": 52 },
+    { "id": "c3", "text": "VNĐ 12-18 tháng: 6,8 - 7,1%", "font": "title", "size": 42 },
+    { "id": "c4", "text": "Lãi Mỹ (Fed): 4 - 4,25%", "font": "title", "size": 42 },
+    { "id": "c5", "text": "Chênh lệch gần +3%/năm!", "font": "title", "size": 50 },
+    { "id": "c6", "text": "Dòng tiền xả đô về NH Việt", "font": "hand", "size": 52 },
+
+    { "id": "d1", "text": "ĐẠI GIA VIỆT THỞ PHÀO", "font": "title", "size": 66 },
+    { "id": "d2", "text": "Nhập nguyên liệu lớn bằng USD", "font": "hand", "size": 54 },
+    { "id": "d3", "text": "1% TỶ GIÁ = -1.255 TỶ", "font": "title", "size": 64 },
+    { "id": "d4", "text": "Lợi nhuận Hòa Phát (ước tính TCBS)", "font": "hand", "size": 52 },
+
+    { "id": "e1", "text": "MẶT KHÁC: BẪY NHỎ LẺ!", "font": "title", "size": 64 },
+    { "id": "e2", "text": "Vay mua nhà thả nổi: 13 - 15%/năm", "font": "hand", "size": 50 },
+    { "id": "e3", "text": "VAY 1 TỶ: ~12 TR LÃI/THÁNG", "font": "title", "size": 54 },
+    { "id": "e4", "text": "28.080Đ", "font": "title", "size": 42 },
+    { "id": "e5", "text": "Ôm đô T3: lỗ kép", "font": "title", "size": 42 },
+    { "id": "e6", "text": "vừa lỗ giá, hụt 7% lãi VNĐ!", "font": "hand", "size": 50 }
+  ]
+}
