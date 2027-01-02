@@ -1,0 +1,34 @@
+{
+  "so": 26,
+  "slug": "usd-tang-8-56-sao-ty-gia-viet-nam-giam",
+  "nhom": "VĨ MÔ",
+  "tieu_de": "USD thế giới tăng 8,56% lên đỉnh gần 2 năm, sao đô la ở Việt Nam lại giảm?",
+  "nguon": "Thời báo Tài chính VN, Vietcap (02/01/2027), CafeF lãi suất (02/01/2027), TCBS (31/12/2026), VietnamFinance (31/12/2026)",
+  "bia": ["USD TĂNG *8,5%*", "ĐÔ VN *LẠI GIẢM?*"],
+  "chuong": {
+    "A": { "nhan": "VĨ MÔ · 02/01/2027", "tua": "USD TĂNG *8,56%* · VNĐ NGƯỢC SÓNG" },
+    "B": { "nhan": "BÀN TAY NHNN", "tua": "HOÁN ĐỔI *20 TỶ ĐÔ* & KIỀU HỐI" },
+    "C": { "nhan": "VŨ KHÍ LÃI SUẤT", "tua": "TIẾT KIỆM *7,1%* HÚT DÒNG TIỀN" },
+    "D": { "nhan": "ĐẠI GIA VIỆT", "tua": "1% TỶ GIÁ = *1.255 TỶ* HÒA PHÁT" },
+    "E": { "nhan": "MẶT KHÁC · BẪY", "tua": "VAY *13-15%* · ÔM ĐÔ *28.080*" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "SOI ĐỦ *3 BIẾN SỐ* TỶ GIÁ" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "THEO DÕI ĐỂ *XEM THÊM*" },
+  "sentences": [
+    { "id": "s01", "canh": "A", "text": "Đô la thế giới vọt 8,56% lên đỉnh gần 2 năm — sao đô la ở Việt Nam lại giảm giá?" },
+    { "id": "s02", "canh": "A", "text": "Fed tăng lãi lên 4,25%, nhưng đô Vietcombank vẫn giảm 207 đồng, đứt chuỗi 4 năm tăng liên tiếp." },
+    { "id": "s03", "canh": "B", "text": "Hồi tháng 3, đô chợ đen từng vọt 28.080 đồng vì vàng nóng và căng thẳng Trung Đông." },
+    { "id": "s04", "canh": "B", "text": "Ngân hàng Nhà nước liền tung 15 phiên hoán đổi gần 20 tỷ đô, bơm 480 nghìn tỷ tiền đồng." },
+    { "id": "s05", "canh": "B", "text": "Cuối năm kiều hối TP.HCM về gần 10 tỷ đô, nên từ 11/11 nhà điều hành quay lại mua ròng đô." },
+    { "id": "s06", "canh": "C", "text": "Đòn quyết định nằm ở chênh lệch lãi suất: muốn dân buông đô, tiền đồng phải trả lãi đủ ngon." },
+    { "id": "s07", "canh": "C", "text": "Đầu tháng 1/2027, tiết kiệm 12 đến 18 tháng chạm 6,8 đến 7,1% — cao hơn lãi Mỹ gần 3%." },
+    { "id": "s08", "canh": "C", "text": "Gửi tiền đồng lời hơn hẳn giữ đô, dòng tiền tự động xả đô la chảy ngược về ngân hàng!" },
+    { "id": "s09", "canh": "D", "text": "Tỷ giá yên ả cũng cứu túi tiền của các đại gia sản xuất phải nhập nguyên liệu bằng đô." },
+    { "id": "s10", "canh": "D", "text": "TCBS ước tính chỉ cần tiền đồng mất giá 1%, lợi nhuận trước thuế Hòa Phát đã hụt 1.255 tỷ đồng." },
+    { "id": "s11", "canh": "E", "text": "Mặt khác, đừng vội mừng: cái giá của lãi suất cao đang đánh thẳng vào người vay nhỏ lẻ tại Việt Nam." },
+    { "id": "s12", "canh": "E", "text": "Huy động quanh 7% thì vay mua nhà thả nổi vẫn 13 đến 15% — vay 1 tỷ tốn gần 12 triệu tiền lãi mỗi tháng!" },
+    { "id": "s13", "canh": "E", "text": "Còn ai ôm đô chợ đen 28.080 đồng hồi tháng 3, cuối năm vừa lỗ giá vừa hụt 7% lãi tiền đồng." },
+    { "id": "s14", "canh": "F", "text": "Đừng đoán đỉnh đáy tỷ giá bằng cảm tính — hãy soi lãi Fed, lãi tiết kiệm và động thái Ngân hàng Nhà nước." },
+    { "id": "s15", "canh": "F", "text": "Lưu ngay bản đồ này và theo dõi Góc nhìn đa chiều để nhìn ra mặt sau từng con số nhé." }
+  ]
+}

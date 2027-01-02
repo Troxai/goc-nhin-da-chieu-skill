@@ -35,6 +35,8 @@ on:
 jobs:
   render:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -141,3 +143,39 @@ jobs:
           name: ve-tay-${{ github.event.inputs.composition }}
           path: video-ve-tay/${{ github.event.inputs.template }}/out/
           retention-days: 7
+
+      - name: Extract 6-cell QC frames and commit delivered outputs back to branch
+        if: ${{ success() && github.event.inputs.template == 'template-doc' && github.event.inputs.render_cover == 'true' }}
+        env:
+          TEMPLATE: ${{ github.event.inputs.template }}
+          COMP_ID: ${{ github.event.inputs.composition }}
+        run: |
+          VID_ID="$(echo "$COMP_ID" | tr '[:upper:]' '[:lower:]')"
+          DIR="video-ve-tay/${TEMPLATE}/delivered/${VID_ID}"
+          OUT_DIR="video-ve-tay/${TEMPLATE}/out"
+          mkdir -p "$DIR"
+          cp "$OUT_DIR/"* "$DIR/"
+          if [ -f "$DIR/BIA-${COMP_ID}.jpg" ]; then
+            cp "$DIR/BIA-${COMP_ID}.jpg" "$DIR/thumbnail.jpg"
+          fi
+          if [ -f "$OUT_DIR/${COMP_ID}.mp4" ] && [ -f "video-ve-tay/${TEMPLATE}/src/videos/${VID_ID}/voice.json" ]; then
+            python3 - "$OUT_DIR/${COMP_ID}.mp4" "video-ve-tay/${TEMPLATE}/src/videos/${VID_ID}/voice.json" "$DIR" <<'PY'
+          import json, os, subprocess, sys
+          mp4, vjson, d = sys.argv[1], sys.argv[2], sys.argv[3]
+          v = json.load(open(vjson, encoding="utf-8"))
+          fps = v.get("fps", 30)
+          for sc in v.get("scenes", []):
+              c = sc["canh"]
+              t = max(sc["start"] / fps + 0.5, sc["end"] / fps - 0.8)
+              out_jpg = os.path.join(d, f"qc_{c}.jpg")
+              subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", mp4, "-frames:v", "1", "-q:v", "3", out_jpg], check=True)
+              print("Extracted", out_jpg, "at", round(t, 2), "s")
+          PY
+          fi
+          if [ -f "video-ve-tay/${TEMPLATE}/src/videos/${VID_ID}/text.json" ]; then
+            git add "video-ve-tay/${TEMPLATE}/src/videos/${VID_ID}/text.json"
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "$DIR"
+          git diff --cached --quiet || (git commit -m "Auto render-ve-tay (${COMP_ID})" && git push)
