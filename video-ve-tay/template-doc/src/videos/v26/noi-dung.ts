@@ -30,20 +30,20 @@ const draw: BoardSpec['draw'] = {
   },
   B: (A: Art, cue: Cue) => {
     cue('s03');
-    title(A, T.b1, 0, -320, 'red');
-    const w = A.grab(() => warnSign(A, -215, -175, 0.62));
+    title(A, T.b1, 0, -352, 'red');
+    const w = A.grab(() => warnSign(A, -220, -192, 0.58));
     shake(w, boxOf(w).c, 4, 65, 14);
-    const tag = A.grab(() => priceTag(A, 155, -175, -8, T.b2));
+    const tag = A.grab(() => priceTag(A, 165, -182, -5, T.b2));
     pulse(tag, boxOf(tag).c, 80, 0.07, 0, 14);
-    sayC(A, T.b3, 0, -52, NAVY);
+    sayC(A, T.b3, 0, -42, NAVY);
     cue('s04');
-    const bk = A.grab(() => bank(A, -210, 295, 210, T.b4));
+    const bk = A.grab(() => bank(A, -210, 305, 210, T.b4));
     float(bk, 3, 96);
-    const bill = A.grab(() => cash(A, [45, 195], 195, 86, [22, -16]));
+    const bill = A.grab(() => cash(A, [45, 205], 195, 86, [22, -16]));
     float(bill, 5, 90);
-    sayC(A, T.b5, 165, 265, GREEN);
+    sayC(A, T.b5, 165, 275, GREEN);
     cue('s05');
-    sayC(A, T.b6, 0, 375, NAVY);
+    sayC(A, T.b6, 0, 385, NAVY);
   },
   C: (A: Art, cue: Cue) => {
     cue('s06');
@@ -92,10 +92,10 @@ const draw: BoardSpec['draw'] = {
     underline(A, -T.e3.width / 2, T.e3.width / 2, 200, RED, 5);
     pulse(cost, boxOf(cost).c, 86, 0.06, 0, 14);
     cue('s13');
-    const tag = A.grab(() => priceTag(A, -225, 320, -8, T.e4));
+    const tag = A.grab(() => priceTag(A, -245, 322, -6, T.e4));
     pulse(tag, boxOf(tag).c, 82, 0.07, 0, 14);
-    sayC(A, T.e5, 130, 295, NAVY);
-    sayC(A, T.e6, 130, 368, RED);
+    sayC(A, T.e5, 185, 295, NAVY);
+    sayC(A, T.e6, 185, 365, RED);
   },
   F: (A: Art, cue: Cue) => ctaCell(A, cue, 's14', 's15'),
 };

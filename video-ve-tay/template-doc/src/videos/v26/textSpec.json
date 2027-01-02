@@ -34,6 +34,6 @@
     { "id": "e3", "text": "VAY 1 TỶ: ~12 TR LÃI/THÁNG", "font": "title", "size": 54 },
     { "id": "e4", "text": "28.080Đ", "font": "title", "size": 42 },
     { "id": "e5", "text": "Ôm đô T3: lỗ kép", "font": "title", "size": 42 },
-    { "id": "e6", "text": "vừa lỗ giá, hụt 7% lãi VNĐ!", "font": "hand", "size": 50 }
+    { "id": "e6", "text": "vừa lỗ giá, hụt 7% lãi VNĐ!", "font": "hand", "size": 42 }
   ]
 }
