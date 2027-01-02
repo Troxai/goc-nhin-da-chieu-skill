@@ -1,0 +1,34 @@
+{
+  "so": 25,
+  "slug": "san-bitcoin-vn-scex-4-chot-chan-2027",
+  "nhom": "BITCOIN",
+  "tieu_de": "Việt Nam mở sàn Bitcoin 5/1/2027: 4 chốt chặn trước khi chuyển coin!",
+  "nguon": "Thời báo Tài chính VN, VnEconomy, Znews, VietNamNet, CafeF, Một Thế Giới (30/12/2026–01/01/2027), NQ 05/2025/NQ-CP, NĐ 447/2026, TT 32/2026/TT-BTC",
+  "bia": ["SÀN *BITCOIN* VN 5/1", "*4 CHỐT CHẶN*", "CẤM *MẤT OAN*"],
+  "chuong": {
+    "A": { "nhan": "CHECKLIST · 02/01/2027", "tua": "MỞ SÀN *5/1* · CHƯA MUA *VNĐ*?" },
+    "B": { "nhan": "CHỐT 1 · DÒNG TIỀN LỚN", "tua": "BTC *49.200$* · ETF RÚT *6,2 TỶ$*" },
+    "C": { "nhan": "CHỐT 2 · CHÊNH GIÁ", "tua": "KHÓA *RÚT VÍ* · LỆCH *QUỐC TẾ*" },
+    "D": { "nhan": "MẶT KHÁC · CHỐT 3 THUẾ", "tua": "LỖ VẪN ĐÓNG *0,1%*/LẦN" },
+    "E": { "nhan": "CHỐT 4 · LUẬT & VỐN", "tua": "HẠN *25/6/2027* · TỐI ĐA *5%*" },
+    "F": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "LƯU TRƯỚC *5/1/2027*" }
+  },
+  "ket": { "nhan": "GÓC NHÌN ĐA CHIỀU", "tua": "THEO DÕI ĐỂ *XEM THÊM*" },
+  "sentences": [
+    { "id": "s01", "canh": "A", "text": "Đúng 5/1/2027, Việt Nam mở cửa sàn Bitcoin hợp pháp đầu tiên — nhưng ai chưa có sẵn coin lại chưa thể dùng VNĐ mua ngay!" },
+    { "id": "s02", "canh": "A", "text": "Giữa lúc Bitcoin vừa thủng mốc 50.000 USD, trước khi chuyển coin lên sàn, hãy soi kỹ 4 chốt chặn này kẻo mất tiền oan!" },
+    { "id": "s03", "canh": "B", "text": "Sàn SCEX vốn 10.000 tỷ mở cửa với 16 đồng coin; còn Bitcoin chỉ còn khoảng 49.200 USD — bốc hơi gần 61% từ đỉnh 126.000 USD." },
+    { "id": "s04", "canh": "B", "text": "Chốt 1 — soi dòng tiền lớn: riêng tháng 11, quỹ ETF Bitcoin Mỹ bị rút ròng 6,2 tỷ USD, tâm lý chỉ còn 19 điểm sợ hãi cực độ." },
+    { "id": "s05", "canh": "B", "text": "Đừng thấy 'có giấy phép' là tưởng hết rủi ro: chính sàn cảnh báo không phải bảo hiểm tiền gửi và không bù lỗ giảm giá!" },
+    { "id": "s06", "canh": "C", "text": "Chốt 2 — cẩn thận chênh giá nội địa: sàn chỉ giao dịch bằng VNĐ và siết rút coin ra ví ngoài, nên giá có thể lệch xa thế giới." },
+    { "id": "s07", "canh": "C", "text": "Bài học vàng miếng còn nóng hổi: khi cung cầu bị nhốt một chỗ, lúc sốt bạn mua đắt, lúc hoảng tháo chạy lại bị ép giá!" },
+    { "id": "s08", "canh": "D", "text": "Mặt khác, cái bẫy đốt ví nhanh nhất với dân Việt chẳng phải cú sập — mà là thói quen lướt sóng trước thuế 0,1% mỗi lần bán!" },
+    { "id": "s09", "canh": "D", "text": "Chốt 3 — tính đủ thuế theo Thông tư 32: dù lãi hay lỗ, cứ khớp lệnh bán là trừ ngay 0,1% trên tổng giá trị chuyển nhượng." },
+    { "id": "s10", "canh": "D", "text": "Cầm 100 triệu lướt đúng 100 vòng hòa vốn, riêng thuế đã ngốn bay 10 triệu đồng — chưa kể phí sàn và trượt giá hai đầu!" },
+    { "id": "s11", "canh": "E", "text": "Chốt 4 — canh hạn 25/6/2027: sau 6 tháng, giao dịch ngoài sàn được cấp phép có thể bị xử lý; số dư nội địa được thống kê hàng quý." },
+    { "id": "s12", "canh": "E", "text": "Năm 2026, hơn 10 tỷ USD tiền số đã bị đánh cắp toàn cầu — nên đừng dồn hết trứng vào một sàn, dù có ví lạnh hay bảo hiểm." },
+    { "id": "s13", "canh": "E", "text": "Quy tắc sống còn: cấm vay tiền bắt đáy, chỉ để tối đa 5% tài sản rảnh rỗi và chấp nhận có thể mất trắng không ảnh hưởng bữa cơm." },
+    { "id": "s14", "canh": "F", "text": "Sàn hợp pháp giúp minh bạch đường đi, nhưng không biến tài sản biến động mạnh thành kênh gửi tiết kiệm an toàn." },
+    { "id": "s15", "canh": "F", "text": "Lưu ngay 4 chốt chặn này trước ngày 5/1, và theo dõi Góc nhìn đa chiều để đón các phân tích dòng tiền mới nhất nhé!" }
+  ]
+}

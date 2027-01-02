@@ -64,18 +64,6 @@ jobs:
           mkdir -p "$OUT_DIR"
           python3 social-video/scripts/publish_youtube.py "$VIDEO_PATH" "$POST_JSON" "$PRIVACY" "$PUBLISH_AT" 2>&1 | tee "$OUT_DIR/publish_youtube.log"
 
-      - name: Save Facebook Reel result from previous run (if missing)
-        if: always()
-        env:
-          GH_TOKEN: ${{ github.token }}
-          POST_JSON: ${{ github.event.inputs.post_json }}
-        run: |
-          OUT_DIR="$(dirname "$POST_JSON")"
-          if [ ! -f "$OUT_DIR/publish_facebook.log" ]; then
-            gh api "repos/${{ github.repository }}/actions/jobs/164304678230/logs" 2>/dev/null | grep -o '{"platform": "facebook".*}' | tail -1 > "$OUT_DIR/publish_facebook.log" || true
-            [ -s "$OUT_DIR/publish_facebook.log" ] || rm -f "$OUT_DIR/publish_facebook.log"
-          fi
-
       - name: Commit publish logs back to branch
         if: always()
         env:
